@@ -45,6 +45,8 @@ The installer removes its copies and any matching skill links to that clone. It 
 
 ## Skills
 
+This guide covers selected skills from the [full list in the repository](https://github.com/ponylang/llm-skills#skills).
+
 ### Routing
 
 #### pony-skills
@@ -55,7 +57,7 @@ A routing index for the other skills. Load it — or reference it from a project
 
 #### pony-ref
 
-The Pony language reference. Covers the capabilities table, subtyping rules, viewpoint adaptation, common gotchas, property-based testing patterns, and standard library pitfalls. Behind the quick reference, deeper documents are available for the LLM to read on demand: the full text of the nine Pony papers as PDFs, type-system and runtime/GC synopses distilled from them, and snapshots of the tutorial, patterns cookbook, and main website.
+The Pony language reference. Covers the capabilities table, subtyping rules, viewpoint adaptation, common gotchas, property-based testing patterns, and standard library pitfalls. Behind the quick reference, deeper documents are available for the LLM to read on demand: Pony research papers in PDF form, type-system and runtime/GC synopses distilled from them, and snapshots of the tutorial, patterns cookbook, and main website.
 
 The reference documentation updates nightly from the Pony website and tutorial. Follow the [update steps](#updating) to get the latest copy.
 
@@ -75,21 +77,25 @@ How to write release notes and manage CHANGELOG entries in ponylang projects. Wr
 
 ### Development Workflow
 
+For design and review work, your assistant chooses full or lightweight mode based on the scope of the task. You can ask for full mode if you want a closer look.
+
 #### pony-software-design
 
-Disciplines for software design work — APIs, type systems, features, system boundaries. Counters the tendency to retrieve familiar patterns instead of discovering what the problem needs. Has full (8-persona) and lightweight (5-persona) modes.
+Use this when you're deciding how an API or subsystem should work. Agents explore different designs independently. Your assistant combines their ideas into one proposal for a separate group to evaluate. Full mode is useful when you're defining a new API. Lightweight mode fits a smaller decision, like adding a method that follows an existing pattern.
 
 #### pony-code-review
 
-Ensemble code review with specialized reviewer personas. Personas cover correctness, security, performance, API design, test quality, adversarial scenarios, design principles, and wildcard concerns. Has full (8-persona, iterative re-review) and lightweight (3-persona, single pass) modes.
+Reviewers examine a code change independently. You get a single report with their findings. Full mode fits a change that crosses subsystem boundaries, where a fix in one place can affect callers elsewhere. Lightweight mode fits a local change, like extracting a helper function.
+
+When your assistant reviews code or documentation as part of preparing a pull request, full mode repeats the review after fixes. Lightweight mode takes a single pass. If you ask for a standalone review of a pull request, branch, or local changes, you get one pass in either mode.
 
 #### pony-docs-review
 
-Ensemble documentation review — the prose counterpart to `pony-code-review`, for documentation-only changes like tutorials, READMEs, and reference pages. Personas cover accuracy, completeness, clarity, structure, consistency, reader experience, design principles, and wildcard concerns. Has full (8-persona, iterative re-review) and lightweight (3-persona, single pass) modes.
+Use this for documentation-only changes. Reviewers check the text against the source and look for steps a reader would need to supply on their own. A new tutorial section warrants full mode. Correcting a factual error on one page fits lightweight mode. Both modes follow the same review process as [pony-code-review](#pony-code-review).
 
 #### pony-test-design
 
-Two-stage ensemble for planning meaningful tests. Counters the tendency to write tests that exercise the stdlib instead of your code. Has full (8-persona) and lightweight (5-persona) modes.
+One group of agents plans tests for your code. Another checks which bugs in your code would make the proposed tests fail and which would still let them pass. Full mode helps when you need to compare ways to test a complex feature. Lightweight mode fits a regression test for a known bug.
 
 #### pony-pbt-patterns
 
@@ -105,7 +111,7 @@ These skills are internal plumbing used by the ensemble skills above. You don't 
 
 #### pony-ensemble
 
-The mechanical process for producing higher-confidence outputs through decorrelated reasoning paths. Multiple agents work the same problem with different attention focuses, then a synthesizer integrates their outputs. This is infrastructure — `pony-software-design`, `pony-code-review`, and `pony-test-design` build on it.
+The mechanical process for producing higher-confidence outputs through decorrelated reasoning paths. Multiple agents work the same problem with different attention focuses, then a synthesizer integrates their outputs.
 
 #### pony-synthesize
 
