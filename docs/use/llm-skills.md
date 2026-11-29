@@ -8,7 +8,7 @@ If you're just getting started, load `pony-skills`. It's a routing index — it 
 
 ## Installation
 
-Clone the repo and run the install script. It detects which harnesses you have installed and symlinks each skill into their skills directory, so the skills stay up to date when you pull.
+Clone the repo and run the installer to copy the skills into each harness it detects.
 
 ```bash
 git clone https://github.com/ponylang/llm-skills.git
@@ -16,26 +16,32 @@ cd llm-skills
 python install.py
 ```
 
-With no arguments, `install.py` installs for every harness it detects: Claude Code (into `~/.claude/skills/`) and Codex (into `~/.agents/skills/`). To target a specific harness regardless of what's detected, pass `--claude` and/or `--codex`.
+Claude Code's copies go in `~/.claude/skills/` and Codex's in `~/.agents/skills/`. To select harnesses yourself, pass `--claude`, `--codex`, or both. Add `--dry-run` to preview an install, update, or uninstall. See the [installer README](https://github.com/ponylang/llm-skills#installation) for system requirements and how the installer tracks the files it can update and remove.
 
 Start a new session and the skills are available.
 
-To update:
+### Updating
+
+Run these commands from your clone. If you used the old symlink installer, use the clone you originally installed from so the installer can replace its links. If you passed harness flags when installing, pass the same flags again.
 
 ```bash
-cd llm-skills
 git pull
+python install.py
 ```
 
-No re-install needed. The symlinks point to your clone, so pulling new content updates the skills automatically.
+During migration, the installer removes [matching skill links](https://github.com/ponylang/llm-skills#migrating-from-a-symlink-install) and copies the Git-tracked skill files into your harness. Any untracked files you used through those links stay in the clone.
 
-To uninstall:
+Make any skill edits in your clone. The next install overwrites edits to the installed copies.
+
+### Uninstalling
+
+Run this command from your clone. To uninstall from just one harness, add `--claude` or `--codex`.
 
 ```bash
 python install.py --uninstall
 ```
 
-This removes the symlinks from your detected harnesses, or just the one you name with `--claude`/`--codex`. Your clone stays put.
+The installer removes its copies and any matching skill links to that clone. It leaves your clone and any files you added alongside the installed copies in place.
 
 ## Skills
 
@@ -51,7 +57,7 @@ A routing index for the other skills. Load it — or reference it from a project
 
 The Pony language reference. Covers the capabilities table, subtyping rules, viewpoint adaptation, common gotchas, property-based testing patterns, and standard library pitfalls. Behind the quick reference, deeper documents are available for the LLM to read on demand: the full text of the nine Pony papers as PDFs, type-system and runtime/GC synopses distilled from them, and snapshots of the tutorial, patterns cookbook, and main website.
 
-The reference documentation updates nightly from the Pony website and tutorial. Pull the repo often.
+The reference documentation updates nightly from the Pony website and tutorial. Follow the [update steps](#updating) to get the latest copy.
 
 ### Project Conventions
 
