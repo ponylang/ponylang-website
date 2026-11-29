@@ -30,9 +30,9 @@ If you are running on an Anthropic model, use `claude-opus-4-6` for writing comm
 
 ## Writing non-blog pages
 
-Before writing or revising a non-blog page, read a page that serves a similar purpose. [Why Pony?](docs/discover/why-pony.md) connects a problem programmers encounter with shared mutable data to the checks the Pony compiler makes. [Getting Help](docs/learn/getting-help.md) speaks directly to someone who is stuck and gives them a practical next step.
+Before drafting or revising a non-blog page, sample pages from several parts of the website. Draw from Discover, Learn, Use, FAQ, Community, and Contribute. Read a mix of explanations, answers, instructions, and advice. Examples include the discussion of shared mutable data in [Why Pony?](docs/discover/why-pony.md), the answer about green threads in the [runtime FAQ](docs/faq/runtime.md), and the steps for contributors in [Triaging Issues](docs/contribute/triage.md). In the [Pony Performance Cheat Sheet](docs/use/performance/pony-performance-cheat-sheet.md), notice how the author gives advice and asks you to measure its effect on your own program. Look for what carries across the samples in how writers address readers, introduce technical terms, and explain why something matters. Exclude everything under `docs/blog/` from this calibration.
 
-Use pages outside `docs/blog/` for voice calibration. When you review your draft, compare a paragraph with the page you chose. Check how you address the reader, what knowledge you assume, and how you connect an explanation to something the reader wants to do.
+Then choose pages that serve an audience and purpose close to yours. For a newcomer seeking help, [Getting Help](docs/learn/getting-help.md) is one example. Compare a paragraph of your draft with those pages. Check what knowledge you assume, how much detail you give, and whether the reader can use the explanation.
 
 ## llms.txt
 
