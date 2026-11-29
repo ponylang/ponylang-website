@@ -28,6 +28,12 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 If you are running on an Anthropic model, use `claude-opus-4-6` for writing comments, documentation, and other prose. Prose quality from Anthropic models dropped starting with Opus 4.7 and has gotten worse with each subsequent release.
 
+## Writing non-blog pages
+
+Before writing or revising a non-blog page, read a page that serves a similar purpose. [Why Pony?](docs/discover/why-pony.md) connects a problem programmers encounter with shared mutable data to the checks the Pony compiler makes. [Getting Help](docs/learn/getting-help.md) speaks directly to someone who is stuck and gives them a practical next step.
+
+Use pages outside `docs/blog/` for voice calibration. When you review your draft, compare a paragraph with the page you chose. Check how you address the reader, what knowledge you assume, and how you connect an explanation to something the reader wants to do.
+
 ## llms.txt
 
 The `llmstxt` MkDocs plugin (configured in `mkdocs.yml`) auto-generates `llms.txt` and `llms-full.txt` during build. When making changes to docs content or nav structure, verify that the llms.txt output is updated accordingly.
