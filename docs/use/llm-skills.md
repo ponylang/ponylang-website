@@ -8,7 +8,7 @@ If you're just getting started, load `pony-skills`. It's a routing index — it 
 
 ## Installation
 
-Clone the repo and run the installer to copy the skills into each harness it detects.
+Clone the repo and run the install script. It detects which harnesses you have installed and symlinks each skill into their skills directory, so the skills stay up to date when you pull.
 
 ```bash
 git clone https://github.com/ponylang/llm-skills.git
@@ -16,36 +16,28 @@ cd llm-skills
 python install.py
 ```
 
-Claude Code's copies go in `~/.claude/skills/` and Codex's in `~/.agents/skills/`. To select harnesses yourself, pass `--claude`, `--codex`, or both. Add `--dry-run` to preview an install, update, or uninstall. See the [installer README](https://github.com/ponylang/llm-skills#installation) for system requirements and how the installer tracks the files it can update and remove.
+With no arguments, `install.py` installs for every harness it detects: Claude Code (into `~/.claude/skills/`) and Codex (into `~/.agents/skills/`). To target a specific harness regardless of what's detected, pass `--claude` and/or `--codex`.
 
 Start a new session and the skills are available.
 
-### Updating
-
-Run these commands from your clone. If you used the old symlink installer, use the clone you originally installed from so the installer can replace its links. If you passed harness flags when installing, pass the same flags again.
+To update:
 
 ```bash
+cd llm-skills
 git pull
-python install.py
 ```
 
-During migration, the installer removes [matching skill links](https://github.com/ponylang/llm-skills#migrating-from-a-symlink-install) and copies the Git-tracked skill files into your harness. Any untracked files you used through those links stay in the clone.
+No re-install needed. The symlinks point to your clone, so pulling new content updates the skills automatically.
 
-Make any skill edits in your clone. The next install overwrites edits to the installed copies.
-
-### Uninstalling
-
-Run this command from your clone. To uninstall from just one harness, add `--claude` or `--codex`.
+To uninstall:
 
 ```bash
 python install.py --uninstall
 ```
 
-The installer removes its copies and any matching skill links to that clone. It leaves your clone and any files you added alongside the installed copies in place.
+This removes the symlinks from your detected harnesses, or just the one you name with `--claude`/`--codex`. Your clone stays put.
 
 ## Skills
-
-This guide covers selected skills from the [full list in the repository](https://github.com/ponylang/llm-skills#skills).
 
 ### Routing
 
@@ -57,9 +49,9 @@ A routing index for the other skills. Load it — or reference it from a project
 
 #### pony-ref
 
-The Pony language reference. Covers the capabilities table, subtyping rules, viewpoint adaptation, common gotchas, property-based testing patterns, and standard library pitfalls. Behind the quick reference, deeper documents are available for the LLM to read on demand: Pony research papers in PDF form, type-system and runtime/GC synopses distilled from them, and snapshots of the tutorial, patterns cookbook, and main website.
+The Pony language reference. Covers the capabilities table, subtyping rules, viewpoint adaptation, common gotchas, property-based testing patterns, and standard library pitfalls. Behind the quick reference, deeper documents are available for the LLM to read on demand: the full text of the nine Pony papers as PDFs, type-system and runtime/GC synopses distilled from them, and snapshots of the tutorial, patterns cookbook, and main website.
 
-The reference documentation updates nightly from the Pony website and tutorial. Follow the [update steps](#updating) to get the latest copy.
+The reference documentation updates nightly from the Pony website and tutorial. Pull the repo often.
 
 ### Project Conventions
 
@@ -77,25 +69,21 @@ How to write release notes and manage CHANGELOG entries in ponylang projects. Wr
 
 ### Development Workflow
 
-For design and review work, your assistant chooses full or lightweight mode based on the scope of the task. You can ask for full mode if you want a closer look.
-
 #### pony-software-design
 
-Use this when you're deciding how an API or subsystem should work. Agents explore different designs independently. Your assistant combines their ideas into one proposal for a separate group to evaluate. Full mode is useful when you're defining a new API. Lightweight mode fits a smaller decision, like adding a method that follows an existing pattern.
+Disciplines for software design work — APIs, type systems, features, system boundaries. Counters the tendency to retrieve familiar patterns instead of discovering what the problem needs. Has full (8-persona) and lightweight (5-persona) modes.
 
 #### pony-code-review
 
-Reviewers examine a code change independently. You get a single report with their findings. Full mode fits a change that crosses subsystem boundaries, where a fix in one place can affect callers elsewhere. Lightweight mode fits a local change, like extracting a helper function.
-
-When your assistant reviews code or documentation as part of preparing a pull request, full mode repeats the review after fixes. Lightweight mode takes a single pass. If you ask for a standalone review of a pull request, branch, or local changes, you get one pass in either mode.
+Ensemble code review with specialized reviewer personas. Personas cover correctness, security, performance, API design, test quality, adversarial scenarios, design principles, and wildcard concerns. Has full (8-persona, iterative re-review) and lightweight (3-persona, single pass) modes.
 
 #### pony-docs-review
 
-Use this for documentation-only changes. Reviewers check the text against the source and look for steps a reader would need to supply on their own. A new tutorial section warrants full mode. Correcting a factual error on one page fits lightweight mode. Both modes follow the same review process as [pony-code-review](#pony-code-review).
+Ensemble documentation review — the prose counterpart to `pony-code-review`, for documentation-only changes like tutorials, READMEs, and reference pages. Personas cover accuracy, completeness, clarity, structure, consistency, reader experience, design principles, and wildcard concerns. Has full (8-persona, iterative re-review) and lightweight (3-persona, single pass) modes.
 
 #### pony-test-design
 
-One group of agents plans tests for your code. Another checks which bugs in your code would make the proposed tests fail and which would still let them pass. Full mode helps when you need to compare ways to test a complex feature. Lightweight mode fits a regression test for a known bug.
+Two-stage ensemble for planning meaningful tests. Counters the tendency to write tests that exercise the stdlib instead of your code. Has full (8-persona) and lightweight (5-persona) modes.
 
 #### pony-pbt-patterns
 
@@ -111,7 +99,7 @@ These skills are internal plumbing used by the ensemble skills above. You don't 
 
 #### pony-ensemble
 
-The mechanical process for producing higher-confidence outputs through decorrelated reasoning paths. Multiple agents work the same problem with different attention focuses, then a synthesizer integrates their outputs.
+The mechanical process for producing higher-confidence outputs through decorrelated reasoning paths. Multiple agents work the same problem with different attention focuses, then a synthesizer integrates their outputs. This is infrastructure — `pony-software-design`, `pony-code-review`, and `pony-test-design` build on it.
 
 #### pony-synthesize
 
