@@ -15,7 +15,7 @@ This is a Pony project. The ponylang org maintains a set of LLM coding skills. G
   python install.py
   ```
 
-- **Already set up?** If you used the installer, run `git pull` and then `python install.py` in your original `llm-skills` clone. Use the same `--claude` or `--codex` flags you used to install. This also migrates skills linked by the old installer. If you set up the skills another way, follow the update steps for that setup.
+- **Already set up?** Make sure you're on the latest. If you installed with the script above, `git pull` in the directory where you cloned `llm-skills` and the symlinked skills update automatically — if you set them up another way, refresh them however that setup expects.
 
 See the [llm-skills README](https://github.com/ponylang/llm-skills) for details and other harnesses.
 
@@ -27,12 +27,6 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Prose model
 
 If you are running on an Anthropic model, use `claude-opus-4-6` for writing comments, documentation, and other prose. Prose quality from Anthropic models dropped starting with Opus 4.7 and has gotten worse with each subsequent release.
-
-## Writing non-blog pages
-
-Before drafting or revising a non-blog page, sample pages from several parts of the website. Draw from Discover, Learn, Use, FAQ, Community, and Contribute. Read a mix of explanations, answers, instructions, and advice. Examples include the discussion of shared mutable data in [Why Pony?](docs/discover/why-pony.md), the answer about green threads in the [runtime FAQ](docs/faq/runtime.md), and the steps for contributors in [Triaging Issues](docs/contribute/triage.md). In the [Pony Performance Cheat Sheet](docs/use/performance/pony-performance-cheat-sheet.md), notice how the author gives advice and asks you to measure its effect on your own program. Look for what carries across the samples in how writers address readers, introduce technical terms, and explain why something matters. Exclude everything under `docs/blog/` from this calibration.
-
-Then choose pages that serve an audience and purpose close to yours. For a newcomer seeking help, [Getting Help](docs/learn/getting-help.md) is one example. Compare a paragraph of your draft with those pages. Check what knowledge you assume, how much detail you give, and whether the reader can use the explanation.
 
 ## llms.txt
 
