@@ -41,6 +41,8 @@ use:
   - path: use/testing
     label: Testing
     children:
+    - path: use/testing/mutation-testing
+      label: Mutation Testing
     - path: use/testing/coverage-reports
       label: Coverage Reports
   - path: use/debugging
