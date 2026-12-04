@@ -5,28 +5,10 @@ MkDocs-based website for the Pony programming language.
 <!-- contributor-only -->
 ## Contributing with an AI assistant
 
-This is a Pony project. The ponylang org maintains a set of LLM coding skills. Get set up with them before contributing:
-
-- **Not set up yet?** Install them once:
-
-  ```bash
-  git clone https://github.com/ponylang/llm-skills.git
-  cd llm-skills
-  python install.py
-  ```
-
-- **Already set up?** If you used the installer, run `git pull` and then `python install.py` in your original `llm-skills` clone. Use the same `--claude` or `--codex` flags you used to install. This also migrates skills linked by the old installer. If you set up the skills another way, follow the update steps for that setup.
-
-See the [llm-skills README](https://github.com/ponylang/llm-skills) for details and other harnesses.
-
-When you start working on this project, load the `pony-skills` skill — it tells your assistant which Pony skill to use for each task.
+Load the `pony-skills` skill when you start work on this project (see [ponylang/llm-skills](https://github.com/ponylang/llm-skills) to install or update it). Use the Pony skills it identifies for your task.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md).
 <!-- /contributor-only -->
-
-## Prose model
-
-If you are running on an Anthropic model, use `claude-opus-4-6` for writing comments, documentation, and other prose. Prose quality from Anthropic models dropped starting with Opus 4.7 and has gotten worse with each subsequent release.
 
 ## Writing non-blog pages
 
@@ -113,7 +95,7 @@ date: YYYY-MM-DDTHH:MM:SS-04:00
 6. `---` separator
 7. Footer boilerplate (always the same):
 
-```
+```markdown
 _Last Week In Pony_ is a weekly blog post to catch you up on the latest news for the Pony programming language. To learn more about Pony, check out [our website](https://ponylang.io) or our [Zulip community](https://ponylang.zulipchat.com).
 
 Got something you think should be featured? There's a GitHub issue for that! Add a comment to the [open "Last Week in Pony" issue](https://github.com/ponylang/ponylang-website/issues?q=is%3Aissue+is%3Aopen+label%3Alast-week-in-pony).
