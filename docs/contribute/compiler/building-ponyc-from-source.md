@@ -16,7 +16,7 @@ ctest --preset release -L ci-core      # Run the compiler, runtime, and stdlib t
 sudo cmake --install build/build_release   # Install to /usr/local
 ```
 
-`cmake -P lib/build-libs.cmake` only needs to run once. You'll need to rerun it if the vendored LLVM submodule changes or if you delete the `build` directory. To speed up the LLVM build, pass `-DJOBS` (LLVM is memory-hungry, so keep it modest):
+The libraries build downloads the LLVM source archive pinned by ponyc, checks its SHA-256, and applies Pony's patches. Run it again if the archive, patches, or libraries build settings change, or if you delete the `build` directory. To speed up the LLVM build, pass `-DJOBS` (LLVM is memory-hungry, so keep it modest):
 
 ```bash
 cmake -DJOBS=6 -P lib/build-libs.cmake
