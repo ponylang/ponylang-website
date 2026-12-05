@@ -18,6 +18,7 @@ arkh
 armhf
 Armv
 ASIO
+aSLACRadio
 Athaydes
 Aturley
 aturley's
@@ -77,6 +78,7 @@ Darach
 Datalog
 Découverte
 Deligiannis
+Delima
 derpy
 desugared
 devirtualization
@@ -113,6 +115,7 @@ footgun
 footguns
 Fritchie
 Fritchie's
+fuckton
 Gebbie
 Gergely
 gefingerpoken
