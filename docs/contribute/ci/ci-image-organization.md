@@ -18,9 +18,9 @@ Most CI images are named according to the following pattern
 
 `ponylang/REPO-ci-INFORMATIONAL:YYYYMMDD`
 
-for example, a ponyc x86-64-pc-windows-msvc-builder image created on July 2nd, 2020 would have the name:
+for example, a ponyc ubuntu26.04-builder image created on October 16, 2026 would have the name:
 
-- `ponylang/ponyc-ci-x86-64-pc-windows-msvc-builder:20200702`
+- `ponylang/ponyc-ci-ubuntu26.04-builder:20261016`
 
 and a shellcheck image that is shared across repos and was generated on January 1, 2018 would have the name:
 
