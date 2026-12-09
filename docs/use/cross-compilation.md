@@ -71,13 +71,13 @@ If auto-detection fails, ponyc tells you which paths it searched and asks you to
 
 ## Supported Targets
 
-These targets are tested in ponyc's CI and have step-by-step setup guides:
+These targets have step-by-step setup guides:
 
 - [RISC-V 64-bit Linux (glibc)](cross-compilation/riscv64-linux.md)
 - [ARM Linux (glibc, soft-float)](cross-compilation/arm-linux.md)
 - [ARM Linux (glibc, hard-float)](cross-compilation/armhf-linux.md)
 
-Other Linux targets may work with the appropriate triple, sysroot, and runtime build, but these three are the ones we actively test.
+ponyc's CI tests RISC-V 64-bit Linux. It tests no other cross-compilation target. 32-bit ARM is a best-effort target: CI doesn't test it, but we build and test it periodically on real hardware. Other Linux targets may work with the appropriate triple, sysroot, and runtime build.
 
 ## Verifying with QEMU
 

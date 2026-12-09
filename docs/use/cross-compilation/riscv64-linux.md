@@ -1,6 +1,6 @@
 # RISC-V 64-bit Linux
 
-This guide covers cross-compiling Pony programs from an x86-64 Linux host to RISC-V 64-bit Linux (glibc). These are the same steps ponyc's CI uses to test RISC-V support.
+This guide covers cross-compiling Pony programs from an x86-64 Linux host to RISC-V 64-bit Linux (glibc). ponyc's CI tests RISC-V support by cross-compiling the standard library tests and running them under QEMU, except the `net` package tests.
 
 ## Install the Cross-Toolchain
 
