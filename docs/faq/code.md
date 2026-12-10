@@ -1,6 +1,6 @@
 # Code
 
-## How can I turn a `ref` into a `val`? {:id="ref-to-val"}
+## How can I turn a `ref` into a `val`? {#ref-to-val}
 
 Generally, you can't.
 
@@ -8,7 +8,7 @@ A `ref` may have any number of untracked mutable aliases, so it can't be declare
 
 Similarly, a `ref` may sometimes be "lifted" to a `val` capability if it was created in the isolated region formed by a `recover` block, from which the compiler guarantees that no mutable references can leak. See [the recover section of the tutorial](https://tutorial.ponylang.io/capabilities/recovering-capabilities.html) for more information.
 
-## What does `Foo()` do if my `Foo` class has both `create()` and `apply()` methods? Does it call both? {:id="Foo()-create-apply"}
+## What does `Foo()` do if my `Foo` class has both `create()` and `apply()` methods? Does it call both? {#Foo()-create-apply}
 
 Yes, it calls both. However perhaps not in the way you imagine.
 
@@ -43,7 +43,7 @@ Check out [the example program in the Pony Playground](https://playground.ponyla
 
 For more information see the [Sugar](https://tutorial.ponylang.io/expressions/sugar.html) section of the the tutorial.
 
-## How can I write code that works for every kind of Number in Pony? {:id="code-for-all-numbers"}
+## How can I write code that works for every kind of Number in Pony? {#code-for-all-numbers}
 
 If you want to support all kinds of numeric types for which Pony supports there are three ways to approach this problem:
 
@@ -97,7 +97,7 @@ primitive OneForAllCombined
 
 **Nice!**
 
-## How do I create global constants or singletons? {:id="global-constants"}
+## How do I create global constants or singletons? {#global-constants}
 
 Use primitives. A primitive in Pony is a singleton with no fields. It's always `val`, so it's globally readable and immutable. That makes it a natural fit for constants.
 
@@ -117,7 +117,7 @@ If you need shared read-only data that's expensive to construct, a large lookup 
 
 For more on primitives, see the [Primitives](https://tutorial.ponylang.io/types/primitives.html) section of the tutorial and the [Global Function](https://patterns.ponylang.io/code-sharing/global-function.html) pattern.
 
-## How do I debug Pony programs? {:id="debugging"}
+## How do I debug Pony programs? {#debugging}
 
 Most people start with printf-style debugging, and the standard library's `Debug` primitive makes that easy. `Debug` output only appears when you compile with `ponyc --debug`. In a release build, `Debug` calls compile out entirely. Zero cost.
 
@@ -125,7 +125,7 @@ When you need a step debugger, Pony compiles to native code with standard DWARF 
 
 There's more in the [Debugging](../use/debugging.md) section of this website.
 
-## How do I wait for an actor to finish? {:id="wait-for-actor"}
+## How do I wait for an actor to finish? {#wait-for-actor}
 
 You don't. Pony is asynchronous. There is no way to block one actor while waiting for another.
 
@@ -135,7 +135,7 @@ The [`counter`](https://github.com/ponylang/ponyc/tree/main/examples/actors/coun
 
 If you need to coordinate across many actors, the [`ponylang/fork_join`](https://github.com/ponylang/fork_join) library provides a fork-join coordination pattern. For more on asynchronous coordination patterns in general, see the [Actor Promise](https://patterns.ponylang.io/async/actorpromise.html) section of the Pony Patterns book.
 
-## How do I read console input? {:id="console-input"}
+## How do I read console input? {#console-input}
 
 There's no blocking `readLine()` call in Pony. All IO is asynchronous. You set up a notifier that gets called when input arrives rather than blocking a thread to wait for it.
 
@@ -143,13 +143,13 @@ The standard library's `term` package provides `Readline` and `ReadlineNotify` f
 
 It's more code than a blocking read in most languages. That's the tradeoff for non-blocking IO.
 
-## Does Pony have reflection? {:id="reflection"}
+## Does Pony have reflection? {#reflection}
 
 No. There is no runtime reflection in Pony. You can't inspect an object's fields or methods at runtime the way you would in Java or C#.
 
 If you need to serialize objects, build string representations, or do anything else that reflection typically handles, you write it by hand. There is an [open RFC issue](https://github.com/ponylang/rfcs/issues/57) for adding reflection, but designing reflection that doesn't violate Pony's safety guarantees is hard. No one has taken it on yet.
 
-## Why can't I use `env` outside of `Main`? {:id="env-outside-main"}
+## Why can't I use `env` outside of `Main`? {#env-outside-main}
 
 Because that would be ambient authority. Pony is a capability-secure language. Access to the network, the filesystem, `stdout` — these are capabilities that have to be explicitly passed to whoever needs them. Nothing gets them for free.
 
@@ -157,7 +157,7 @@ If an actor or class needs to print, pass it an `OutStream`. If it needs file ac
 
 For more on this design, see the [Object Capabilities](https://tutorial.ponylang.io/object-capabilities/object-capabilities.html) section of the tutorial.
 
-## What's the difference between `_final()` and `dispose()`? {:id="final-vs-dispose"}
+## What's the difference between `_final()` and `dispose()`? {#final-vs-dispose}
 
 Timing.
 
@@ -167,19 +167,19 @@ Timing.
 
 Use `dispose()` when you need timely cleanup — closing file handles, releasing locks, shutting down connections. Use `_final()` as a safety net for resources that must eventually be released even if someone forgets to call `dispose()`.
 
-## Why is `this` a `tag` in a constructor? {:id="this-tag-in-constructor"}
+## Why is `this` a `tag` in a constructor? {#this-tag-in-constructor}
 
 Because the object isn't fully initialized yet. If you could pass `this` as a `ref` during construction, you'd hand out a reference to an object whose fields aren't all set. That's a safety hole.
 
 The compiler tracks field initialization. Before all fields are set, `this` is `tag` when used as a value. You can read and write fields on it, but you can't pass it to something that expects a `ref`. Once every field has been initialized, `this` becomes `ref` for the rest of the constructor body.
 
-## Is there something like `sleep` or delayed execution? {:id="delayed-execution"}
+## Is there something like `sleep` or delayed execution? {#delayed-execution}
 
 There's no `sleep` in Pony. Blocking a scheduler thread would prevent other actors from running.
 
 Instead, use `Timer` and `Timers` from the standard library's `time` package. You create a timer with a notifier, an initial delay, and an optional repeat interval. When the timer fires, it calls your notifier's `apply` method. The [`timers`](https://github.com/ponylang/ponyc/tree/main/examples/actors/timers) example in `ponylang/ponyc` shows the setup, and the [Waiting](https://patterns.ponylang.io/async/waiting.html) pattern in the Pony Patterns book walks through the approach in detail.
 
-## Why doesn't Pony have typed errors? {:id="typed-errors"}
+## Why doesn't Pony have typed errors? {#typed-errors}
 
 This question usually means "typed exceptions," and the first thing to understand is that Pony doesn't have exceptions at all. Pony's `error` is not an exception. It doesn't carry a value and there's no hierarchy of error types to match against. A partial function either produces a value or it errors. That's it.
 
@@ -187,7 +187,7 @@ If you need to communicate what went wrong, use a union return type. A function 
 
 For more on how Pony's error model works, see the [Errors](https://tutorial.ponylang.io/expressions/errors.html) section of the tutorial.
 
-## Why doesn't `Array` implement `Equatable`? {:id="array-equatable"}
+## Why doesn't `Array` implement `Equatable`? {#array-equatable}
 
 Because then everything you put in an array would have to implement `Equatable` too.
 
