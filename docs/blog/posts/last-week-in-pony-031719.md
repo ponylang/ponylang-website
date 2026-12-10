@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "The Pony Development Sync calendar has moved from groups.io to a new Google calendar. An RFC to add a hard_close method to TCPConnection is ready for vote."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 17, 2019"

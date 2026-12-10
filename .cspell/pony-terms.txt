@@ -98,6 +98,7 @@ eeerrr
 Effity
 Eleskin
 emscripten
+epiceric
 epoll
 equestria
 equestuia
@@ -192,6 +193,7 @@ knowably
 Konicki
 kqueue
 Kristoffer
+Krognol
 Krylls
 kulibali
 Kwok
@@ -266,6 +268,8 @@ ONNX
 ooey
 Ooops
 OOPSLA
+oraoto
+ponyjson
 Øredev
 Orien
 Orosz

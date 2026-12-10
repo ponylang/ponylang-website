@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Kevin Hoffman joins the community with three blog posts and an RFC, and the My First Pony blog series launches. Explicit partial calls are landing soon."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 16, 2017"

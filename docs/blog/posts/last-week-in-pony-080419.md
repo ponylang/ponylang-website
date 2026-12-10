@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Nightly builds of ponyc and stable need testers. ponylang/http 0.2.2 and ponylang/changelog-tool 0.3.0 are out, and main.actor needs JS and CSS help."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 4, 2019"

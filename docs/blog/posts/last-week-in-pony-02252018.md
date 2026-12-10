@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "A new RFC proposes compile time expressions, a preparation step for value dependent types."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 25, 2018"

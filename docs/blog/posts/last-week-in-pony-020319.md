@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the only news is a new RFC, the Standard lib prime proposal."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 3, 2019"

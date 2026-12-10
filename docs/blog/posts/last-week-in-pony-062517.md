@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-06-25T07:35:34-04:00
-description: Last week's Pony news, reported this week.
+description: "Video of Sylvan's Curry On talk, Pony: 714 Days Later, is available. A first version of the CLI syntax RFC has been merged to main."
 draft: false
 title: Last Week in Pony - June 25, 2017
 slug: "last-week-in-pony---june-25-2017"

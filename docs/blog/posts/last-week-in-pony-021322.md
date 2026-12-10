@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: ""
+description: "Pony 0.48.0 has been released with a fix for a rare runtime crash, and ponylang/ponyup is now available for Windows. Three RFCs entered final comment period."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 13, 2022"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.24.4 is out, and upgrading is recommended. ponylang/sublime-pony gets fixes, and ponylang/ponylang-mode 0.0.11 for Emacs should be on MELPA."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 5, 2018"

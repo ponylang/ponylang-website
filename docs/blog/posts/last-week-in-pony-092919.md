@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.32.0 is out. The CudaText editor now has a lexer for Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 29, 2019"

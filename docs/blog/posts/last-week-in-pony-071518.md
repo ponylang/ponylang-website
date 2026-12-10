@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "ponyc gets automated CI for non x86-64 Linux platforms. ponylang/pony-stable is getting a new name, and Andrew Turley shares his Pony workshop material."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 15, 2018"

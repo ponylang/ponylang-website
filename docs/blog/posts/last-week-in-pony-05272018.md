@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.22.0 has been released with breaking changes, followed by 0.22.1 and 0.22.2. ponylang/pony-stable 0.1.2 is out too."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 27, 2018"

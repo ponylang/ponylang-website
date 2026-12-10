@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "The RFC 61 modulo and floored division operators are merged to ponyc. ponylang/pony-stable 0.2.0 is out, and pony-ctags moves to ponylang/pony-ctags."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 10, 2019"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Alpine Linux support lands on ponyc main for Pony 0.16.0, and LLVM 4.0 support is on the way. The #write gencap RFC is approved."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 23, 2017"

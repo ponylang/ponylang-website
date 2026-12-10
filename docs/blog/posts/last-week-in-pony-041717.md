@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-04-18T07:11:02-04:00
-description: Last week's Pony news, reported this week.
+description: "The standard library docs are back online at stdlib.ponylang.io. PRs are open for custom serialization (RFC 21) and for RapidCheck in the C codebase."
 draft: false
 title: Last Week in Pony - April 17, 2017
 slug: "last-week-in-pony---april-17-2017"

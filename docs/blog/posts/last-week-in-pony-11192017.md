@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Generalized runtime backpressure has been merged to ponyc main. Audio from the weekly developer sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 19, 2017"

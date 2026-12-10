@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: audio from the September 12, 2018 sync is out, and there's a ponylang channel in the Strange Loop 2018 Slack."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 16, 2018"

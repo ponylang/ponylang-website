@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Nightly builds of ponyc, stable, and corral have moved to the official Ponylang Cloudsmith nightlies repo. RFC 63, rename MaybePointer, has been approved."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 11, 2019"

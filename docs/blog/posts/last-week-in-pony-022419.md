@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Andrew Turley's WTF Ref Caps video shows an experienced Pony developer using and explaining reference capabilities."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 24, 2019"

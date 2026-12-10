@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.20.0 has been released with fixes for OSX install issues and a small breaking change to buffered.Writer. ponylang/pony-stable 0.1.1 is out."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 22, 2017"

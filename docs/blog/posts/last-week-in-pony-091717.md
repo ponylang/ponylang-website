@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.19.1 is out with lambda and array inference from RFC 45. ponylang/pony-stable is on Homebrew, and Wallaroo Labs released a Pony Kafka client."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 17, 2017"

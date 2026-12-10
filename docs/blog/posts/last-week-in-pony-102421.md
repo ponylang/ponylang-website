@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: ""
+description: "OpenSSL 1.1.1l and LibreSSL 3.4.1 test images have been added to ponylang/shared-docker."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 24, 2021"

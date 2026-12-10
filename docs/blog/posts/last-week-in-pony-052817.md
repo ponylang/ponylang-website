@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-05-28T07:18:33-04:00
-description: Last week's Pony news, reported this week.
+description: "The standard library gets a persistent set class as part of RFC 42. The sync discussed Joe's string concatenation RFC and the stateful exceptions RFC."
 draft: false
 title: Last Week in Pony - May 28, 2017
 slug: "last-week-in-pony---may-28-2017"

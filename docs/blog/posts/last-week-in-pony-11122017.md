@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Two talks feature Pony: Joe at Øredev and Alex Snaps at Devoxx Belgium. ponylang/ponyc passes 1000 closed issues."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 12, 2017"

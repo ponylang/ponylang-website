@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-06-11T00:00:01-04:00
-description: Last week's Pony news, reported this week.
+description: "The Pony standard library has an official style guide. Custom serialisation (RFC 21) and a persistent vector type have been merged to main."
 draft: false
 title: Last Week in Pony - June 11, 2017
 slug: "last-week-in-pony---june-11-2017"

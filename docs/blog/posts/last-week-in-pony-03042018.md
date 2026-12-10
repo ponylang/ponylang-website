@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "The Compile Time Expressions RFC enters final comment period. Last Weeks Playground, a weekly pick of shared Pony Playground examples, debuts."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 04, 2018"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.30.0 is out with a high-priority bug fix. ponylang/pony-stable 0.2.1 and SeanTAllen/pony-msgpack 0.2.1 are released too."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 28, 2019"

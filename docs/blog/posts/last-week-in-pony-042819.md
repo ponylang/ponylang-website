@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the recording of the April 23, 2019 Pony developer sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 28, 2019"

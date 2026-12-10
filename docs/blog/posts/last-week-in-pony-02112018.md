@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "epiceric/pony-mqtt, an MQTT client for Pony, is announced. The RFC to remove case functions is implemented and goes out with the next ponyc release."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 11, 2018"

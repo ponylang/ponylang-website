@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Sylvan Clebsch and Sean T. Allen will teach a tutorial on writing a chat system in Pony at Code Mesh LDN 2018 on November 7."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 22, 2018"

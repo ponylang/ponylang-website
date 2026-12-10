@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.33.0 is out, the first ponyc release available as tar.gz packages for x86-based Linux. The Pony Playground is still offline."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 3, 2019"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "A quiet week: no RFC progress and no Pony Development Sync. The class and actor field docstrings RFC has an implementation waiting for review."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 18, 2018"

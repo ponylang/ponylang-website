@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "The Pony development sync moves to Tuesdays at noon Eastern, starting October 9. The Emacs rmsbolt extension now supports Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 7, 2018"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.19.3 is out with eight bug fixes and no breaking API changes. Two RFC issues opened, including docstrings for class and actor members."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 15, 2017"

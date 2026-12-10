@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "There's a new Pony tutorial website. The modulo operator RFC has been approved, and a new RFC proposes removing traits."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 14, 2019"

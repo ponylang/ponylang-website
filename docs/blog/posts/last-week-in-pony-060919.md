@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.28.1 is out. The Zulip community passes 200 members, and the Remove Traits from Pony RFC enters final comment period."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 9, 2019"

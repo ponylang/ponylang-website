@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.27.0 has been released. Carl Quinn has been invited to become a Pony committer, and the IRC channel is deprecated in favor of Zulip."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 3, 2019"

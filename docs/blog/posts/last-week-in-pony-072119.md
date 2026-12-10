@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/crypto, ponylang/glob, ponylang/net-ssl and ponylang/regex moved out of the standard library into their own repositories."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 21, 2019"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "LLVM 7.0 support has been merged to ponyc main, though LLVM 3.9.1 is still the recommended version. There's also a 4-hour video of someone learning Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 17, 2019"

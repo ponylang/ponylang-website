@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "Theodus/pony-benchmark arrives as the successor to PonyBench. New RFCs propose removing the HTTP server from the standard library and removing case functions."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 14, 2018"

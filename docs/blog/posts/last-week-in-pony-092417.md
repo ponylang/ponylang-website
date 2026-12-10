@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "ponylang/pony-stable, the Pony dependency manager, has its first release, 0.1.0. The ponyc repository has reached 100 contributors."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 24, 2017"

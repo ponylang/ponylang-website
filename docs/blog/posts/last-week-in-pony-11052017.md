@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Roberto Dip's brief dive into Pony sparks discussion on Lobsters and Reddit about how Pony handles integer division by zero."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 5, 2017"

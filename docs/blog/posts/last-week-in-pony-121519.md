@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.33.1 is out. Four new code reuse patterns join the Pony Patterns book, and ponylang/appdirs 0.1.0 is released."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 15, 2019"

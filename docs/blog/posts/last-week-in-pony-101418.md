@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.25.0 has been released with high-priority bug fixes and partial integer math operators. Pony is now a member project of Open Collective."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 14, 2018"

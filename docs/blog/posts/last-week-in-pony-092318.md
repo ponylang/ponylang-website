@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "The Pony website is moving from ponylang.org to ponylang.io because the old domain can't be transferred. Redirects from the old domain are planned."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 23, 2018"

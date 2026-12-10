@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "A new JSON parser, Krognol/ponyjson, was announced. A ponyc PR that embeds source code listings in generated documentation was merged to main."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 04, 2018"

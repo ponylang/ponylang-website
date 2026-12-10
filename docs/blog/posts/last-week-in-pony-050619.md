@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the Range Redesign RFC entered final comment period, and ponylang/ponyc and ponylang/pony-stable have beginner friendly issues."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 6, 2019"

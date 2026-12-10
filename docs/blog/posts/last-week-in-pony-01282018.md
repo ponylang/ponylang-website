@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "Kristoffer Grönlund's Everyone gets a Pony! talk from Linux Conf Australia is on YouTube. James Bracey started a Pony Cassandra client."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 28, 2018"

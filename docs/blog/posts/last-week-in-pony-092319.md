@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Sylvan Clebsch and Sean T. Allen will give Pony training at Code Mesh LDN. Andrew Turley led a Pony unsession at Strange Loop."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 23, 2019"

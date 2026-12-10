@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Three new RFCs: move Hashable to builtin, IP address classes, and make Env root not optional. Audio from the January 7 Pony sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 12, 2020"

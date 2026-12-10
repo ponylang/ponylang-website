@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.16.1 and 0.17.0 have been released. 0.17.0 adds support for building with GCC 7 on Linux. RFCs 35, 44 and 46 have been implemented."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 6, 2017"

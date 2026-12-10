@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: audio for the November 6, 2018 Pony sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 11, 2018"

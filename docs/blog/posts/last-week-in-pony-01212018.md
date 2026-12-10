@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "Ponyc 0.21.3 has been released with bug fixes, including one for dynamic scheduler scaling. OpenSSL 1.1 support was merged to main, and ii8/pony-cbor was announced."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 21, 2018"

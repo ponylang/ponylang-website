@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, Christmas Edition."
+description: "Pony 0.21.0 has been released. mfelsche/ponycheck 0.2.0, a property-based testing library for Pony, is out too."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 24, 2017"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "After a vote, ponylang/pony-stable will be renamed to Tack. Pony's integer division by zero returning zero set off an internet kerfuffle."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 12, 2018"

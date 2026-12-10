@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/ponyup 0.5.0 supports the macOS builds of ponyc. Update ponyup even if you use Linux."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 5, 2020"

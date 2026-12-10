@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: ""
+description: "Pony 0.47.0 is out with a breaking change that disallows private methods on interfaces, and several libraries released updates to match. Three new RFCs were opened."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 6, 2022"

@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-04-30T13:34:01-04:00
-description: Last week's Pony news, reported this week.
+description: "Pony 0.13.2 is out with bug fixes for edges of the type system. The core team is discussing whether to stop making pre-built Linux binaries."
 draft: false
 title: Last Week in Pony - April 30, 2017
 slug: "last-week-in-pony---april-30-2017"

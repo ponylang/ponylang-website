@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "kulibali and aturley continue Advent of Code in Pony. The RFC for a modulo operator enters final comment period."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 16, 2018"

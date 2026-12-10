@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news."
+description: "ponyc deprecates support for LLVM 3.7.1 and 3.8.1. ponylang/changelog-tool 0.2.1 and 0.2.2 are out, and the tool is now on Docker Hub."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 07, 2018"

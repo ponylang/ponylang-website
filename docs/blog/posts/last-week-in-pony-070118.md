@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.24.0 has been released with high-priority bug fixes and breaking changes. Andrew Turley is giving Pony tutorials at ICFP and in New York City."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 1, 2018"

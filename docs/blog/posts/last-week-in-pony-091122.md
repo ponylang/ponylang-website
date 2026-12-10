@@ -2,7 +2,7 @@
 draft: false
 authors:
   - red
-description: ""
+description: "Ponyc 0.51.2 has been released with RISC-V support. A pure Pony PostgreSQL driver is set to become an official Ponylang project."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 11th, 2022"

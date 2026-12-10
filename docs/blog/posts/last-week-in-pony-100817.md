@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Pony takes part in Hacktoberfest with a set of starter issues. Bambang Purnomosidi wrote about using the latest ponyc on Arch Linux."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 08, 2017"

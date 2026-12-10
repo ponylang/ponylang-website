@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/ponyup 0.2.0 is out. The weekly sync moves to Tuesdays at 11am PST (2pm EST)."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 8, 2019"

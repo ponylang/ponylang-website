@@ -2,7 +2,7 @@
 draft: false
 authors:
   - red
-description: ""
+description: "ponyc 0.51.3 and seantallen-org/lori 0.3.0 are out. Office Hours makes progress on ponylang/postgres, the future official PostgreSQL library for Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 9th, 2022"

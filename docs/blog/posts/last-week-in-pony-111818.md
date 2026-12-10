@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "The first Berlin Ponylang Meetup has been announced for December 4th. A new RFC proposes a modulo operator."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 18, 2018"

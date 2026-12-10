@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: SeanTAllen/pony-msgpack 0.2.0 adds a lower level API for decoding MessagePack data."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 10, 2017"

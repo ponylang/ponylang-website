@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/ponyup 0.3.1 and ponylang/corral 0.3.0 have been released. Ryan A. Hagenson has joined the Pony organization as a committer."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 22, 2019"

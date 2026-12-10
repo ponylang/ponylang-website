@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Theo Butler, Andrew Turley and Gordon Tisher joined the Pony core team. CI and release automation got many improvements."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 10, 2019"

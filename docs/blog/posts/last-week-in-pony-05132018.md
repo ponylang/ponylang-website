@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: audio from the May 9 Pony Development Sync and a list of RFCs still in the pipeline."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 13, 2018"
