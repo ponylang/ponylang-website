@@ -9,7 +9,7 @@ categories:
 draft: false
 ---
 
-This is the third post in a short series on finite recursive type aliases in Pony. The [first post](/blog/posts/eleven-years-to-a-finite-recursive-type-alias.md) told the story of the eleven years it took to allow them. The [second post](/blog/posts/meet-tarjans-scc.md) laid out the algorithm that decides which recursive aliases are legal.
+This is the third post in a short series on finite recursive type aliases in Pony. The [first post](eleven-years-to-a-finite-recursive-type-alias.md) told the story of the eleven years it took to allow them. The [second post](meet-tarjans-scc.md) laid out the algorithm that decides which recursive aliases are legal.
 
 That algorithm is correct. Correct isn't enough. Past a certain size, a tangle of type aliases that all refer to each other sent the compiler's type checker into exponential work. Slow at first. Then, on a bigger tangle, eleven minutes of churning with no end in sight. The compiler wasn't rejecting these programs — the algorithm accepts them. It just couldn't finish checking them in any reasonable time.
 
@@ -103,7 +103,7 @@ Even for them, it doesn't close the gap. SCC-50 lands at about 16 seconds, over 
 
 That's the subtype side. The other part is the legality pass, the compiler pass that runs the legality algorithm and accepts or rejects each recursive alias. It had its own blow-ups, in code the subtype work never touched.
 
-One of its rules is about where the recursion sits in an alias's body. Recursion that passes through a class like `Array` is fine — the contents live behind a pointer, so the value has a fixed size. Recursion straight through a union arm is not, because a value of that type would have to contain itself with no pointer in between, and nothing finite can. The pass builds a graph of the no-pointer references and searches it for a cycle. A cycle there is an alias whose value can't be laid out in memory, and it's rejected. (The [second post](/blog/posts/meet-tarjans-scc.md) has the full rule and the cases it covers.)
+One of its rules is about where the recursion sits in an alias's body. Recursion that passes through a class like `Array` is fine — the contents live behind a pointer, so the value has a fixed size. Recursion straight through a union arm is not, because a value of that type would have to contain itself with no pointer in between, and nothing finite can. The pass builds a graph of the no-pointer references and searches it for a cycle. A cycle there is an alias whose value can't be laid out in memory, and it's rejected. (The [second post](meet-tarjans-scc.md) has the full rule and the cases it covers.)
 
 My first version of that search, in `check_base_cases`, marked only the nodes on the current DFS path — the route from the start node to where the walk is right now. It kept no record of the nodes it had already finished with. So a node reachable by two different routes had its whole subtree walked twice, once for each route, and a node reachable by many routes was walked many times over. On a dense graph — an ordinary sum-type modeling shape, with lots of aliases pointing at a handful of common ones — that compounds into 2<sup><em>V</em></sup> time. About 52 seconds in the legality pass alone at thirty-two aliases.
 

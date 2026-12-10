@@ -177,7 +177,7 @@ class ZipCode
     _zip = zip
 ```
 
-The problem with our right and proper OO version that avoids primitive obsession are that you are going to end up creating a new object. Do that in a hot path, and it will add up. As we said earlier, [watch your allocations](#avoid-allocations)!
+The problem with our right and proper OO version that avoids primitive obsession are that you are going to end up creating a new object. Do that in a hot path, and it will add up. As we said earlier, [watch your allocations](pony-performance-cheat-sheet.md#avoid-allocations)!
 
 Perhaps our zip code example feels a little contrived? Here's another one. It's a somewhat familiar pattern to avoid using floating point numbers to represent monetary values. That's wise, floating point numbers are not good for accuracy, and most of us want our monetary calculations to be accurate. A standard solution to this problem might look like the `Money` class below:
 
@@ -315,11 +315,11 @@ To minimize the impact of garbage collection on your application, you'll need to
 
 - Watch your allocations!
 
-If you don't allocate it, you don't have to collect it. Yaya, we [mentioned this already](#avoid-allocations); but really, it's an important component of your application's performance profile.
+If you don't allocate it, you don't have to collect it. Yaya, we [mentioned this already](pony-performance-cheat-sheet.md#avoid-allocations); but really, it's an important component of your application's performance profile.
 
 - Avoid sending objects between actors when you can
 
-Remember our earlier [primitive obsession](#primitive-obsession) conversation? Here's another example of where primitive obsession can be your performance friend. Sending a "money tuple" like
+Remember our earlier [primitive obsession](pony-performance-cheat-sheet.md#primitive-obsession) conversation? Here's another example of where primitive obsession can be your performance friend. Sending a "money tuple" like
 
 ```pony
 // "money tuple"
@@ -448,7 +448,7 @@ In addition to scheduler threads, each Pony program also has an ASIO thread that
 
 For some workloads, hyper-threading improves performance, for others, it can not affect or can hurt performance. You should test your application with hyper-threading enabled and disabled. As a general rule of thumb, hyper-threading can often improve performance of your application if it's memory-bound and harm performance if it's CPU-bound. If you aren't familiar with hyper-threading, the [hyper-threading Wikipedia entry](https://en.wikipedia.org/wiki/Hyper-threading) is a good place to start.
 
-If you are following our ["pin your scheduler threads"](#pin-your-threads) advice, you want to be especially aware of hyper-threading. If you have hyper-threading on, your operating system might be seeing logical cores from hyper-threading as real physical cores. Don't be fooled. If you want to maximize performance by pinning threads to a CPU, you probably want to turn off hyperthreading. Be especially wary in environments like AWS that present "virtual CPUs" aka VCPUs. In the case of AWS, your 8 VCPUs are 4 real cores and 4 hyper-threads. You only want to be using the real cores, not the hyper-threads.
+If you are following our ["pin your scheduler threads"](pony-performance-cheat-sheet.md#pin-your-threads) advice, you want to be especially aware of hyper-threading. If you have hyper-threading on, your operating system might be seeing logical cores from hyper-threading as real physical cores. Don't be fooled. If you want to maximize performance by pinning threads to a CPU, you probably want to turn off hyperthreading. Be especially wary in environments like AWS that present "virtual CPUs" aka VCPUs. In the case of AWS, your 8 VCPUs are 4 real cores and 4 hyper-threads. You only want to be using the real cores, not the hyper-threads.
 
 ### Tune your operating system {#tune-your-os}
 

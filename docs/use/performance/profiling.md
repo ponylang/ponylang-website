@@ -1,6 +1,6 @@
 # Profiling Pony Programs
 
-Pony compiles to native binaries. You profile Pony programs with the same tools you'd use for C or C++ — `perf` on Linux, Instruments on macOS, Callgrind anywhere Valgrind runs. No special runtime build is needed for `perf` or Instruments. Callgrind requires a custom `ponyc` build (see [below](#callgrind)). No Pony-specific profiler.
+Pony compiles to native binaries. You profile Pony programs with the same tools you'd use for C or C++ — `perf` on Linux, Instruments on macOS, Callgrind anywhere Valgrind runs. No special runtime build is needed for `perf` or Instruments. Callgrind requires a custom `ponyc` build (see [below](profiling.md#callgrind)). No Pony-specific profiler.
 
 ## Compile with `--debug`
 

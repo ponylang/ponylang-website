@@ -23,9 +23,12 @@ copy instead of the external URL to avoid broken links.
 
 ## Internal Links
 
-When linking to other pages within this site, use relative markdown paths with
-`.md` extensions (e.g., `../use/debugging/pony-lldb-cheat-sheet.md`), not
-URL-style paths (e.g., `/use/debugging/pony-lldb-cheat-sheet/`).
+When linking to other pages within this site, use paths relative to the
+linking file, with `.md` extensions (e.g.,
+`../use/debugging/pony-lldb-cheat-sheet.md`). Link to media files with relative
+paths too (e.g., `../media/papers/fast-cheap.pdf`). Never start a Markdown link
+in `docs/` with `/`: `mkdocs build` warns, and the usual Astro Markdown-link
+plugin does not rewrite such links.
 
 ## Last Week in Pony
 

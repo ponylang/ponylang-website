@@ -35,4 +35,4 @@ Compiled Pony programs accept `--pony*` runtime flags for tuning scheduler threa
 
 ## Performance Testing
 
-Performance testing is very hard to get right. Most people do it poorly. That's just a fact. The environment you use to test is very important, we suggest you take a look at the documentation we've put together for [testing Pony runtime changes](/contribute/developer-resources/performance-testing-setup.md). It might give you some inspiration for doing better testing of your own programs.
+Performance testing is very hard to get right. Most people do it poorly. That's just a fact. The environment you use to test is very important, we suggest you take a look at the documentation we've put together for [testing Pony runtime changes](../contribute/developer-resources/performance-testing-setup.md). It might give you some inspiration for doing better testing of your own programs.

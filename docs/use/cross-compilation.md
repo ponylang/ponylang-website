@@ -20,7 +20,7 @@ Cross-compiling a Pony program requires three things:
 
 ## Building the Cross-Compiled Runtime
 
-Until pre-built runtimes ship with ponyc releases, you need to build the runtime from the ponyc source. This needs the LLVM libraries built, but not a full native ponyc — you compile your program with your host `ponyc` (a ponyup install or a from-source build, as covered in [What You Need](#what-you-need) above).
+Until pre-built runtimes ship with ponyc releases, you need to build the runtime from the ponyc source. This needs the LLVM libraries built, but not a full native ponyc — you compile your program with your host `ponyc` (a ponyup install or a from-source build, as covered in [What You Need](cross-compilation.md#what-you-need) above).
 
 ```bash
 git clone https://github.com/ponylang/ponyc.git

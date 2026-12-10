@@ -59,7 +59,7 @@ A routing index for the other skills. Load it — or reference it from a project
 
 The Pony language reference. Covers the capabilities table, subtyping rules, viewpoint adaptation, common gotchas, property-based testing patterns, and standard library pitfalls. Behind the quick reference, deeper documents are available for the LLM to read on demand: Pony research papers in PDF form, type-system and runtime/GC synopses distilled from them, and snapshots of the tutorial, patterns cookbook, and main website.
 
-The reference documentation updates nightly from the Pony website and tutorial. Follow the [update steps](#updating) to get the latest copy.
+The reference documentation updates nightly from the Pony website and tutorial. Follow the [update steps](llm-skills.md#updating) to get the latest copy.
 
 ### Project Conventions
 
@@ -91,7 +91,7 @@ When your assistant reviews code or documentation as part of preparing a pull re
 
 #### pony-docs-review
 
-Use this for documentation-only changes. Reviewers check the text against the source and look for steps a reader would need to supply on their own. A new tutorial section warrants full mode. Correcting a factual error on one page fits lightweight mode. Both modes follow the same review process as [pony-code-review](#pony-code-review).
+Use this for documentation-only changes. Reviewers check the text against the source and look for steps a reader would need to supply on their own. A new tutorial section warrants full mode. Correcting a factual error on one page fits lightweight mode. Both modes follow the same review process as [pony-code-review](llm-skills.md#pony-code-review).
 
 #### pony-test-design
 

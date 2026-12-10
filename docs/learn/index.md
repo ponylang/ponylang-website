@@ -7,7 +7,7 @@ Pony works.
 
 Once you're comfortable with the basics, the [Pony Patterns](https://patterns.ponylang.io)
 cookbook and [standard library documentation](https://stdlib.ponylang.io) are
-good next steps. The [cheat sheet](/media/cheatsheet/pony-cheat-sheet.pdf)
+good next steps. The [cheat sheet](../media/cheatsheet/pony-cheat-sheet.pdf)
 is handy to keep nearby as a quick reference.
 
 [Reference capabilities](reference-capabilities.md) are the concept most

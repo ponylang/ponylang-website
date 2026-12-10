@@ -2,15 +2,15 @@
 
 ## How'd Pony come to be? {:id="early-history"}
 
-Check out ["An Early History of Pony"](/blog/posts/early-history-of-pony.md).
+Check out ["An Early History of Pony"](../blog/posts/early-history-of-pony.md).
 
 ## Why's it called "Pony"? {:id="why-the-name-pony"}
 
-Interesting question. We hear that a lot. If you read enough of ["An Early History of Pony"](/blog/posts/early-history-of-pony.md), you'll get your answer.
+Interesting question. We hear that a lot. If you read enough of ["An Early History of Pony"](../blog/posts/early-history-of-pony.md), you'll get your answer.
 
 ## What makes Pony different? {:id="how-is-pony-different"}
 
-See ["What makes Pony different"](/discover/what-makes-pony-different.md).
+See ["What makes Pony different"](../discover/what-makes-pony-different.md).
 
 ## How is Pony different than Erlang/Elixir? {:id="erlang-elixir-comparison"}
 
@@ -18,7 +18,7 @@ The answer is deep and complicated. Fortunately, Scott Fritchie went to a great 
 
 ## Why would I use Pony instead of language X? {:id="why-pony-instead-of-x"}
 
-That's a hard question to answer. Language X is probably very compelling for some problems. It's probably less compelling for others. Such is computers. In the end, the best we can do is tell you what Pony is good at and you can make the decision for yourself. To learn more about Pony, we suggest checking out the ["Why Pony"](/discover/why-pony.md) section of the website. Hopefully, it answers your question.
+That's a hard question to answer. Language X is probably very compelling for some problems. It's probably less compelling for others. Such is computers. In the end, the best we can do is tell you what Pony is good at and you can make the decision for yourself. To learn more about Pony, we suggest checking out the ["Why Pony"](../discover/why-pony.md) section of the website. Hopefully, it answers your question.
 
 ## Where can I find the Pony roadmap? {:id="roadmap"}
 

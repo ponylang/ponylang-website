@@ -2,7 +2,7 @@
 
 ## Pony is type safe
 
-*Really type safe*. There's a mathematical [proof](/media/papers/fast-cheap-with-proof.pdf) and everything.
+*Really type safe*. There's a mathematical [proof](../media/papers/fast-cheap-with-proof.pdf) and everything.
 
 ## Pony is memory safe
 
