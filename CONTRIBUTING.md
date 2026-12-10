@@ -71,5 +71,7 @@ If your PR is for a single logical change (which it should be) but spans multipl
 
 Favor relative links for any content on ponylang.io. Absolute links that point to `https://www.ponylang.io` don't play well with Netlify deploy previews. Absolute links will redirect you off the preview website and onto the live website. For this reason, relative links are preferred.
 
+Write internal links as paths relative to the current file, such as `../contribute/lwip.md`. Don't start a link with `/`. `mkdocs build` warns about those links.
+
 [mkdocs]: https://www.mkdocs.org/
 [Netlify]: https://www.netlify.com/

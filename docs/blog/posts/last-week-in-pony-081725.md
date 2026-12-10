@@ -24,7 +24,7 @@ Red shared news about his talk at the [Carolina Code Conference](https://blog.ca
 >
 > It was a great time.
 >
-> ![Red onstage](assets/red-carolina-codes-august-2025.png)
+> ![Red onstage](../../assets/red-carolina-codes-august-2025.png)
 
 Personally, I think those "Rules of Engagement" are fucking awesome. Especially the "There will be generalizations".
 

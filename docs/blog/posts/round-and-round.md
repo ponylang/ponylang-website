@@ -60,7 +60,7 @@ graph LR
     ET --> SC
 ```
 
-The step that was supposed to bound the recursion was running the recursion. I ran into the same trap in some [recent work on recursive type aliases](/blog/posts/making-finite-recursive-type-aliases-compilation-fast.md) — a comparison meant to be cheap that was quietly re-running the whole subtype check underneath. Different corner of the compiler, same mistake.
+The step that was supposed to bound the recursion was running the recursion. I ran into the same trap in some [recent work on recursive type aliases](making-finite-recursive-type-aliases-compilation-fast.md) — a comparison meant to be cheap that was quietly re-running the whole subtype check underneath. Different corner of the compiler, same mistake.
 
 ## Matching, not equality
 

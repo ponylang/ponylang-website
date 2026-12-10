@@ -9,7 +9,7 @@ categories:
 draft: false
 ---
 
-This is the second post in a short series on finite recursive type aliases in Pony. The [first post](/blog/posts/eleven-years-to-a-finite-recursive-type-alias.md) told the story of why this took eleven years. As I write this, the pull request that adds the feature is open and in review on ponyc. It hasn't merged yet. Details may shift before it does, but everything in this post is foundational. It should all hold.
+This is the second post in a short series on finite recursive type aliases in Pony. The [first post](eleven-years-to-a-finite-recursive-type-alias.md) told the story of why this took eleven years. As I write this, the pull request that adds the feature is open and in review on ponyc. It hasn't merged yet. Details may shift before it does, but everything in this post is foundational. It should all hold.
 
 So how does the compiler tell a finite recursive type alias from an infinite one?
 

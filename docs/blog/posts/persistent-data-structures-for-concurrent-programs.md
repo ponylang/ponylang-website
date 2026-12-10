@@ -42,7 +42,7 @@ The 32-way branching also makes structural sharing cheap. When you update a sing
 
 ## CHAMP Maps
 
-CHAMP stands for Compressed Hash-Array Mapped Prefix-tree. It comes from a [2015 OOPSLA paper](/media/other-papers/champ-steindorfer-vinju-2015.pdf) by Michael Steindorfer and Jurgen Vinju, and it's an evolution of Phil Bagwell's original [Hash Array Mapped Trie](/media/other-papers/hamt-bagwell-2001.pdf) from 2001. Bagwell's HAMT is what powers Clojure's `PersistentHashMap` and was, for a long time, the gold standard for persistent maps. CHAMP improves on it in ways that matter in practice.
+CHAMP stands for Compressed Hash-Array Mapped Prefix-tree. It comes from a [2015 OOPSLA paper](../../media/other-papers/champ-steindorfer-vinju-2015.pdf) by Michael Steindorfer and Jurgen Vinju, and it's an evolution of Phil Bagwell's original [Hash Array Mapped Trie](../../media/other-papers/hamt-bagwell-2001.pdf) from 2001. Bagwell's HAMT is what powers Clojure's `PersistentHashMap` and was, for a long time, the gold standard for persistent maps. CHAMP improves on it in ways that matter in practice.
 
 A naive trie node would allocate an array of 32 slots, most of them empty. Wasteful. Bagwell's insight was to use a bitmap: one bit per possible slot, and a compact array holding only the occupied entries. You convert from slot index to array index using `popcount` (count the set bits below your position). This gives you the memory efficiency of a dense array with the lookup speed of a sparse one.
 

@@ -16,7 +16,7 @@ An open-source, object-oriented, actor-model, capabilities-secure, high-performa
 
 ### Type safe
 
-*Really* type safe. There's a mathematical [proof](/media/papers/fast-cheap-with-proof.pdf) and everything.
+*Really* type safe. There's a mathematical [proof](media/papers/fast-cheap-with-proof.pdf) and everything.
 
 ### Memory safe
 

@@ -9,7 +9,7 @@ Documentation is the lifeblood of an Open Source project. It makes it easier to 
 
 ## Ponylang Packages Documentation Improvements
 
-The Pony Developers [maintain a number of packages](/use/packages.md) that exist outside of the standard library. Contributions to their documentation are greatly appreciated.
+The Pony Developers [maintain a number of packages](../use/packages.md) that exist outside of the standard library. Contributions to their documentation are greatly appreciated.
 
 ## Improving Examples
 

@@ -18,6 +18,10 @@ repo_url: https://github.com/ponylang/ponyc
 site_url: https://www.ponylang.io/
 use_directory_urls: !ENV [USE_DIRECTORY_URLS, true]
 
+validation:
+  links:
+    absolute_links: warn
+
 not_in_nav: |
   discover/**
   sponsors/**
@@ -59,7 +63,6 @@ plugins:
       post_url_date_format: yyyy/MM
       categories_url_format: "categories/{slug}"
   - search
-  - ezlinks
   - rss:
       match_path: blog/posts/.*
       date_from_meta:
