@@ -6,6 +6,7 @@ description: "Borja (@ergl) released pony-protobuf, an experimental Pony protoco
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 13, 2021"
+slug: "last-week-in-pony---june-13-2021"
 date: 2021-06-13T11:34:55-04:00
 ---
 

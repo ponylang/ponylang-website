@@ -1,6 +1,7 @@
 ---
 date: 2026-03-01T14:00:00-05:00
 title: "Pony Networking, Take Two"
+slug: "pony-networking-take-two"
 authors:
   - seantallen
 categories:

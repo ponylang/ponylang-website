@@ -6,6 +6,7 @@ description: "Two RFCs were accepted."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 29, 2023"
+slug: "last-week-in-pony---january-29-2023"
 date: 2023-01-29T07:00:06-04:00
 ---
 

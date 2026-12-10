@@ -6,6 +6,7 @@ description: "New versions of the ponylang crypto, http, http_server, and net_ss
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 11, 2021"
+slug: "last-week-in-pony---april-11-2021"
 date: 2021-04-11T19:47:40-04:00
 ---
 

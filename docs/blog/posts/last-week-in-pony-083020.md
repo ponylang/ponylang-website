@@ -6,6 +6,7 @@ description: "The Flynn project aims to bring a Pony-like actor-model implementa
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 30, 2020"
+slug: "last-week-in-pony---august-30-2020"
 date: 2020-08-30T17:39:32-04:00
 ---
 

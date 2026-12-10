@@ -6,6 +6,7 @@ description: "Update to Pony 0.53.0 as soon as possible."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 8, 2023"
+slug: "last-week-in-pony---january-8-2023"
 date: 2023-01-08T07:00:06-04:00
 ---
 

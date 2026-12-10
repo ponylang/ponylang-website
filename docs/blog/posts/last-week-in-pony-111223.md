@@ -6,6 +6,7 @@ description: "Sometimes the volunteer driven project is active, sometimes it is 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 12, 2023"
+slug: "last-week-in-pony---november-12-2023"
 date: 2023-11-12T07:00:06-04:00
 ---
 

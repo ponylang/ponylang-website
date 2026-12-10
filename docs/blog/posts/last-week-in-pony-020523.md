@@ -6,6 +6,7 @@ description: "A week with a minimal amount of reported items."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony February 5, 2023"
+slug: "last-week-in-pony-february-5-2023"
 date: 2023-02-05T07:00:06-04:00
 ---
 

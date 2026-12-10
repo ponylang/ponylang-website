@@ -1,6 +1,7 @@
 ---
 date: 2026-05-04T08:00:00-04:00
 title: "pony-lint: Codifying the Style Guide"
+slug: "pony-lint-codifying-the-style-guide"
 authors:
   - seantallen
 categories:

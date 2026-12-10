@@ -6,6 +6,7 @@ description: "A new month in Pony!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 1, 2023"
+slug: "last-week-in-pony---october-1-2023"
 date: 2023-10-01T10:24:02-04:00
 ---
 

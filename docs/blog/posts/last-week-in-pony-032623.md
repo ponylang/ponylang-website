@@ -7,6 +7,7 @@ description: "A slow week in Pony"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony March 26, 2023"
+slug: "last-week-in-pony-march-26-2023"
 date: 2023-03-26T07:00:06-04:00
 ---
 

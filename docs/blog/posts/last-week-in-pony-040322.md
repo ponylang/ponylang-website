@@ -6,6 +6,7 @@ description: "Episode 12 of the Pony Virtual Users' Group is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 3, 2022"
+slug: "last-week-in-pony---april-3-2022"
 date: 2022-04-03T15:21:27-04:00
 ---
 

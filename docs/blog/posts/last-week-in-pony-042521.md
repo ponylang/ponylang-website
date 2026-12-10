@@ -6,6 +6,7 @@ description: "Audio from the April 20, 2021 Pony development sync call is availa
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 25, 2021"
+slug: "last-week-in-pony---april-25-2021"
 date: 2021-04-25T20:41:45-04:00
 ---
 

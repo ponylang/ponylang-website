@@ -1,6 +1,7 @@
 ---
 date: 2026-05-24T14:00:00-04:00
 title: "Round and Round"
+slug: "round-and-round"
 authors:
   - seantallen
 categories:

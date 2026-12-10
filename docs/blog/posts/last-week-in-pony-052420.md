@@ -6,6 +6,7 @@ description: "Damon Kwok has been doing a ton of awesome work on the Emacs ponyl
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 24, 2020"
+slug: "last-week-in-pony---may-24-2020"
 date: 2020-05-24T10:33:53-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "Sync audio for July 7 is available. RFC PR #175 is ready for vote 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 12, 2020"
+slug: "last-week-in-pony---july-12-2020"
 date: 2020-07-12T11:05:51-04:00
 ---
 

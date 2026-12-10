@@ -6,6 +6,7 @@ description: "A fairly regular week."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 15, 2023"
+slug: "last-week-in-pony---january-15-2023"
 date: 2023-01-15T07:00:06-04:00
 ---
 

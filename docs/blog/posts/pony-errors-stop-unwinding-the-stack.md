@@ -1,6 +1,7 @@
 ---
 date: 2026-05-26T14:30:00-04:00
 title: "Pony's Errors Stop Unwinding the Stack"
+slug: "ponys-errors-stop-unwinding-the-stack"
 authors:
   - seantallen
 categories:

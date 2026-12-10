@@ -1,6 +1,7 @@
 ---
 date: 2026-03-22T15:00:00-04:00
 title: "Pony Gets a Template Engine"
+slug: "pony-gets-a-template-engine"
 authors:
   - seantallen
 categories:

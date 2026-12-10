@@ -7,6 +7,7 @@ description: "The great DockerHub migration is over."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 10, 2023"
+slug: "last-week-in-pony---december-10-2023"
 date: 2023-12-10T07:00:06-04:00
 ---
 

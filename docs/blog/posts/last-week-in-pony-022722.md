@@ -6,6 +6,7 @@ description: "We have a ton of releases this week due to the 3 accepted and impl
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 27, 2022"
+slug: "last-week-in-pony---february-27-2022"
 date: 2022-02-27T12:38:52-03:00
 ---
 

@@ -1,6 +1,7 @@
 ---
 date: 2026-04-14T08:00:00-04:00
 title: "Embed You a ponyc for Great Good"
+slug: "embed-you-a-ponyc-for-great-good"
 authors:
   - seantallen
 categories:

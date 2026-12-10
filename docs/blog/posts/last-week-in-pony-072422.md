@@ -6,6 +6,7 @@ description: "Audio from the July 24th Pony Development sync is available"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 24, 2022"
+slug: "last-week-in-pony---july-24-2022"
 date: 2022-07-24T23:59:59-04:00
 ---
 

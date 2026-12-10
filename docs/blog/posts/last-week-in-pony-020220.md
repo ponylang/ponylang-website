@@ -6,6 +6,7 @@ description: "Our community Zulip has over 500 members! Ryan A. Hagenson introdu
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 2, 2020"
+slug: "last-week-in-pony---february-2-2020"
 date: 2020-02-02T12:13:58-05:00
 ---
 

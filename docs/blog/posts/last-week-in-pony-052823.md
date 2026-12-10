@@ -8,6 +8,7 @@ description: "ponyc 0.55.0 has been released."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony May 28, 2023"
+slug: "last-week-in-pony-may-28-2023"
 date: 2023-05-28T07:00:06-04:00
 ---
 

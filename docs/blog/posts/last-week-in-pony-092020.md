@@ -6,6 +6,7 @@ description: "Sean T. Allen has released version 0.0.1 of the lori TCP library."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 20, 2020"
+slug: "last-week-in-pony---september-20-2020"
 date: 2020-09-20T19:38:30-04:00
 ---
 

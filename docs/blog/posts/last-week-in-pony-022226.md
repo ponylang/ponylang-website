@@ -5,6 +5,7 @@ authors:
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 22, 2026"
+slug: "last-week-in-pony---february-22-2026"
 date: 2026-02-22T07:30:00-04:00
 ---
 

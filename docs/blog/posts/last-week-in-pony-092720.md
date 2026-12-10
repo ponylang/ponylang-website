@@ -6,6 +6,7 @@ description: "Ponyc 0.38.1 has been released. Support for prebuilt \"generic gli
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 27, 2020"
+slug: "last-week-in-pony---september-27-2020"
 date: 2020-09-27T10:55:23-04:00
 ---
 

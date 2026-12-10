@@ -6,6 +6,7 @@ description: "A slow week in Ponyland."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 12, 2021"
+slug: "last-week-in-pony---september-12-2021"
 date: 2021-09-12T10:02:19-04:00
 ---
 

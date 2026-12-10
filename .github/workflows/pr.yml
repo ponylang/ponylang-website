@@ -30,3 +30,27 @@ jobs:
         with:
           use_cspell_files: true
           incremental_files_only: false
+
+  check-blog-slugs:
+    name: Check blog post slugs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6.0.2
+      - name: Check every post sets a slug
+        run: |
+          missing=""
+          for post in docs/blog/posts/*.md; do
+            if ! awk 'NR == 1 && /^---/ { fm = 1; next }
+                      fm && /^---/ { exit }
+                      fm && /^slug:[ \t]*"?[a-z0-9]/ { found = 1 }
+                      END { exit !found }' "$post"; then
+              missing="$missing $post"
+            fi
+          done
+          if [ -n "$missing" ]; then
+            echo "These posts have no slug in their front matter:"
+            printf '  %s\n' $missing
+            echo 'Add slug: "<url-slug>" to the front matter. See "Blog Posts" in AGENTS.md.'
+            exit 1
+          fi

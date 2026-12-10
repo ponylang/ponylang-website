@@ -6,6 +6,7 @@ description: "Pony 0.38.2 has been released! Audio from the December 15 sync cal
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 27, 2020"
+slug: "last-week-in-pony---december-27-2020"
 date: 2020-12-27T16:54:12-05:00
 ---
 

@@ -7,6 +7,7 @@ description: "Barrelling downhill towards death because we didn't attend Office 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony July 23, 2023"
+slug: "last-week-in-pony-july-23-2023"
 date: 2023-07-23T07:00:06-04:00
 ---
 

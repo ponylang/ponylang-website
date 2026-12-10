@@ -6,6 +6,7 @@ description: "A week of sickness"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 22, 2023"
+slug: "last-week-in-pony---january-22-2023"
 date: 2023-01-22T07:00:06-04:00
 ---
 

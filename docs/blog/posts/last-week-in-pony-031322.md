@@ -6,6 +6,7 @@ description: "Audio from the Pony development sync on March 8th, 2022 is availab
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 13, 2022"
+slug: "last-week-in-pony---march-13-2022"
 date: 2022-03-13T10:34:09-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "@Theodus steps away, Zulip goes public, and RISC-V hits main!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 17, 2022"
+slug: "last-week-in-pony---july-17-2022"
 date: 2022-07-17T23:59:59-04:00
 ---
 

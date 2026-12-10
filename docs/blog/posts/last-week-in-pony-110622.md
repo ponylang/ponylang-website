@@ -6,6 +6,7 @@ description: "Remember Remember that fateful Pony November"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 6, 2022"
+slug: "last-week-in-pony---november-6-2022"
 date: 2022-11-06T07:00:06-04:00
 ---
 

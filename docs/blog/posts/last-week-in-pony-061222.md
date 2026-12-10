@@ -6,6 +6,7 @@ description: "Version 0.2.3 of ergl/pony-protobuf has been released. Audio from 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 12, 2022"
+slug: "last-week-in-pony---june-12-2022"
 date: 2022-06-12T12:21:28-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "We have new releases of ponyup and corral."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 10, 2021"
+slug: "last-week-in-pony---october-10-2021"
 date: 2021-10-10T11:30:37-04:00
 ---
 

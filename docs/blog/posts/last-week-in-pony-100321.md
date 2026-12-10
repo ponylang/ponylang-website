@@ -6,6 +6,7 @@ description: "We have working Arm CI again. And we are very close to having Pony
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 3, 2021"
+slug: "last-week-in-pony---october-3-2021"
 date: 2021-10-03T11:22:26-04:00
 ---
 

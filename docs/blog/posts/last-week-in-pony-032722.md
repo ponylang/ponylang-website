@@ -6,6 +6,7 @@ description: "The March 22nd Pony development sync recording is available, along
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 27, 2022"
+slug: "last-week-in-pony---march-27-2022"
 date: 2022-03-27T16:22:26-04:00
 ---
 

@@ -7,6 +7,7 @@ description: "A slow lead up to a long weekend."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony July 2, 2023"
+slug: "last-week-in-pony-july-2-2023"
 date: 2023-07-02T07:00:06-04:00
 ---
 

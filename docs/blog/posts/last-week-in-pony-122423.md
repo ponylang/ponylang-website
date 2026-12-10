@@ -7,6 +7,7 @@ description: "May Santa bring you much awesome tonight."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 24, 2023"
+slug: "last-week-in-pony---december-24-2023"
 date: 2023-12-24T07:00:06-04:00
 ---
 

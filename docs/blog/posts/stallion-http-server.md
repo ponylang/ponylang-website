@@ -1,6 +1,7 @@
 ---
 date: 2026-03-08T14:00:00-05:00
 title: "Stallion: An HTTP Server Built Different"
+slug: "stallion-an-http-server-built-different"
 authors:
   - seantallen
 categories:

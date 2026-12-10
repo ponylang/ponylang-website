@@ -6,6 +6,7 @@ description: "The Pony community is preparing to support Apple Silicon. Version 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 24, 2021"
+slug: "last-week-in-pony---january-24-2021"
 date: 2021-01-24T11:18:38-05:00
 ---
 

@@ -6,6 +6,7 @@ description: "The 'Constrained Types' RFC was accepted."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 11, 2024"
+slug: "last-week-in-pony---february-11-2024"
 date: 2024-02-11T07:00:06-04:00
 ---
 

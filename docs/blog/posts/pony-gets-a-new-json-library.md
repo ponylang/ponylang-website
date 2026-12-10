@@ -1,6 +1,7 @@
 ---
 date: 2026-03-15T15:00:00-04:00
 title: "Pony Gets a New JSON Library"
+slug: "pony-gets-a-new-json-library"
 authors:
   - seantallen
 categories:

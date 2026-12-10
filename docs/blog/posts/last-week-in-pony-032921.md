@@ -6,6 +6,7 @@ description: "The 'Force declaration of FFI functions' RFC has entered final com
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 29, 2021"
+slug: "last-week-in-pony---march-29-2021"
 date: 2021-03-29T12:39:21-04:00
 ---
 

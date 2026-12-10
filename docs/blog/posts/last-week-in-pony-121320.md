@@ -6,6 +6,7 @@ description: "Version 0.2.2 of ponylang/http_server has been released."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 13, 2020"
+slug: "last-week-in-pony---december-13-2020"
 date: 2020-12-13T16:07:58-05:00
 ---
 

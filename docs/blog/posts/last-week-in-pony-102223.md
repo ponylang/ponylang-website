@@ -7,6 +7,7 @@ description: "Looking for some Xcode 15 testing help."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 22, 2023"
+slug: "last-week-in-pony---october-22-2023"
 date: 2023-10-22T07:00:06-04:00
 ---
 

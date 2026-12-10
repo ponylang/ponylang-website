@@ -1,6 +1,7 @@
 ---
 date: 2017-07-12T13:55:40-04:00
 title: "My First Pony: Kevin Hoffman"
+slug: "my-first-pony-kevin-hoffman"
 authors:
   - kevinhoffman
 categories:

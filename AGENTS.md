@@ -30,6 +30,12 @@ paths too (e.g., `../media/papers/fast-cheap.pdf`). Never start a Markdown link
 in `docs/` with `/`: `mkdocs build` warns, and the usual Astro Markdown-link
 plugin does not rewrite such links.
 
+## Blog Posts
+
+Set `slug` in every post's front matter. Never change a published post's
+`slug`, or the year and month of its `date`: together they make the post's
+URL, and RSS readers use that URL as the post's ID.
+
 ## Last Week in Pony
 
 ### Editorial Guidelines
@@ -72,6 +78,7 @@ authors:
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - Month Day, Year"
+slug: "last-week-in-pony---month-day-year"
 date: YYYY-MM-DDTHH:MM:SS-04:00
 ---
 ```

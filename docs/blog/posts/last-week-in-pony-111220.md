@@ -6,6 +6,7 @@ description: "The ponylang/glob package has upgraded its ponylang/regex dependen
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 22, 2020"
+slug: "last-week-in-pony---november-22-2020"
 date: 2020-11-22T22:21:22-05:00
 ---
 

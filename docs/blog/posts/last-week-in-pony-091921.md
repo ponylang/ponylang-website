@@ -6,6 +6,7 @@ description: "We are looking for people to help fix bugs in the Arm version of P
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 19, 2021"
+slug: "last-week-in-pony---september-19-2021"
 date: 2021-09-19T11:17:23-06:00
 ---
 

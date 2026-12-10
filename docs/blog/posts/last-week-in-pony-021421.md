@@ -6,6 +6,7 @@ description: "The supported version of FreeBSD is moving from 12.1 to 12.2. The 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 14, 2021"
+slug: "last-week-in-pony---february-14-2021"
 date: 2021-02-14T21:47:46-05:00
 ---
 

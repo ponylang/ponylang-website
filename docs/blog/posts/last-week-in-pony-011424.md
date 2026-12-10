@@ -7,6 +7,7 @@ description: "Beware of OpenSSL 3.2 (for now)."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 14, 2024"
+slug: "last-week-in-pony---january-14-2024"
 date: 2024-01-14T07:00:06-04:00
 ---
 

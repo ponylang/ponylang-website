@@ -7,6 +7,7 @@ description: "More migrations than you can shake a stick at."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony August 27, 2023"
+slug: "last-week-in-pony-august-27-2023"
 date: 2023-08-27T07:00:06-04:00
 ---
 

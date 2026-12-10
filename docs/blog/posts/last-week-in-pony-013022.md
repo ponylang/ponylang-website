@@ -6,6 +6,7 @@ description: "Audio from the January 18th and 25th Pony development syncs are av
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 30, 2022"
+slug: "last-week-in-pony---january-30-2022"
 date: 2022-01-30T14:16:45-05:00
 ---
 

@@ -6,6 +6,7 @@ description: "Last week's Pony news."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 18, 2018"
+slug: "last-week-in-pony---february-18-2018"
 date: 2018-02-18T16:00:00+01:00
 ---
 _Last Week In Pony_ is a weekly blog post to catch you up on the latest news for the Pony programming language. To learn more about Pony check out [our website](https://ponylang.io), our Twitter account [@ponylang](https://twitter.com/ponylang), or our [Zulip community](https://ponylang.zulipchat.com).

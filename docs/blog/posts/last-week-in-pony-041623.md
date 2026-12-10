@@ -7,6 +7,7 @@ description: "Pony 0.54.1 was released. Updating as soon as possible is advised.
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony April 16, 2023"
+slug: "last-week-in-pony-april-16-2023"
 date: 2023-04-16T07:00:06-04:00
 ---
 

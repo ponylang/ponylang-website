@@ -7,6 +7,7 @@ description: "Update your HTTP library related dependencies."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 21, 2024"
+slug: "last-week-in-pony---january-21-2024"
 date: 2024-01-21T07:00:06-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "Version 0.43.1 of ponylang/ponyc has been released. RFC 70, 'Split
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 8, 2021"
+slug: "last-week-in-pony---august-8-2021"
 date: 2021-08-08T14:42:41-04:00
 ---
 

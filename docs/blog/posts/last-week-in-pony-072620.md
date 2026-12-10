@@ -6,6 +6,7 @@ description: "The July 21 sync includes discussions about ponyup and the String 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 26, 2020"
+slug: "last-week-in-pony---july-26-2020"
 date: 2020-07-26T16:00:37-04:00
 ---
 

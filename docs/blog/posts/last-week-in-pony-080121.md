@@ -6,6 +6,7 @@ description: "New releases of ponylang/corral and ponylang/http are available. T
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 1, 2021"
+slug: "last-week-in-pony---august-1-2021"
 date: 2021-08-01T19:20:39-04:00
 ---
 

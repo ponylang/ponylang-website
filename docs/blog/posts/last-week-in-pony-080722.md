@@ -6,6 +6,7 @@ description: "Sync Calls and No Sleep"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 7, 2022"
+slug: "last-week-in-pony---august-7-2022"
 date: 2022-08-07T00:59:59-04:00
 ---
 

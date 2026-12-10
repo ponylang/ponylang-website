@@ -6,6 +6,7 @@ description: "We have new releases for crypto libraries and new bots to automate
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 16, 2020"
+slug: "last-week-in-pony---august-16-2020"
 date: 2020-08-16T19:34:38-04:00
 ---
 

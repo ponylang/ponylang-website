@@ -1,6 +1,7 @@
 ---
 date: 2026-05-13T22:30:00-04:00
 title: "pony-doc: From the back pew to the front pew"
+slug: "pony-doc-from-the-back-pew-to-the-front-pew"
 authors:
   - seantallen
 categories:

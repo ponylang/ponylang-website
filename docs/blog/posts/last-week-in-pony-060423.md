@@ -7,6 +7,7 @@ description: "A week with an off-topic intro."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony June 4, 2023"
+slug: "last-week-in-pony-june-4-2023"
 date: 2023-06-04T07:00:06-04:00
 ---
 

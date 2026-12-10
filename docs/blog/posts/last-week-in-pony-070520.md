@@ -6,6 +6,7 @@ description: "There is a new set of public Docker images for Pony with SSL syste
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 5, 2020"
+slug: "last-week-in-pony---july-5-2020"
 date: 2020-07-05T18:40:04-04:00
 ---
 

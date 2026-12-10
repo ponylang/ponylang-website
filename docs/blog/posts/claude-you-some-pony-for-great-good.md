@@ -1,6 +1,7 @@
 ---
 date: 2026-04-10T08:00:00-04:00
 title: "Claude You Some Pony for Great Good"
+slug: "claude-you-some-pony-for-great-good"
 authors:
   - seantallen
 categories:

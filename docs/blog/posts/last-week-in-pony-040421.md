@@ -6,6 +6,7 @@ description: "Ponyc 0.39.1 has been released! The Roaring Pony group has made pr
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 4, 2021"
+slug: "last-week-in-pony---april-4-2021"
 date: 2021-04-04T20:30:35-04:00
 ---
 

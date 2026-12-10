@@ -5,6 +5,7 @@ authors:
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 11, 2025"
+slug: "last-week-in-pony---may-11-2025"
 date: 2025-05-11T07:00:06-04:00
 ---
 

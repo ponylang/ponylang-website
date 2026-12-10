@@ -6,6 +6,7 @@ description: "There's a new public calendar for the Pony Virtual Users' Group me
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 15, 2021"
+slug: "last-week-in-pony---august-15-2021"
 date: 2021-08-15T19:06:02-04:00
 ---
 

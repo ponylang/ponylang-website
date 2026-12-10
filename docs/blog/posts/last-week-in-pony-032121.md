@@ -6,6 +6,7 @@ description: "Version 0.6.3 of ponylang/ponyup has been released. The first reco
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 21, 2021"
+slug: "last-week-in-pony---march-21-2021"
 date: 2021-03-21T19:19:25-04:00
 ---
 

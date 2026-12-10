@@ -6,6 +6,7 @@ description: "The audio recording of the December 1, 2020 Pony development sync 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 6, 2020"
+slug: "last-week-in-pony---december-6-2020"
 date: 2020-12-06T22:57:56-05:00
 ---
 

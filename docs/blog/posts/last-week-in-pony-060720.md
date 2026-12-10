@@ -6,6 +6,7 @@ description: "This weeks sync meeting includes discussions about type system sou
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 7, 2020"
+slug: "last-week-in-pony---june-7-2020"
 date: 2020-06-07T11:16:04-04:00
 ---
 

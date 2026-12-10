@@ -6,6 +6,7 @@ description: "Pony 0.35.0 and 0.35.1 have been released! Stable, our little depe
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 17, 2020"
+slug: "last-week-in-pony---may-17-2020"
 date: 2020-05-17T11:54:44-04:00
 ---
 

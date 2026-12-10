@@ -5,6 +5,7 @@ authors:
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 24, 2024"
+slug: "last-week-in-pony---november-24-2024"
 date: 2024-11-24T07:00:06-04:00
 ---
 

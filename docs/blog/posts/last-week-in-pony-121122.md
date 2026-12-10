@@ -6,6 +6,7 @@ description: ""
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 11, 2022"
+slug: "last-week-in-pony---december-11-2022"
 date: 2022-12-11T07:00:06-04:00
 ---
 

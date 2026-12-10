@@ -5,6 +5,7 @@ authors:
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 17, 2026"
+slug: "last-week-in-pony---may-17-2026"
 date: 2026-05-17T07:00:06-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "Ponyc 0.44.0 has been released! Many other ponylang projects have 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 5, 2021"
+slug: "last-week-in-pony---september-5-2021"
 date: 2021-09-05T10:02:19-04:00
 ---
 

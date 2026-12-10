@@ -6,6 +6,7 @@ description: "Version 0.49.1 of ponyc has been released! We also have 2 issues t
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 20, 2022"
+slug: "last-week-in-pony---march-20-2022"
 date: 2022-03-20T18:05:58-04:00
 ---
 

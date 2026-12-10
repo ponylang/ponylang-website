@@ -6,6 +6,7 @@ description: "Version 0.43.2 of ponylang/ponyc has been released! Andrew Turley'
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 29, 2021"
+slug: "last-week-in-pony---august-29-2021"
 date: 2021-08-29T20:42:49-04:00
 ---
 

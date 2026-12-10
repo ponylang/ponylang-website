@@ -6,6 +6,7 @@ description: "Ponyup and ponylang-mode have new releases."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 28, 2020"
+slug: "last-week-in-pony---june-28-2020"
 date: 2020-06-28T11:52:03-04:00
 ---
 

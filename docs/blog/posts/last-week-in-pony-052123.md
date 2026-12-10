@@ -7,6 +7,7 @@ description: "A week without a Pony development sync."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony May 21, 2023"
+slug: "last-week-in-pony-may-21-2023"
 date: 2023-05-21T07:00:06-04:00
 ---
 

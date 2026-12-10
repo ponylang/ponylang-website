@@ -7,6 +7,7 @@ description: "A quiet week in Pony"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 24, 2023"
+slug: "last-week-in-pony---september-24-2023"
 date: 2023-09-24T07:00:06-04:00
 ---
 

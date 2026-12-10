@@ -7,6 +7,7 @@ description: "Two new Pony libraries join the world."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony April 23, 2023"
+slug: "last-week-in-pony-april-23-2023"
 date: 2023-04-23T07:00:06-04:00
 ---
 

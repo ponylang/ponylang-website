@@ -6,6 +6,7 @@ description: "Last week's Pony news, reported this week."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 15, 2019"
+slug: "last-week-in-pony---december-15-2019"
 date: 2019-12-15T10:31:28-05:00
 ---
 

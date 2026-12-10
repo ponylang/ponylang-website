@@ -7,6 +7,7 @@ description: "Time to upgrade your ponyc."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony August 20, 2023"
+slug: "last-week-in-pony-august-20-2023"
 date: 2023-08-20T07:00:06-04:00
 ---
 

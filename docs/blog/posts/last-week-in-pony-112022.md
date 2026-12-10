@@ -6,6 +6,7 @@ description: "All the news that blew in on the wayward wind this week."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 20, 2022"
+slug: "last-week-in-pony---november-20-2022"
 date: 2022-11-20T07:00:06-04:00
 ---
 

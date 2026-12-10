@@ -6,6 +6,7 @@ description: "New releases are available, including ponylang/ponyc 0.41.0 and se
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 10, 2021"
+slug: "last-week-in-pony---may-10-2021"
 date: 2021-05-10T00:17:55-04:00
 ---
 

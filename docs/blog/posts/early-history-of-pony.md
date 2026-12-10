@@ -1,6 +1,7 @@
 ---
 date: 2017-05-06T10:55:40-04:00
 title: An Early History of Pony
+slug: "an-early-history-of-pony"
 authors:
   - sylvan
 categories:

@@ -6,6 +6,7 @@ description: "A Pony talk given by Sophia Drossopoulou is now available on InfoQ
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 13, 2020"
+slug: "last-week-in-pony---september-13-2020"
 date: 2020-09-13T20:20:16-04:00
 ---
 

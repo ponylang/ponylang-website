@@ -7,6 +7,7 @@ description: "A not particularly scary week in the land of Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 5, 2023"
+slug: "last-week-in-pony---november-5-2023"
 date: 2023-11-05T07:00:06-04:00
 ---
 

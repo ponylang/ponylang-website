@@ -6,6 +6,7 @@ description: "A new RFC has been opened: Make Array iterator classes private to 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 10, 2022"
+slug: "last-week-in-pony---january-10-2022"
 date: 2022-01-10T10:50:00-05:00
 ---
 

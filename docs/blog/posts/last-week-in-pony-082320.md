@@ -6,6 +6,7 @@ description: "Corral now has ability to run scripts when a dependency is fetched
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 23, 2020"
+slug: "last-week-in-pony---august-23-2020"
 date: 2020-08-23T09:08:40-04:00
 ---
 

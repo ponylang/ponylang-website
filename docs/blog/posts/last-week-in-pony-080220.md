@@ -6,6 +6,7 @@ description: "Pony 0.36.0 has been released! We recommend upgrading as soon as p
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 2, 2020"
+slug: "last-week-in-pony---august-2-2020"
 date: 2020-08-02T21:46:39-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "The May 6th Pony office hours featured Sean T. Allen doing an info
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 8, 2022"
+slug: "last-week-in-pony---may-8-2022"
 date: 2022-05-08T13:39:08-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "@redvers has published an XML library for pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 2, 2021"
+slug: "last-week-in-pony---june-2-2021"
 date: 2021-06-02T13:08:49-04:00
 ---
 

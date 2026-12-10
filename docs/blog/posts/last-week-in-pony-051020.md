@@ -7,6 +7,7 @@ description: "It's been a big week in Pony world for new ponylang projects and r
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 10, 2020"
+slug: "last-week-in-pony---may-10-2020"
 date: 2020-05-10T11:03:33-04:00
 ---
 

@@ -6,6 +6,7 @@ description: "Version 0.50.0 of ponylang/ponyc has been released!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 1, 2022"
+slug: "last-week-in-pony---may-1-2022"
 date: 2022-05-01T13:23:15-04:00
 ---
 

@@ -1,6 +1,7 @@
 ---
 date: 2026-03-25T15:00:00-04:00
 title: "Pony Gets an Embedded Linker"
+slug: "pony-gets-an-embedded-linker"
 authors:
   - seantallen
 categories:

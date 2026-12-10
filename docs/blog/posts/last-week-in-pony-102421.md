@@ -6,6 +6,7 @@ description: ""
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 24, 2021"
+slug: "last-week-in-pony---october-24-2021"
 date: 2021-10-24T11:32:17-04:00
 ---
 

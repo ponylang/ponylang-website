@@ -7,6 +7,7 @@ description: "The holiday season is upon us and a few schedule changes are afoot
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 17, 2023"
+slug: "last-week-in-pony---december-17-2023"
 date: 2023-12-17T07:00:06-04:00
 ---
 

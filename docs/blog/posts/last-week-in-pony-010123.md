@@ -6,6 +6,7 @@ description: "A bad bad bug was fixed."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 1, 2023"
+slug: "last-week-in-pony---january-1-2023"
 date: 2023-01-01T07:00:06-04:00
 ---
 

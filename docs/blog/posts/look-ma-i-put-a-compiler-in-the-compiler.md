@@ -1,6 +1,7 @@
 ---
 date: 2026-06-19T20:00:00-04:00
 title: "Look Ma, I put a compiler in the compiler"
+slug: "look-ma-i-put-a-compiler-in-the-compiler"
 authors:
   - seantallen
 categories:

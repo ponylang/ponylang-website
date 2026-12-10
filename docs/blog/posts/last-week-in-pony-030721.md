@@ -6,6 +6,7 @@ description: "We have new releases of Ponyc and Corral."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 7, 2021"
+slug: "last-week-in-pony---march-7-2021"
 date: 2021-03-07T18:49:04-05:00
 ---
 
