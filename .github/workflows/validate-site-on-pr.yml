@@ -20,7 +20,3 @@ jobs:
         run: pip install -r requirements.txt
       - name: Build site
         run: mkdocs build
-        env:
-          # turn off external url checking as it takes a long time and we
-          # do that on a schedule
-          VALIDATE_EXTERNAL_URLS: false
