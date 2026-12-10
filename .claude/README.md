@@ -11,7 +11,7 @@ Codex discovers the skills in `.agents/skills/`; invoke one with `$name` or brow
   format and voice defined in the repo's `AGENTS.md`. Step 8 of its workflow reviews the draft
   with **`ponylang-prose-review`** before opening the post PR.
 
-- **`dev-sync-summary`** — turn a raw Pony Development Sync recap (for example a Zoom AI
+- **`dev-sync-summary`** — turn a raw Pony Development Sync recap (for example an AI meeting
   summary) into a fact-checked comment on the open "Last Week in Pony" issue. It produces raw
   material for the post, not the post itself; `lwip` later weaves the comment in.
 

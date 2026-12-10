@@ -4,8 +4,9 @@ description: Turn a Pony Development Sync meeting summary into a fact-checked co
 disable-model-invocation: true
 ---
 
-Turn a raw Pony Development Sync meeting summary (for example, a Zoom AI recap)
-into a polished, fact-checked comment on the open "Last Week in Pony" issue.
+Turn a raw Pony Development Sync meeting summary (for example, an AI meeting
+recap) into a polished, fact-checked comment on the open "Last Week in Pony"
+issue.
 
 ## Where this fits
 
@@ -169,7 +170,7 @@ requests** — check which before you link. (In the worked example below, "RFC
 
 A real run, from the June 10, 2026 sync.
 
-The raw input was a Zoom recap — lossy and not to be trusted as copy:
+The raw input was an AI meeting recap — lossy and not to be trusted as copy:
 
 > The meeting focused on reviewing several pull requests and RFCs related to
 > Pony programming language development. Sean presented PR 5431, which proposes
