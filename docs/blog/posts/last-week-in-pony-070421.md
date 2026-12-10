@@ -6,6 +6,7 @@ description: "Pony 0.41.2 of ponylang/ponyc has been released! Andy Turley is le
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 4, 2021"
+slug: "last-week-in-pony---july-4-2021"
 date: 2021-07-04T10:32:33-04:00
 ---
 

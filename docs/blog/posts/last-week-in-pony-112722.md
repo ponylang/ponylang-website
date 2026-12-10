@@ -6,6 +6,7 @@ description: "Despite the short Holiday weekend in the US, plenty of things happ
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 27, 2022"
+slug: "last-week-in-pony---november-27-2022"
 date: 2022-11-27T07:00:06-04:00
 ---
 

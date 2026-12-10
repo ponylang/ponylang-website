@@ -6,6 +6,7 @@ description: "We have some new RFCs and more updates to the Emacs ponylang-mode.
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 14, 2020"
+slug: "last-week-in-pony---june-14-2020"
 date: 2020-06-14T11:00:57-04:00
 ---
 

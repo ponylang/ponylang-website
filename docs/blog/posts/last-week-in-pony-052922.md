@@ -6,6 +6,7 @@ description: "Version 0.51.0 of ponylang/ponyc has been released! A new RFC has 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 29, 2022"
+slug: "last-week-in-pony---may-29-2022"
 date: 2022-05-29T11:24:51-04:00
 ---
 

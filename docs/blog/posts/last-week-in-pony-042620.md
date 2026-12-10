@@ -6,6 +6,7 @@ description: "Nightly builds of ponyc for FreeBSD 12.1 are available. pony-semve
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 26, 2020"
+slug: "last-week-in-pony---april-26-2020"
 date: 2020-04-26T11:00:11-04:00
 ---
 

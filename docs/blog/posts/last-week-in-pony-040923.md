@@ -7,6 +7,7 @@ description: "An epic Office Hours debugging session"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony April 9, 2023"
+slug: "last-week-in-pony-april-9-2023"
 date: 2023-04-09T07:00:06-04:00
 ---
 

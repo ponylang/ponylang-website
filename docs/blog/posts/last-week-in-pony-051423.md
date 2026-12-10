@@ -8,6 +8,7 @@ description: "In which we celebrate Shaft Day."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony May 14, 2023"
+slug: "last-week-in-pony-may-14-2023"
 date: 2023-05-14T07:00:06-04:00
 ---
 

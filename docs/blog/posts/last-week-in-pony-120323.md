@@ -7,6 +7,7 @@ description: "You probably won't remember this 3rd of December."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 3, 2023"
+slug: "last-week-in-pony---december-3-2023"
 date: 2023-12-03T07:00:06-04:00
 ---
 

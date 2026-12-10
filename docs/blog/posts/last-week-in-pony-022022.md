@@ -6,6 +6,7 @@ description: "We have 1 new RFC and 3 that are ready for vote. Corral 0.5.6 has 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 20, 2022"
+slug: "last-week-in-pony---february-20-2022"
 date: 2022-02-20T13:44:16-03:00
 ---
 

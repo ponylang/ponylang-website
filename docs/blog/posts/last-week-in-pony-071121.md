@@ -6,6 +6,7 @@ description: "There are new releases available for ponyc and ponyup. There is al
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 11, 2021"
+slug: "last-week-in-pony---july-11-2021"
 date: 2021-07-11T11:03:46-04:00
 ---
 

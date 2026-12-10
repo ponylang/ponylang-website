@@ -7,6 +7,7 @@ description: "A release delayed and more..."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony February 26, 2023"
+slug: "last-week-in-pony-february-26-2023"
 date: 2023-02-26T07:00:06-04:00
 ---
 

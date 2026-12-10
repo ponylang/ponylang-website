@@ -6,6 +6,7 @@ description: "We have landed a fix to the underlying time source for `Time.nanos
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 14, 2021"
+slug: "last-week-in-pony---november-14-2021"
 date: 2021-11-14T11:16:57-05:00
 ---
 

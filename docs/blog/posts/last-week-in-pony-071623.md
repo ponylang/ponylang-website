@@ -7,6 +7,7 @@ description: "Victor is making progress with his MsQuic integration."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony July 16, 2023"
+slug: "last-week-in-pony-july-16-2023"
 date: 2023-07-16T07:00:06-04:00
 ---
 

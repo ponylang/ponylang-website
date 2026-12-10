@@ -1,6 +1,7 @@
 ---
 date: 2026-05-21T21:00:00-04:00
 title: "Making Finite Recursive Type Aliases Compilation Fast"
+slug: "making-finite-recursive-type-aliases-compilation-fast"
 authors:
   - seantallen
 categories:

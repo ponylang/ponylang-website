@@ -6,6 +6,7 @@ description: "We're migrating the Pony Tutorial and Pony Patterns to MkDocs-Mate
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 14, 2021"
+slug: "last-week-in-pony---march-14-2021"
 date: 2021-03-14T21:58:45-04:00
 ---
 

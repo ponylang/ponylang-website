@@ -6,6 +6,7 @@ description: "A bunch of updates to ponylang-mode. The Pony Zulip now has a 'job
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 31, 2020"
+slug: "last-week-in-pony---may-31-2020"
 date: 2020-05-31T10:40:52-04:00
 ---
 

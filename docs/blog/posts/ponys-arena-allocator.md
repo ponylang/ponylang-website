@@ -1,6 +1,7 @@
 ---
 date: 2026-08-14T07:00:00-04:00
 title: "Pony's Arena Allocator"
+slug: "ponys-arena-allocator"
 authors:
   - seantallen
 categories:

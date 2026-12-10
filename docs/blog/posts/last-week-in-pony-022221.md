@@ -6,6 +6,7 @@ description: "Ponycheck has become an official Ponylang project. @ergl has opene
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 22, 2021"
+slug: "last-week-in-pony---february-22-2021"
 date: 2021-02-22T10:11:11-05:00
 ---
 

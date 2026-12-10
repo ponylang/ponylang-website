@@ -1,6 +1,7 @@
 ---
 date: 2026-05-17T20:35:00-04:00
 title: "Inside Pony's Finite Recursive Type Aliases"
+slug: "inside-ponys-finite-recursive-type-aliases"
 authors:
   - seantallen
 categories:

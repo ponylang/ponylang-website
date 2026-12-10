@@ -6,6 +6,7 @@ description: "Last week's Pony news, reported this week."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 12, 2020"
+slug: "last-week-in-pony---january-12-2020"
 date: 2020-01-12T20:12:04-05:00
 ---
 

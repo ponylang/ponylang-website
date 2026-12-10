@@ -6,6 +6,7 @@ description: "We have a new RFC for added syntax to extend automatic receiver re
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 6, 2020"
+slug: "last-week-in-pony---september-6-2020"
 date: 2020-09-06T15:19:31-04:00
 ---
 

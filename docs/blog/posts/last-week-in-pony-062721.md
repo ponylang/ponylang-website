@@ -6,6 +6,7 @@ description: "Version 0.5.1 of ponylang/corral has been released. Jorge Díaz wr
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 27, 2021"
+slug: "last-week-in-pony---june-27-2021"
 date: 2021-06-27T15:12:51-04:00
 ---
 

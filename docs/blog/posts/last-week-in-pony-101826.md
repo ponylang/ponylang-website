@@ -5,6 +5,7 @@ authors:
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 18, 2026"
+slug: "last-week-in-pony---october-18-2026"
 date: 2026-10-18T07:00:00-04:00
 ---
 

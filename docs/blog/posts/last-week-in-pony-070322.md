@@ -6,6 +6,7 @@ description: "Version 0.51.1 of ponyc has been released! @nogginly has started a
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 3, 2022"
+slug: "last-week-in-pony---july-3-2022"
 date: 2022-07-03T11:35:06-04:00
 ---
 

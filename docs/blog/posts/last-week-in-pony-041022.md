@@ -6,6 +6,7 @@ description: "Audio from the April 5th, 2022 Pony development sync is available.
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 10, 2022"
+slug: "last-week-in-pony---april-10-2022"
 date: 2022-04-10T10:43:32-04:00
 ---
 

@@ -6,6 +6,7 @@ description: ""
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 21st, 2022"
+slug: "last-week-in-pony---august-21st-2022"
 date: 2022-08-21T00:00:00-05:00
 ---
 

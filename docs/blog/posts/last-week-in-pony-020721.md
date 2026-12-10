@@ -6,6 +6,7 @@ description: "@ergl, also know as Borja o'Cook on the Ponylang Zulip, has become
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 7, 2021"
+slug: "last-week-in-pony---february-7-2021"
 date: 2021-02-07T19:36:37-05:00
 ---
 

@@ -7,6 +7,7 @@ description: "Apple silicon support is back."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 4, 2024"
+slug: "last-week-in-pony---february-4-2024"
 date: 2024-02-04T07:00:06-04:00
 ---
 

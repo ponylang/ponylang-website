@@ -7,6 +7,7 @@ description: "Big CI related changes are coming. What they are though? We don't 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony August 6, 2023"
+slug: "last-week-in-pony-august-6-2023"
 date: 2023-08-06T07:00:06-04:00
 ---
 

@@ -7,6 +7,7 @@ description: "Office Hours are moving. When? Dunno yet."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 10, 2023"
+slug: "last-week-in-pony---september-10-2023"
 date: 2023-09-10T07:00:06-04:00
 ---
 

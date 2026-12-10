@@ -6,6 +6,7 @@ description: "Last week's Pony news, reported this week."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 29, 2018"
+slug: "last-week-in-pony---july-29-2018"
 date: 2018-07-29T22:16:40-04:00
 ---
 

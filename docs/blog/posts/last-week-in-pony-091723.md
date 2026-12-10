@@ -8,6 +8,7 @@ description: "Windows users, update your ponyc install."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 17, 2023"
+slug: "last-week-in-pony---september-17-2023"
 date: 2023-09-17T07:00:06-04:00
 ---
 

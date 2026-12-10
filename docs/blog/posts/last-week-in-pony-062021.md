@@ -6,6 +6,7 @@ description: "Pony VUG has returned after a short hiatus with a talk from Red Da
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 20, 2021"
+slug: "last-week-in-pony---june-20-2021"
 date: 2021-06-20T20:31:36-04:00
 ---
 

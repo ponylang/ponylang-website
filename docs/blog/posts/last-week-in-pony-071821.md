@@ -6,6 +6,7 @@ description: "Version 0.43.0 of ponylang/ponyc has been released. A video of the
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 18, 2021"
+slug: "last-week-in-pony---july-18-2021"
 date: 2021-07-18T17:39:31-04:00
 ---
 

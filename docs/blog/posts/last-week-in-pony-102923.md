@@ -7,6 +7,7 @@ description: "Use Pony on Intel MacOS? Update your ponyc installation!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 29, 2023"
+slug: "last-week-in-pony---october-29-2023"
 date: 2023-10-29T07:00:06-04:00
 ---
 

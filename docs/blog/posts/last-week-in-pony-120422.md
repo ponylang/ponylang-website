@@ -6,6 +6,7 @@ description: "Pony, It's Wicked Good!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 04, 2022"
+slug: "last-week-in-pony---december-04-2022"
 date: 2022-12-04T07:00:06-04:00
 ---
 

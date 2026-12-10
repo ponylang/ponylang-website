@@ -6,6 +6,7 @@ description: "Pony 0.33.2 has been released! The core team is no longer maintain
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - February 9, 2020"
+slug: "last-week-in-pony---february-9-2020"
 date: 2020-02-09T11:29:16-05:00
 ---
 

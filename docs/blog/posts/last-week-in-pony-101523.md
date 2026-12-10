@@ -7,6 +7,7 @@ description: "Update your Pony installation as soon as possible."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 15, 2023"
+slug: "last-week-in-pony---october-15-2023"
 date: 2023-10-15T07:00:06-04:00
 ---
 

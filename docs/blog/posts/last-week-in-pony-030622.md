@@ -6,6 +6,7 @@ description: "There's a new version of the Pony playground available. A new RFC 
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 6, 2022"
+slug: "last-week-in-pony---march-6-2022"
 date: 2022-03-06T14:48:00-05:00
 ---
 

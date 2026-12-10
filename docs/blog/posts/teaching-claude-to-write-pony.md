@@ -1,6 +1,7 @@
 ---
 date: 2026-02-17T07:00:00-04:00
 title: "Teaching Claude to Write Pony"
+slug: "teaching-claude-to-write-pony"
 authors:
   - seantallen
 categories:

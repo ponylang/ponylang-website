@@ -7,6 +7,7 @@ date: 2017-06-03T10:07:42-04:00
 description: Last week's Pony news, reported this week.
 draft: false
 title: Last Week in Pony - June 4, 2017
+slug: "last-week-in-pony---june-4-2017"
 ---
 
 _Last Week In Pony_ is a weekly blog post to catch you up on the latest news for the Pony programming language. To learn more about Pony check out [our website](https://ponylang.io), our Twitter account [@ponylang](https://twitter.com/ponylang), or our [Zulip community](https://ponylang.zulipchat.com).

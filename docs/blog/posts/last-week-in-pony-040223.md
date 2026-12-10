@@ -7,6 +7,7 @@ description: "We promise there are no April's Fools jokes in this issue."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony April 2, 2023"
+slug: "last-week-in-pony-april-2-2023"
 date: 2023-04-02T07:00:06-04:00
 ---
 

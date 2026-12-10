@@ -18,6 +18,10 @@
     {
       "name": "markdown-inline-code",
       "pattern": "/`[^`]*`/g"
+    },
+    {
+      "name": "front-matter-slug",
+      "pattern": "/^slug:.*$/gm"
     }
   ],
   "languageSettings": [
@@ -25,7 +29,8 @@
       "languageId": "markdown",
       "ignoreRegExpList": [
         "markdown-fenced-code",
-        "markdown-inline-code"
+        "markdown-inline-code",
+        "front-matter-slug"
       ]
     }
   ]

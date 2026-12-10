@@ -8,6 +8,7 @@ description: "A relatively uneventful week."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony March 12, 2023"
+slug: "last-week-in-pony-march-12-2023"
 date: 2023-03-12T07:00:06-04:00
 ---
 

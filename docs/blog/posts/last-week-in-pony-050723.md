@@ -7,6 +7,7 @@ description: "A week of cancelled meetings and compile-time expression conversat
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony May 7, 2023"
+slug: "last-week-in-pony-may-7-2023"
 date: 2023-05-07T07:00:06-04:00
 ---
 

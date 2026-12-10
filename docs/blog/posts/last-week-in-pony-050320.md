@@ -6,6 +6,7 @@ description: "Ponyc 0.34.0 has been released!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 3, 2020"
+slug: "last-week-in-pony---may-3-2020"
 date: 2020-05-03T19:57:05-04:00
 ---
 

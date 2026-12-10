@@ -1,6 +1,7 @@
 ---
 date: 2026-04-25T08:00:00-04:00
 title: "pony-lsp: An Actor and a Callback"
+slug: "pony-lsp-an-actor-and-a-callback"
 authors:
   - seantallen
 categories:

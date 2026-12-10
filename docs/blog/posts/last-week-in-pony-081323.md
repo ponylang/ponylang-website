@@ -7,6 +7,7 @@ description: "Updates on the 'Great CI Move of 2023'."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony August 13, 2023"
+slug: "last-week-in-pony-august-13-2023"
 date: 2023-08-13T07:00:06-04:00
 ---
 

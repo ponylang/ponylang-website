@@ -7,6 +7,7 @@ description: "Party like its 2024."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 31, 2023"
+slug: "last-week-in-pony---december-31-2023"
 date: 2023-12-31T07:00:06-04:00
 ---
 

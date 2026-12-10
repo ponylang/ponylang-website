@@ -6,6 +6,7 @@ description: "Sean T. Allen has started documentation for setting up a Raspberry
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 26, 2021"
+slug: "last-week-in-pony---september-26-2021"
 date: 2021-09-26T09:44:32-04:00
 ---
 

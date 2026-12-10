@@ -6,6 +6,7 @@ description: "We have some nice improvements to the website FAQ and corral docum
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 19, 2020"
+slug: "last-week-in-pony---july-19-2020"
 date: 2020-07-19T17:53:04-04:00
 ---
 

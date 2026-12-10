@@ -6,6 +6,7 @@ description: ""
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 9th, 2022"
+slug: "last-week-in-pony---october-9th-2022"
 date: 2022-10-09T00:00:00-05:00
 ---
 

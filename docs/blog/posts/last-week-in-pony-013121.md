@@ -6,6 +6,7 @@ description: "Version 0.38.3 of ponyc and 0.4.1 of corral have been released!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 31, 2021"
+slug: "last-week-in-pony---january-31-2021"
 date: 2021-01-31T19:03:50-05:00
 ---
 

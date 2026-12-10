@@ -7,6 +7,7 @@ description: "Let's talk about debugging."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony June 11, 2023"
+slug: "last-week-in-pony-june-11-2023"
 date: 2023-06-11T07:00:06-04:00
 ---
 

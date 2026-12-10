@@ -7,6 +7,7 @@ description: "An official postgres library is coming into existence."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony February 19, 2023"
+slug: "last-week-in-pony-february-19-2023"
 date: 2023-02-19T07:00:06-04:00
 ---
 

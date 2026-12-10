@@ -6,6 +6,7 @@ description: "Return of the Mack"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 30, 2022"
+slug: "last-week-in-pony---october-30-2022"
 date: 2022-10-30T07:00:06-04:00
 ---
 

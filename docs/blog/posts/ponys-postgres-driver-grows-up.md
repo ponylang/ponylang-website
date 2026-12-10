@@ -1,6 +1,7 @@
 ---
 date: 2026-04-09T20:00:00-04:00
 title: "Pony's Postgres Driver Grows Up"
+slug: "ponys-postgres-driver-grows-up"
 authors:
   - seantallen
 categories:

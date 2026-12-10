@@ -6,6 +6,7 @@ description: "Sean T. Allen's recent PWL on Deny Capabilities for Safe, Fast Act
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 19, 2020"
+slug: "last-week-in-pony---january-19-2020"
 date: 2020-01-19T10:50:42-05:00
 ---
 

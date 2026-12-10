@@ -7,6 +7,7 @@ description: "A Pony release is coming very soon..."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 8, 2023"
+slug: "last-week-in-pony---october-8-2023"
 date: 2023-10-08T07:00:06-04:00
 ---
 

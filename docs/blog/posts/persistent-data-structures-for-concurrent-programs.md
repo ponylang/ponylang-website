@@ -1,6 +1,7 @@
 ---
 date: 2026-03-18T15:00:00-04:00
 title: "Persistent Data Structures for Concurrent Programs"
+slug: "persistent-data-structures-for-concurrent-programs"
 authors:
   - seantallen
 categories:

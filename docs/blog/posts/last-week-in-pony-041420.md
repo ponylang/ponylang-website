@@ -6,6 +6,7 @@ description: "We return after a long absence with some very sad news."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 14, 2020"
+slug: "last-week-in-pony---april-14-2020"
 date: 2020-04-14T17:38:48-04:00
 ---
 

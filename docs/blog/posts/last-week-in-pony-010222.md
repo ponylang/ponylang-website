@@ -6,6 +6,7 @@ description: "Happy new year! Version 0.45.2 of ponylang/ponyc has been released
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 2, 2022"
+slug: "last-week-in-pony---january-2-2022"
 date: 2022-01-02T11:12:34-05:00
 ---
 

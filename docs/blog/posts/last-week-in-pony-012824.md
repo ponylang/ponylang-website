@@ -7,6 +7,7 @@ description: "More fun than a trip to Buc-ee's."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 28, 2024"
+slug: "last-week-in-pony---january-28-2024"
 date: 2024-01-28T07:00:06-04:00
 ---
 

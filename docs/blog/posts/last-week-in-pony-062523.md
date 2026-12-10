@@ -7,6 +7,7 @@ description: "A long and extensive Office Hours."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony June 25, 2023"
+slug: "last-week-in-pony-june-25-2023"
 date: 2023-06-25T07:00:06-04:00
 ---
 

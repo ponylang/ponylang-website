@@ -6,6 +6,7 @@ description: "Windows! Documentation generation! Love and Happiness!"
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 13, 2022"
+slug: "last-week-in-pony---november-13-2022"
 date: 2022-11-13T07:00:06-04:00
 ---
 

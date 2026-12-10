@@ -1,6 +1,7 @@
 ---
 date: 2026-05-17T16:00:00-04:00
 title: "Eleven years to a finite recursive type alias"
+slug: "eleven-years-to-a-finite-recursive-type-alias"
 authors:
   - seantallen
 categories:

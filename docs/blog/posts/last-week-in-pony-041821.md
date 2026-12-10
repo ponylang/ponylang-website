@@ -6,6 +6,7 @@ description: "The supported version of FreeBSD has switched to 13.0 for ponyc an
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 18, 2021"
+slug: "last-week-in-pony---april-18-2021"
 date: 2021-04-18T19:07:00-04:00
 ---
 

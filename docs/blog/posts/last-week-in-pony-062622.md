@@ -6,6 +6,7 @@ description: "Audio for the June 14th and June 21st Pony Development Sync are av
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 26, 2022"
+slug: "last-week-in-pony---june-26-2022"
 date: 2022-06-26T15:02:12-04:00
 ---
 

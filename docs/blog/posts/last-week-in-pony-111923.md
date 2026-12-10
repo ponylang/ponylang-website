@@ -6,6 +6,7 @@ description: "Quiet week in Pony. Calm before the storm, or end-of-year festivit
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 19, 2023"
+slug: "last-week-in-pony---november-19-2023"
 date: 2023-11-19T07:00:06-04:00
 ---
 
