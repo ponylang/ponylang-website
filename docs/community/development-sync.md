@@ -6,9 +6,9 @@ The meeting is short, usually around 30 minutes. An agenda is generated automati
 
 ## Attending
 
-Stay up-to-date with the schedule by [subscribing to the Development Sync calendar](https://calendar.google.com/calendar/u/0?cid=NTlqY3J1NmY1MG1ycHFibTdlbTRpY2xua2tAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+Stay up-to-date with the schedule: copy the [Development Sync calendar feed](https://calendar.google.com/calendar/ical/c_b6b5db3d0b0633341cb29ba9bd88032209e30c2650aebc9299c05161533a9faa%40group.calendar.google.com/public/basic.ics) into your calendar app. See [Calendar](index.md#calendar) for how to subscribe. Each event in the calendar includes the Google Meet link.
 
-Check the [#sync](https://ponylang.zulipchat.com/#narrow/stream/190591-sync) channel on Zulip for the agenda and Zoom link each week.
+Check the [#sync](https://ponylang.zulipchat.com/#narrow/stream/190591-sync) channel on Zulip for the agenda each week.
 
 ## Recordings
 
@@ -16,4 +16,4 @@ All meetings are recorded and available on [Vimeo](https://vimeo.com/channels/po
 
 ## Running the Meeting
 
-If you're a committer interested in running the sync, see the [operational guide](/contribute/sync.md) in the Contribute section.
+If you're a committer interested in running the sync, see the [operational guide](../contribute/sync.md) in the Contribute section.

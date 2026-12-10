@@ -82,7 +82,11 @@ There's no access to Melpa. All updates are done by Melpa monitoring the ponylan
 
 We use Google Calendar to schedule recurring events: Office Hours, Development Sync, and Virtual Users' Group. Zapier triggers automations based on calendar events (e.g., posting the sync agenda to Zulip).
 
-The calendars are owned by the `ponylang.main@gmail.com` account. Calendar feeds are published on the [Community page](/community/index.md#calendar) for anyone to subscribe to.
+The calendars are owned by the `main@ponylang.io` account. Calendar feeds are published on the [Community page](../community/index.md#calendar) for anyone to subscribe to.
+
+## Google Meet
+
+We use Google Meet for Office Hours, the [Development Sync](sync.md), and the Virtual Users' Group. The meetings are scheduled in the `main@ponylang.io` calendars.
 
 ## Vimeo
 
@@ -116,12 +120,6 @@ Access information is stored in the 1Password account.
 We use Zapier to trigger reminders about our weekly [developer sync meeting](sync.md).
 
 Access information for Zapier is stored in the 1Password account.
-
-## Zoom
-
-We have a paid Zoom account that is used primarily for the weekly [developer sync meeting](sync.md), but is also sometimes used for hosting virtual users' groups.
-
-Access information is stored in the 1Password account.
 
 ## Zulip
 

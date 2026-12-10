@@ -8,7 +8,7 @@ VUG meetings feature presentations on Pony-related topics, followed by discussio
 
 Join the [#virtual users' group](https://ponylang.zulipchat.com/#narrow/stream/426066-virtual-users'-group) channel on Zulip. We use that channel to coordinate meetings and discuss topics.
 
-To keep up with meeting times, subscribe to the [VUG calendar](https://calendar.google.com/calendar/u/0?cid=MDQyY2VhbTk3YmZnNGVzZXF0M3NhZ3ExcmtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+To keep up with meeting times, copy the [VUG calendar feed](https://calendar.google.com/calendar/ical/c_0d5b7fd437a266e01f2822465c8f39ed0dd5afe4e45e3862399414bd01601739%40group.calendar.google.com/public/basic.ics) into your calendar app. See [Calendar](index.md#calendar) for how to subscribe.
 
 ## Giving a Talk
 
