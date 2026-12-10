@@ -22,12 +22,6 @@ Ponyup downloads nightly toolchain builds from the GitHub Container Registry by 
 
 We also use the registry as the cache for the compiler's vendored LLVM build. CI stores the prebuilt LLVM libraries there as OCI artifacts so jobs don't rebuild LLVM from scratch on every run.
 
-## MailWip
-
-We have a paid account with [MailWip](https://mailwip.com/). All `@ponylang.io` email addresses are set up with MailWip that then forwards them on to a set of aliases.
-
-Access information is in the 1Password account.
-
 ## GitHub
 
 All our code is stored on GitHub. All our CI is done via [GitHub actions](https://github.com/features/actions). You'll need a GitHub account to participate in almost all aspects of the Pony project.
@@ -60,9 +54,9 @@ Account used to store gists of saved activity on the [pony playground](https://p
 
 Access information for both accounts is stored in the 1Password account.
 
-## Gmail
+## Google Workspace
 
-We have a `ponylang.main` gmail account that is our administrative email for all shared accounts. Bills from paid services all go to this account along with other administrative related emails.
+We use Google Workspace for the `ponylang.io` domain. It hosts all `@ponylang.io` email addresses. The `main@ponylang.io` account is our administrative email for all shared accounts. Bills from paid services all go to this account along with other administrative related emails.
 
 Access information is stored in the 1Password account.
 
@@ -84,9 +78,13 @@ We use Google Calendar to schedule recurring events: Office Hours, Development S
 
 The calendars are owned by the `main@ponylang.io` account. Calendar feeds are published on the [Community page](../community/index.md#calendar) for anyone to subscribe to.
 
+Access information is stored in the 1Password account.
+
 ## Google Meet
 
 We use Google Meet for Office Hours, the [Development Sync](sync.md), and the Virtual Users' Group. The meetings are scheduled in the `main@ponylang.io` calendars.
+
+Access information is stored in the 1Password account.
 
 ## Vimeo
 
