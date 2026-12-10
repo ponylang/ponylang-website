@@ -22,7 +22,7 @@ In order to run the Pony Development Sync meeting you will need:
 
 1. [Zulip](https://zulipchat.com/) and a Zulip account
 2. A 1Password account that is connected to the [Pony 1Password account](https://ponylangcoreteam.1password.com/signin)
-3. Access to the `main@ponylang.io` Google account
+3. The login for the `main@ponylang.io` Google account, which is available in the Pony 1Password vault
 
 Additionally, you might need:
 
