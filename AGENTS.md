@@ -2,14 +2,6 @@
 
 MkDocs-based website for the Pony programming language.
 
-<!-- contributor-only -->
-## Contributing with an AI assistant
-
-Load the `pony-skills` skill when you start work on this project (see [ponylang/llm-skills](https://github.com/ponylang/llm-skills) to install or update it). Use the Pony skills it identifies for your task.
-
-Read [CONTRIBUTING.md](CONTRIBUTING.md).
-<!-- /contributor-only -->
-
 ## Writing non-blog pages
 
 Before drafting or revising a non-blog page, sample pages from several parts of the website. Draw from Discover, Learn, Use, FAQ, Community, and Contribute. Read a mix of explanations, answers, instructions, and advice. Examples include the discussion of shared mutable data in [Why Pony?](docs/discover/why-pony.md), the answer about green threads in the [runtime FAQ](docs/faq/runtime.md), and the steps for contributors in [Triaging Issues](docs/contribute/triage.md). In the [Pony Performance Cheat Sheet](docs/use/performance/pony-performance-cheat-sheet.md), notice how the author gives advice and asks you to measure its effect on your own program. Look for what carries across the samples in how writers address readers, introduce technical terms, and explain why something matters. Exclude everything under `docs/blog/` from this calibration.

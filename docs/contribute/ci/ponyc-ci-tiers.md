@@ -15,7 +15,7 @@ Tier 1 runs only the test suites that a PR's changed files can affect. A PR that
 - The tools, such as `pony-doc`, `pony-lint`, and `pony-lsp`.
 - The SSL backends. This suite tests the standard library's `net` and `crypto` packages against several LibreSSL and OpenSSL versions.
 
-Tier 1 doesn't test macOS, Windows, musl, or arm64 Linux. Tier 2 does. If you have a specific reason to think your change breaks one of those platforms, a contributor with write access can run Tier 2 against a branch in `ponylang/ponyc` before the PR merges. See [Run CI manually on a branch](https://github.com/ponylang/ponyc/blob/main/CONTRIBUTING.md#run-ci-manually-on-a-branch) in ponyc's contributing guide.
+Tier 1 doesn't test macOS, Windows, musl, or arm64 Linux. Tier 2 does.
 
 Tier 1 jobs are defined in the [pr](https://github.com/ponylang/ponyc/blob/main/.github/workflows/pr.yml) workflow.
 
