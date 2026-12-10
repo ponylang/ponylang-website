@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponyc gains LLVM 9 support. ponylang/ponyup 0.4.0 is out, and ponylang/corral nightly builds are available for macOS."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 29, 2019"

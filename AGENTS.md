@@ -36,6 +36,10 @@ Set `slug` in every post's front matter. Never change a published post's
 `slug`, or the year and month of its `date`: together they make the post's
 URL, and RSS readers use that URL as the post's ID.
 
+Give every new post a `description`: one or two plain sentences, no Markdown.
+For Last Week in Pony, say what happened that week. For other posts, say what
+the reader will learn. RSS feeds and the page's meta description use it.
+
 ## Last Week in Pony
 
 ### Editorial Guidelines
@@ -79,6 +83,7 @@ categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - Month Day, Year"
 slug: "last-week-in-pony---month-day-year"
+description: "What happened in Pony that week, in one or two sentences."
 date: YYYY-MM-DDTHH:MM:SS-04:00
 ---
 ```

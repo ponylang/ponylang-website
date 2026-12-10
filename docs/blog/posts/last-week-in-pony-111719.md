@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/corral 0.1.0 is out, and the Pony Playground is back after an outage. Groxio starts a Pony course with a free intro video."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 17, 2019"

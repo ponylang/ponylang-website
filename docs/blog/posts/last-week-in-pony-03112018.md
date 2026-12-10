@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "The compile time expressions RFC has been approved and the new Ponybench API implemented. Plus a playground snippet on trait subtyping."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 11, 2018"

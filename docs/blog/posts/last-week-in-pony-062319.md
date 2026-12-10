@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the RFC to remove traits from Pony is ready for a vote."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 23, 2019"

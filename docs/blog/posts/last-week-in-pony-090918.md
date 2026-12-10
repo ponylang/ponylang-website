@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Work starts on a language server for Pony in ponylang/pony-language-server. RFC 58, Partial Arithmetic, is merged to ponyc main for the next release."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 9, 2018"

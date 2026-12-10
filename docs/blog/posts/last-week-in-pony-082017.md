@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.18.0 has been released with a high-priority compiler bug fix and a small breaking standard library change. RFC 48 has been approved."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 20, 2017"

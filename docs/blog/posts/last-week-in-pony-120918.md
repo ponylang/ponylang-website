@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: kulibali and aturley continue Advent of Code in Pony, and the December 4, 2018 sync audio is out."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 9, 2018"

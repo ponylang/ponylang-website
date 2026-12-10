@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Advent of Code is here, with Pony solutions from kulibali and aturley. Sync recordings from November 20 and 27 are available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 2, 2018"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - red
-description: ""
+description: "A quiet week: why Pony programs should never crash, and Issues of the Week returns with two ponyc good first issues."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 21st, 2022"

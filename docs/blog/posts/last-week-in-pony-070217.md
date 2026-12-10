@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "A slow week: a new ponyc release waits on a couple of open issues, and audio from the June 28th sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 2, 2017"

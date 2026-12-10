@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: Andrew Turley will present Pony to the Kansas City Elixir Users Group on November 7, 2019."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 27, 2019"

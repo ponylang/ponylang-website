@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-04-23T00:00:01-04:00
-description: Last week's Pony news, reported this week.
+description: "Pony 0.13.1 is a high priority release that fixes a garbage collection bug. ponylang/pony-stable is now an official Ponylang project."
 draft: false
 title: Last Week in Pony - April 23, 2017
 slug: "last-week-in-pony---april-23-2017"

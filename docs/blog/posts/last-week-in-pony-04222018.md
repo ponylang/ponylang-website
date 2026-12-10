@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "New RFCs cover formal viewpoint adaptation, use-site variance for generic types, and trust boundary specification. Subtyping Exclusion enters final comment period."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 22, 2018"

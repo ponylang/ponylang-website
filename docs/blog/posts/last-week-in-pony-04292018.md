@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Work is underway to vendor LLVM into Pony. The Subtyping Exclusion RFC is approved, and the team asks for help with ponyc, stable and more."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 29, 2018"

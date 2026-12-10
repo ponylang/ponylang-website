@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "mfelsche/ponycheck 0.3.0 adds asynchronous properties. ergl/pony-docset is an offline API browser for the standard library docs."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 02, 2018"

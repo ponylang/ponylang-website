@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Pony logo swag, stickers and mugs are available to order. Pony gets a couple of mentions in Scott Fritchie's InfoQ article on resizable hash tables."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 2, 2018"

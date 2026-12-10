@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.29.0 has been released, and that's the only news."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 7, 2019"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.24.1 and 0.24.2 have been released, as have ponylang/pony-stable 0.1.5 and 0.1.6."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 29, 2018"

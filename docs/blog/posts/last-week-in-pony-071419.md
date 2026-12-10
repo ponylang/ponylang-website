@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "The July 9 sync discussed release changes and removing SSL and regex from the standard library. EpicEric added a new pattern to Pony Patterns."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 14, 2019"

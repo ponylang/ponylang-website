@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Strange Loop has a Pony channel in its conference Slack, and Andy Turley proposes a Pony Unsession there. A new RFC covers filtering WalkerHandler directories."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 25, 2019"

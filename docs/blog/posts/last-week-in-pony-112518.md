@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: mfelsche wrote mfelsche/pony-maybe, a utility to handle optional values."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 25, 2018"

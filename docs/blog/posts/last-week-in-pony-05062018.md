@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "vassilvk has built vassilvk/cross-pony-docker, a Docker image for Pony cross-compilation. Audio from the May 2, 2018 sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 6, 2018"

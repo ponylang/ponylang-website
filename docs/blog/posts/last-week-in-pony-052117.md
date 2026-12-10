@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-05-21T17:19:03-04:00
-description: Last week's Pony news, reported this week.
+description: "RFC 34, bare methods and lambdas, has been merged to main. Help is wanted to port Pony to 64-bit ARM, and SeanTAllen/ponylang-mode has a new release."
 draft: false
 title: Last Week in Pony - May 21, 2017
 slug: "last-week-in-pony---may-21-2017"

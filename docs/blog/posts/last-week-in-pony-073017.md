@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.16.0 is out with a breaking change that affects almost every codebase, and 0.16.1 is on the way. Matthias Wahl announced Ponycheck for property-based testing."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 30, 2017"

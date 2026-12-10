@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-06-03T10:07:42-04:00
-description: Last week's Pony news, reported this week.
+description: "A new RFC proposes letting notify classes such as TCPConnectionNotify receive arbitrary messages. Audio from the May 31st sync is available."
 draft: false
 title: Last Week in Pony - June 4, 2017
 slug: "last-week-in-pony---june-4-2017"

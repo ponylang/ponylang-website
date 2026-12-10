@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.31.0 is out with one small breaking change. Sylvan Clebsch and Sean T. Allen will give an all-day Pony tutorial at CodeMesh in London."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 1, 2019"

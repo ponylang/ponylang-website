@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "ponyc 0.22.4, 0.22.5, 0.22.6 and 0.23.0 are out. ponyc and ponylang/pony-stable are now available via Fedora COPR and an Ubuntu Launchpad PPA."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 10, 2018"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony Patterns gets three new patterns for sharing mutable data between actors. GitHub now has community-curated ponylang and pony-language topics."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 20, 2019"

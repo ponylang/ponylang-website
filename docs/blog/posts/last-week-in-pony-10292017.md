@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "oraoto/pony-websocket brings an RFC-compliant WebSocket server to Pony. Sean T. Allen wrote about why Wallaroo Labs chose Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 29, 2017"

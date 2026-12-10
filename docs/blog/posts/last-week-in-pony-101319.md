@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "RFC 64, LLVM command line options integrations, has been accepted. Nightly Pony builds for glibc and musl Linux are available on Cloudsmith."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 13, 2019"

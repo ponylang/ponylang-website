@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony committers can now get a ponylang.io email address. A new RFC proposes removing traits."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 20, 2019"

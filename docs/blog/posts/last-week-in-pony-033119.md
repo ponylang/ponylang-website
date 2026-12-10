@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the Pony Zulip community reaches 100 members, and audio from the March 26, 2019 sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 31, 2019"

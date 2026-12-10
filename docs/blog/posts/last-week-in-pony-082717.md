@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.18.1 is a high-priority bug fix release with no breaking changes. Pony now supports DragonFly BSD 4.8."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 27, 2017"

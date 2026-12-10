@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.22.3 has been released with two small bug fixes. Matthias Wahl joined the Pony core team."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 3, 2018"

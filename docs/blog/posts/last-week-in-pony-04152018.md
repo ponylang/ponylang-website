@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "EpicEric rebuilt the theme for the Pony standard library documentation. It lives at ponylang/mkdocs-theme and ships with the next release."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 15, 2018"

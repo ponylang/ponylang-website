@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/regex, ponylang/glob, ponylang/net-ssl, and ponylang/crypto all hit 1.0.0. ponylang/library-scaffolding-generator replaces ponylang/library-project-starter."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 8, 2019"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the paper 43 Years of Actors, a taxonomy of actor models, mentions Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 19, 2018"

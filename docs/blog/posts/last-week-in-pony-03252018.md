@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Paul started How To Train Your Pony, a blog series on reference capabilities. Plus a playground example of lambdas in Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 25, 2018"

@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-06-18T00:00:01-04:00
-description: Last week's Pony news, reported this week.
+description: "Sylvan Clebsch's QCon London 2017 talk on co-designing Pony's type system and runtime is now available, along with a panel on the future of programming languages."
 draft: false
 title: Last Week in Pony - June 18, 2017
 slug: "last-week-in-pony---june-18-2017"

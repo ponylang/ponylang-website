@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, End of Year Edition."
+description: "Pony 0.21.1 adds dynamic scheduler thread scaling and a --bin-name option. Pony 0.21.2 follows with fixes for the scheduler scaling."
 categories:
   - "Last Week in Pony"
 title: "Last Last Week in Pony for 2017 - December 31, 2017"

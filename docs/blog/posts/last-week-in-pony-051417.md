@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-05-14T13:05:12-04:00
-description: Last week's Pony news, reported this week.
+description: "RFC 40, exhaustive match, has been merged to ponyc main. Alpine Linux offers to package Pony if someone steps up as maintainer."
 draft: false
 title: Last Week in Pony - May 14, 2017
 slug: "last-week-in-pony---may-14-2017"

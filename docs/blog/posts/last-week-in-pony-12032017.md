@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "WallarooLabs/pony-kafka 0.3.0 has been released. Johannes Hoff created an overview of Pony reference capability subtype relations."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 03, 2017"

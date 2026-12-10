@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.26.0 has been released with a number of bug fixes. aturley has a YouTube playlist on building a Twitch IRC bot in Pony from scratch."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - January 27, 2019"

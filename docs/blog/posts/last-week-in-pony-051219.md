@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: the implementation of RFC 62, TCPConnection hard close, is merged to main."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 12, 2019"

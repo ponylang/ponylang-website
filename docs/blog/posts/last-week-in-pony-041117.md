@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-04-10T21:34:01-04:00
-description: Last week's Pony news, reported this week.
+description: "Pony 0.13.0 is out, a high priority release that fixes a type system problem. The website adds a Pony LLDB cheat sheet and a reference capabilities tutorial."
 draft: false
 title: Last Week in Pony - April 10, 2017
 slug: "last-week-in-pony---april-10-2017"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: ""
+description: "A fix for a runtime safety bug will trace every object sent between actors, and it comes with a performance hit. ponylang/mkdocs-theme has been archived."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 11, 2022"

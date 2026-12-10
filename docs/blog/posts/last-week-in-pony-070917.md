@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.15.0 has been released with bug fixes, new features and a couple of breaking changes. A big breaking change for explicit partial calls is coming."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - July 9, 2017"

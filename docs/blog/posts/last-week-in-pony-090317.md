@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.19.0 has been released with a breaking change to the Itertools API and a kqueue race condition fix for macOS, FreeBSD and DragonFly BSD."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 3, 2017"

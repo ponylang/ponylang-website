@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "OpenBSD support has been merged to main, thanks to Brian Callahan. Audio from the August 22 Pony Development Sync is available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 26, 2018"

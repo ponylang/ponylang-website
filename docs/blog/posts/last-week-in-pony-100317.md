@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.19.2 fixes a high-priority serialization segfault. Wallaroo Labs open sources WallarooLabs/wallaroo, a data processing engine written in Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 03, 2017"

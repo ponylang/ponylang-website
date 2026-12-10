@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Andrew Turley streamed building a Twitch IRC bot in Pony. The modulo operator RFC is in final comment period, and a new RFC proposes a Python struct-like primitive."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 23, 2018"

@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "mfelsche/ponycheck 0.5.0 is out. CandleCandle/posse, an IRCd with IRCv3 features, is in development. The TCPConnection hard_close RFC is in final comment period."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 10, 2019"

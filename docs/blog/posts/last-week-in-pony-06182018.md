@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "The net/http package moves out of the standard library into ponylang/http. ponylang/pony-stable 0.1.4 can fetch dependencies from GitLab."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - June 18, 2018"

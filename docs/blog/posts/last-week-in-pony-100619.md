@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "ponylang/library-scaffolding-generator 0.1.1 is out. The latest and alpine ponyc Docker images are now built on CircleCI."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 6, 2019"

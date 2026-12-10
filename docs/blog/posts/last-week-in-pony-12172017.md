@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.21.0 is scheduled for next week. Wallaroo Labs published a DTrace post by Scott Fritchie that also covers observing Pony programs."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - December 17, 2017"

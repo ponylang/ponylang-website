@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "Scott Lystig Fritchie's CodeBeam SF 2018 talk comparing Pony to Erlang is on YouTube. The compile time expressions RFC is approved."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 18, 2018"

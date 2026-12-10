@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "A quiet Thanksgiving week: the recording of the Pony development sync is the only news."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - November 26, 2017"

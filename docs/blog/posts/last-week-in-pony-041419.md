@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "The core team asks for help testing how ponyc programs interact with the process environment: stdin, stdout, environment variables, signals and more."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 14, 2019"

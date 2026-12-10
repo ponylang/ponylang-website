@@ -4,7 +4,7 @@ authors:
 categories:
 - Last Week in Pony
 date: 2017-05-07T06:41:07-04:00
-description: Last week's Pony news, reported this week.
+description: "Pony 0.14.0 is out and closes many high-priority bugs. Sylvan Clebsch published An Early History of Pony."
 draft: false
 title: Last Week in Pony - May 7, 2017
 slug: "last-week-in-pony---may-7-2017"

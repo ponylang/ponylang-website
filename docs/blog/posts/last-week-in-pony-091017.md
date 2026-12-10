@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "ponylang/library-project-starter is a new starter kit for Pony library projects. Academic papers about Pony are back on the website, and SpaceVim has a Pony layer."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - September 10, 2017"

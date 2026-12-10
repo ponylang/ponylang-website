@@ -2,7 +2,7 @@
 draft: false
 authors:
   - theobutler
-description: "Last week's Pony news, reported this week."
+description: "Pony 0.28.0 is out with a high-priority bug fix. The community moves from Slack to Zulip, and the Pony mailing lists shut down."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - March 24, 2019"

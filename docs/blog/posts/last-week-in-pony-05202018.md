@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "mfelsche/ponycheck 0.4.0 brings partial Generators. d-led ported Vaughn Vernon's Domain Driven Design with Actors example to Pony."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - May 20, 2018"

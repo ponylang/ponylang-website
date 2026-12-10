@@ -2,7 +2,7 @@
 draft: false
 authors:
   - seantallen
-description: "Last week's Pony news, reported this week."
+description: "The first revision of the Pony Performance Cheat Sheet is on the website. ponylang/pony-stable now runs on Windows."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - August 13, 2017"

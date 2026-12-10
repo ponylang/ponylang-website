@@ -2,7 +2,7 @@
 draft: false
 authors:
   - jdhorwitz
-description: "Last week's Pony news, reported this week."
+description: "A quiet week: video of Sean T. Allen's OSCON 2018 talk on Pony is now available."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - October 28, 2018"

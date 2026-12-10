@@ -2,7 +2,7 @@
 draft: false
 authors:
   - mwahl
-description: "Last week's Pony news, reported this week."
+description: "dougmacdoug released linal, a linear algebra package for Pony. Paul fixed gist creation on the Pony Playground after GitHub removed anonymous gists."
 categories:
   - "Last Week in Pony"
 title: "Last Week in Pony - April 08, 2018"
