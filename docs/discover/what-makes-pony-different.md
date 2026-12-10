@@ -1,4 +1,4 @@
-# What makes Pony different? {:id="what-makes-pony-different"}
+# What makes Pony different? {#what-makes-pony-different}
 
 ## Pony is type safe
 
