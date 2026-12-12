@@ -58,7 +58,7 @@ artifact.
 The content-honesty and tightness personas can only catch fabricated claims, flattened source
 voice, and reproduced-source if they have the source. Assemble it per artifact and hand it to
 **both** of those personas (the house-voice, narrative, and orientation personas work from the
-draft and their rulebook):
+draft and their rulebook; agency works from the draft alone):
 
 | Artifact | Source bundle |
 |---|---|
@@ -75,7 +75,7 @@ Run before spawning personas; feed results to synthesis. LWIP and blog posts liv
 repo's buildable, cspell'd site, so all of these apply:
 
 - **cspell** over the file.
-- **`mkdocs build --strict`** (set up the venv per the project README/CLAUDE.md if needed).
+- **`mkdocs build --strict`** (set up the venv per `CONTRIBUTING.md` if needed).
 - **em-dash count** (flag heavy use).
 - **link-target sanity** — does each link's text match what it points at?
 

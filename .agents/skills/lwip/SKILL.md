@@ -227,7 +227,7 @@ Follow these steps:
 
 8. **Review**: Run the `ponylang-prose-review` skill on the draft (full
    mode — a post is always more than two paragraphs). It runs the house-voice,
-   narrative, reader-orientation, tightness, and content-honesty lenses as
+   agency, narrative, reader-orientation, tightness, and content-honesty lenses as
    parallel reviewers (plus a conditional accuracy lens when the post has code
    or technical claims), checks the draft against the AGENTS.md editorial
    guidelines and the craft rules with the week's source bundle (the rotated
