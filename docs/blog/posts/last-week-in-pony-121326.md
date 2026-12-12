@@ -38,7 +38,7 @@ We've stripped the repo down to the skills you can use to teach your agents abou
 
 ### Debian 13
 
-You can now install [nightly builds of ponyc for Debian 13](https://github.com/ponylang/ponyc/pull/7312) on x86-64 and arm64. You'll need [ponylang/ponyup 0.17.1](https://github.com/ponylang/ponyup/releases/tag/0.17.1) or later.
+You can get [nightly builds of ponyc for Debian 13](https://github.com/ponylang/ponyc/pull/7312) now with [ponylang/ponyup 0.17.1](https://github.com/ponylang/ponyup/releases/tag/0.17.1). We'll start publishing stable builds for Debian 13 with the next ponyc release.
 
 ### ponylang/github_rest_api 0.16.0
 
