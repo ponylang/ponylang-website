@@ -34,7 +34,7 @@ corral run -- pony-agent-server .
 
 There are three ways to connect an AI agent to `pony-agent-server`:
 
-- ponylang's [llm-skills](https://github.com/ponylang/llm-skills) will include guidance for agents that support skill loading.
+- Load `pony-ref` from ponylang's [LLM Skills](llm-skills.md) if your agent supports skill loading.
 - Add instructions to your project's `AGENTS.md` or `CLAUDE.md` telling your agent to use it.
 - Prompt your agent directly during a session.
 
