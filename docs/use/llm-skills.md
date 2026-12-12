@@ -2,7 +2,7 @@
 
 [ponylang/llm-skills](https://github.com/ponylang/llm-skills) is a collection of skills for working with Pony in LLM coding harnesses. Each skill is a self-contained reference that your LLM loads on demand during coding sessions. The skills cover the Pony language, build and test conventions, and ponylang repository conventions. All skills use a `pony-` prefix as an org namespace to avoid collisions with skills from other sources.
 
-The skills are tested with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and compatible with [OpenAI Codex](https://developers.openai.com/codex), which loads the same `SKILL.md` format. Any LLM coding harness that can load `SKILL.md` files can use them.
+The skills are tested with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) and the [Google Antigravity CLI](https://antigravity.google), and compatible with [OpenAI Codex](https://developers.openai.com/codex), which loads the same `SKILL.md` format. Any LLM coding harness that can load `SKILL.md` files can use them.
 
 If you're just getting started, load `pony-skills`. It's a routing index that lists which `pony-*` skill to load for each task, so one [trigger instruction](llm-skills.md#claudemd-and-agentsmd-triggers) in `CLAUDE.md` or `AGENTS.md` covers the rest. For Pony coding sessions, `pony-ref` is the one to load every time. The rest are available when you need them.
 
@@ -16,7 +16,7 @@ cd llm-skills
 python install.py
 ```
 
-Claude Code's copies go in `~/.claude/skills/` and Codex's in `~/.agents/skills/`. To select harnesses yourself, pass `--claude`, `--codex`, or both. Add `--dry-run` to preview an install, update, or uninstall. See the [installer README](https://github.com/ponylang/llm-skills#installation) for system requirements and how the installer tracks the files it can update and remove.
+Claude Code's copies go in `~/.claude/skills/`. Codex and the Antigravity CLI share one set of copies in `~/.agents/skills/`. To select harnesses yourself, pass any combination of `--claude`, `--codex`, and `--antigravity`. Add `--dry-run` to preview an install, update, or uninstall. See the [installer README](https://github.com/ponylang/llm-skills#installation) for system requirements and how the installer tracks the files it can update and remove.
 
 Start a new session and the skills are available.
 
@@ -37,7 +37,7 @@ Make any skill edits in your clone. The next install overwrites edits to the ins
 
 ### Uninstalling
 
-Run this command from your clone. To uninstall from just one harness, add `--claude` or `--codex`.
+Run this command from your clone. To uninstall from just one harness, add its flag. Codex and the Antigravity CLI share their copies, so uninstalling from either one removes the skills from both.
 
 ```bash
 python install.py --uninstall
@@ -87,11 +87,11 @@ Load a skill on demand when you need it for the current task but don't want it l
 /pony-ref
 ```
 
-In Codex, skills load automatically based on their description, or you can name one explicitly with `$pony-ref`. Either way, the LLM loads the skill's reference material into context.
+In Codex, skills load automatically based on their description, or you can name one explicitly with `$pony-ref`. In the Antigravity CLI, skills load automatically based on their description, or you can pick one from the `/` menu. Either way, the LLM loads the skill's reference material into context.
 
 ### CLAUDE.md and AGENTS.md triggers
 
-Claude Code reads `CLAUDE.md` files at the start of every session — one global (`~/.claude/CLAUDE.md`) and one per project; Codex reads `AGENTS.md` the same way. You can add instructions to these files that tell the LLM when to load skills automatically. Each trigger is a sentence or two describing the condition and the action.
+Claude Code reads `CLAUDE.md` files at the start of every session — one global (`~/.claude/CLAUDE.md`) and one per project; Codex reads `AGENTS.md` the same way. The Antigravity CLI reads a global `~/.gemini/AGENTS.md` and the `AGENTS.md` files in a project. You can add instructions to these files that tell the LLM when to load skills automatically. Each trigger is a sentence or two describing the condition and the action.
 
 The simplest setup is a single trigger that loads `pony-skills`, the routing index, which lists the right skill for each task:
 
