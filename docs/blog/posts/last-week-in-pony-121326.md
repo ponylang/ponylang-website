@@ -38,7 +38,7 @@ We've stripped the repo down to the skills you can use to teach your agents abou
 
 ### Debian 13
 
-We're [building ponyc for Debian 13](https://github.com/ponylang/ponyc/pull/7312) on x86-64 and arm64. If you install [ponylang/ponyup](https://github.com/ponylang/ponyup) 0.17.1 on either, the installer sets Debian 13 as your default platform. We'll keep building for Debian 13 until two newer Debian releases are out.
+You can now install [nightly builds of ponyc for Debian 13](https://github.com/ponylang/ponyc/pull/7312) on x86-64 and arm64. You'll need [ponylang/ponyup 0.17.1](https://github.com/ponylang/ponyup/releases/tag/0.17.1) or later.
 
 ### ponylang/github_rest_api 0.16.0
 
