@@ -456,6 +456,16 @@ Depending on what your program does, tuning your operating system might yield go
 
 Now, warning aside, there's plenty you can learn about tuning your operating system, and it can sometimes have a large impact on your application. Just remember, mindlessly turning knobs you don't understand isn't likely to make things better. Do your research. Understand what you are doing. Be empirical; measure and then measure again.
 
+#### Transparent huge pages on Linux {#transparent-huge-pages}
+
+On Linux, the file `/sys/kernel/mm/transparent_hugepage/enabled` shows the transparent huge page setting: `always`, `madvise`, or `never`. The Pony runtime doesn't request huge pages, so a Pony program gets them only when the setting is `always`.
+
+With `always`, you trade memory for speed. Huge pages can make random access over a large heap faster. They also make your program hold more memory, in two ways. First, the kernel can back a whole huge page when your program writes to any part of it. Second, when the runtime returns unused memory to the operating system, the kernel can bring some of it back: its `khugepaged` thread collapses a partly used range into one huge page, and the returned pages in that range are resident again.
+
+You can stop the second one and keep huge pages. Set `/sys/kernel/mm/transparent_hugepage/khugepaged/max_ptes_none` to `0`, and `khugepaged` collapses only ranges where every page is already in use. If memory matters more to you than the speed huge pages give, set `enabled` to `madvise` or `never`.
+
+A container uses the setting of the host it runs on. As with everything else on this page, measure your own program before and after you change a setting.
+
 ### Build from source {#build-from-source}
 
 The pre-built Pony packages are quite conservative with the optimizations they apply. To get the best performance, you should [build your compiler from source](../../contribute/compiler/building-ponyc-from-source.md). By default, Pony will then take advantage of any features of your CPU like AVX/AVX2.
