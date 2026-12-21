@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { chromium, expect } from '@playwright/test'
 
 const BASE = new URL(process.env.PREVIEW_URL || 'http://127.0.0.1:4321').origin
@@ -455,8 +456,13 @@ async function checkInteractions(page) {
     await expect(line).toHaveText(guest === 'Bob' ? 'if attending then' : '_guests.push(name)')
   }
   await page.locator('#full summary').press('Enter')
+  const full = page.locator('#full pre')
+  const program = readFileSync(new URL('../src/components/party.pony', import.meta.url), 'utf8')
+  assert.equal((await full.textContent()).trimEnd(), program.replaceAll('\r\n', '\n').trimEnd())
+  await expect(full.getByText('actor', { exact: true }).first()).toHaveCSS('color', 'rgb(255, 195, 105)')
+  await expect(full).toHaveCSS('background-color', 'rgb(50, 42, 35)')
   const player = await page.locator('.player').boundingBox()
-  const source = await page.locator('#full pre').boundingBox()
+  const source = await full.boundingBox()
   assert.deepEqual([source.x, source.width], [player.x, player.width])
   assert.ok(
     await page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth')
