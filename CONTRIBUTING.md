@@ -20,7 +20,11 @@ Given what AI agents can do now, the quality bar for getting changes merged is m
 
 ## Building and deploying the website
 
-Follow the [local preview instructions](README.md#local-preview) to build the site and check links. For content or navigation changes, also run the [content check](README.md#content-and-export-checks). The [deployment instructions](README.md#deployment) show where to find the Netlify preview.
+If you [add or move a page](README.md#adding-or-moving-a-page), update the navigation and check the links to that page.
+
+After changing content or navigation, [preview the site](README.md#local-preview) or [export it to a directory](README.md#content-and-export-checks). Both commands check the content and links. If you change the layout or browser behavior, also run the [browser checks](README.md#browser-checks).
+
+Once you open a pull request, follow the [deployment instructions](README.md#deployment) to find the Netlify preview.
 
 ## How to submit a pull request
 

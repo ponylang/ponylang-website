@@ -10,6 +10,15 @@ Astro loads all three source trees into one [content collection](src/content.con
 
 Shiki uses the [Pony grammar from the VS Code extension](https://github.com/ponylang/vscode-extension/blob/d30116ac7d974daa4b38ecdc8af0d962a2a8529f/pony.tmLanguage). To update the [local copy](src/grammar/pony.json), convert the plist to JSON, set `name` to `pony`, and update the link and [license](src/grammar/LICENSE).
 
+## Adding or moving a page
+
+When you add a guide or lesson, add it to the navigation for that part of the site.
+
+- For a guide in `docs/`, use the published path without the leading or trailing slash in [scripts/navigation.yml](scripts/navigation.yml). For example, the entry for [Getting Help](docs/learn/getting-help.md) uses `learn/getting-help`.
+- For the Tutorial or Patterns, edit [tutorial/nav.yml](tutorial/nav.yml) or [patterns/nav.yml](patterns/nav.yml). Use the Markdown path relative to that section’s `docs/` directory. For example, the entry for [Classes](tutorial/docs/types/classes.md) uses `types/classes.md`. Keep the overview first in each chapter.
+
+If you move a page, update the links to it. If its published URL changes, add a redirect from the old URL in [docs/_redirects](docs/_redirects). Remember to redirect the old Markdown download too, if the page has one.
+
 ## Local preview
 
 Use Git and Docker with BuildKit. You need the full Git history because the feeds for recently updated posts use the author date of each post’s last commit. New, uncommitted posts use their publication date.
@@ -24,7 +33,7 @@ Open [the local preview](http://127.0.0.1:4321/). Press Ctrl+C to stop the serve
 
 ## Content and export checks
 
-After changing content or navigation, run the preview or export the site to an empty directory.
+The [local preview](#local-preview) runs the export tests and the link and content checks before it starts the server. To run the same checks and save the site without starting the server, export it to an empty directory.
 
 ```sh
 output=$(mktemp -d)
@@ -64,7 +73,7 @@ If you have copies of the old sites, pass the directory that contains `website/s
 
 ## Deployment
 
-Netlify builds a preview for each pull request. Open the Netlify deploy preview from the pull request checks. A merge into `main` triggers a production build for [www.ponylang.io](https://www.ponylang.io/).
+On a pull request targeting `main`, look for the Netlify deploy preview in the pull request checks. A merge into `main` triggers a production build for [www.ponylang.io](https://www.ponylang.io/).
 
 Preview and production deploys use [netlify.toml](netlify.toml). Netlify publishes `dist/` after the build and link check succeed.
 
