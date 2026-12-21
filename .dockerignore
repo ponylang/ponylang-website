@@ -9,4 +9,4 @@
 !scripts/
 !public/
 !astro.config.mjs
-!tests/exports.test.js
+!tests/

@@ -12,52 +12,55 @@ Shiki uses the [Pony grammar from the VS Code extension](https://github.com/pony
 
 ## Local preview
 
-Use Git, Python 3.13 or later, and Docker with BuildKit. The Python launcher passes Git history to Docker. Docker supplies Node and pnpm and runs the export tests. The tests and the site build run without network access after pnpm installs the dependencies. Use a checkout with full Git history. The feeds for recently updated posts use the Git author date of each post’s last commit. New, uncommitted posts use their publication date.
+Use Git and Docker with BuildKit. You need the full Git history because the feeds for recently updated posts use the author date of each post’s last commit. New, uncommitted posts use their publication date.
 
-Run these commands from the repository root in a shell such as Bash.
+From the repository root, run the following command in a shell such as Bash.
 
 ```sh
-preview=$(mktemp -d)
-python3 scripts/build.py "$preview" &&
-  python3 tests/links.py "$preview" &&
-  python3 scripts/preview.py "$preview"
+sh scripts/build.sh --preview
 ```
 
-Open [the local preview](http://127.0.0.1:4321/). Press Ctrl+C to stop the server. After editing, run the same commands to build and serve a fresh copy.
-
-The link checker validates internal destinations, heading anchors, the sitemap, and the feeds. GitHub runs the build and link check on pull requests.
+Open [the local preview](http://127.0.0.1:4321/). Press Ctrl+C to stop the server. After editing, run the command again to build and serve a fresh copy.
 
 ## Content and export checks
 
-After changing content or navigation, run the link check from [Local preview](#local-preview) and the content check below. The content check verifies Tutorial samples, post URLs, Markdown downloads, and the `llms` files.
-
-Stop the preview and run these commands in the same shell, where `$preview` is set. The virtual environment supplies the packages for the content check.
+After changing content or navigation, run the preview or export the site to an empty directory.
 
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install beautifulsoup4 markdown pyyaml
-.venv/bin/python tests/content.py "$preview"
+output=$(mktemp -d)
+sh scripts/build.sh "$output"
 ```
 
-To run the export tests separately, use Node 22.23.4 or later with Corepack.
+GitHub runs the same Docker build on pull requests. Docker supplies Node and pnpm. After pnpm downloads the dependencies, the build and checks run without network access.
+
+The link checker verifies internal destinations, heading anchors, the sitemap, and the feeds. The content checker verifies Tutorial samples, post URLs, Markdown downloads, and the `llms` files.
+
+To build and run the checks outside Docker, use Node 22.23.4 or later with Corepack.
 
 ```sh
 corepack pnpm install --frozen-lockfile --ignore-scripts
-node --test tests/exports.test.js
+node --test tests/*.test.js
+corepack pnpm build
+node tests/links.js dist
+node tests/content.js dist
+node scripts/preview.js dist
 ```
 
 ## Browser checks
 
-Run browser checks after changing layouts or browser behavior. If the preview server is stopped, restart it with `python3 scripts/preview.py "$preview"` in the shell where `$preview` is set. Run the browser commands from the repository root in another terminal.
+Run browser checks after changing layouts or browser behavior. Start the [local preview](#local-preview). In another terminal, use Node and Corepack to run these commands from the repository root.
 
 ```sh
-python3 -m venv .venv
-.venv/bin/python -m pip install playwright
-.venv/bin/python -m playwright install --only-shell chromium
-.venv/bin/python tests/preview.py
+corepack pnpm install --frozen-lockfile --ignore-scripts
+corepack pnpm exec playwright install --only-shell chromium
+node tests/preview.js
 ```
 
-The browser suite covers narrow and wide viewports. It also checks navigation with JavaScript off. If Chromium cannot start because Linux system libraries are missing, see [Playwright’s system dependency instructions](https://playwright.dev/python/docs/browsers#install-system-dependencies).
+The browser suite covers narrow and wide viewports. It also checks navigation with JavaScript off. Set `PREVIEW_URL` to the origin of another preview, such as `http://127.0.0.1:4330`. To use an existing Chromium installation, set `CHROMIUM` to the path of its executable. If Linux system libraries are missing, see [Playwright’s system dependency instructions](https://playwright.dev/docs/browsers#install-system-dependencies).
+
+To check old bookmarks, run `corepack pnpm build` to create `dist`. Start the preview with `node scripts/preview.js dist --legacy --port 4330`. This command serves the main site and redirects for the former Tutorial and Patterns sites on three consecutive ports. Run `node tests/migration.js dist` in another terminal.
+
+If you have copies of the old sites, pass the directory that contains `website/site`, `tutorial/site`, and `patterns/site` as the second argument. This checks the old sitemaps, heading IDs, and blog listings. It reports differences even when a generated heading ID changed intentionally. Add `--audit DIRECTORY` to compare the four saved feeds and the downloads in `downloads.tsv`.
 
 ## Deployment
 
