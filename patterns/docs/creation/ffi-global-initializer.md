@@ -7,7 +7,7 @@ hide:
 
 ## Problem
 
-You are working with a library via [Pony's C-FFI](https://tutorial.ponylang.io/c-ffi/) and need to initialize the library before you can use it. And you'd like to do this initialization once and only once.
+You are working with a library via [Pony's C-FFI](../../../tutorial/docs/c-ffi/index.md) and need to initialize the library before you can use it. And you'd like to do this initialization once and only once.
 
 ## Solution
 

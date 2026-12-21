@@ -4,9 +4,9 @@
 
 Generally, you can't.
 
-A `ref` may have any number of untracked mutable aliases, so it can't be declared immutable. If you start with `iso` or `trn` instead, you can guarantee that by consuming it you are destroying the only mutable reference, hence allowing it to become immutable. See [the capabilities section of the tutorial](https://tutorial.ponylang.io/reference-capabilities/reference-capabilities.html) for more information.
+A `ref` may have any number of untracked mutable aliases, so it can't be declared immutable. If you start with `iso` or `trn` instead, you can guarantee that by consuming it you are destroying the only mutable reference, hence allowing it to become immutable. See [the capabilities section of the tutorial](../../tutorial/docs/reference-capabilities/reference-capabilities.md) for more information.
 
-Similarly, a `ref` may sometimes be "lifted" to a `val` capability if it was created in the isolated region formed by a `recover` block, from which the compiler guarantees that no mutable references can leak. See [the recover section of the tutorial](https://tutorial.ponylang.io/capabilities/recovering-capabilities.html) for more information.
+Similarly, a `ref` may sometimes be "lifted" to a `val` capability if it was created in the isolated region formed by a `recover` block, from which the compiler guarantees that no mutable references can leak. See [the recover section of the tutorial](../../tutorial/docs/reference-capabilities/recovering-capabilities.md) for more information.
 
 ## What does `Foo()` do if my `Foo` class has both `create()` and `apply()` methods? Does it call both? {#Foo()-create-apply}
 
@@ -41,7 +41,7 @@ actor Main
 
 Check out [the example program in the Pony Playground](https://playground.ponylang.io/?gist=0045ecb177ab3adf06b5477fc53bdfb7).
 
-For more information see the [Sugar](https://tutorial.ponylang.io/expressions/sugar.html) section of the the tutorial.
+For more information see the [Sugar](../../tutorial/docs/expressions/sugar.md) section of the the tutorial.
 
 ## How can I write code that works for every kind of Number in Pony? {#code-for-all-numbers}
 
@@ -115,7 +115,7 @@ Primitives can't have fields, so they can't hold mutable state. That's intention
 
 If you need shared read-only data that's expensive to construct, a large lookup table say, create it once and pass it to whatever needs it via constructors.
 
-For more on primitives, see the [Primitives](https://tutorial.ponylang.io/types/primitives.html) section of the tutorial and the [Global Function](https://patterns.ponylang.io/code-sharing/global-function.html) pattern.
+For more on primitives, see the [Primitives](../../tutorial/docs/types/primitives.md) section of the tutorial and the [Global Function](../../patterns/docs/code-sharing/global-function.md) pattern.
 
 ## How do I debug Pony programs? {#debugging}
 
@@ -133,7 +133,7 @@ This question usually comes from people accustomed to synchronous calls in other
 
 The [`counter`](https://github.com/ponylang/ponyc/tree/main/examples/actors/counter) example in `ponylang/ponyc` shows this pattern. `Main` passes `this` to a `Counter` actor, and `Counter` calls `main.display()` with the result.
 
-If you need to coordinate across many actors, the [`ponylang/fork_join`](https://github.com/ponylang/fork_join) library provides a fork-join coordination pattern. For more on asynchronous coordination patterns in general, see the [Actor Promise](https://patterns.ponylang.io/async/actorpromise.html) section of the Pony Patterns book.
+If you need to coordinate across many actors, the [`ponylang/fork_join`](https://github.com/ponylang/fork_join) library provides a fork-join coordination pattern. For more on asynchronous coordination patterns in general, see the [Actor Promise](../../patterns/docs/async/actorpromise.md) section of the Pony Patterns book.
 
 ## How do I read console input? {#console-input}
 
@@ -155,7 +155,7 @@ Because that would be ambient authority. Pony is a capability-secure language. A
 
 If an actor or class needs to print, pass it an `OutStream`. If it needs file access, pass it a `FileAuth`. You decide exactly who gets what authority. That's the point.
 
-For more on this design, see the [Object Capabilities](https://tutorial.ponylang.io/object-capabilities/object-capabilities.html) section of the tutorial.
+For more on this design, see the [Object Capabilities](../../tutorial/docs/object-capabilities/object-capabilities.md) section of the tutorial.
 
 ## What's the difference between `_final()` and `dispose()`? {#final-vs-dispose}
 
@@ -177,7 +177,7 @@ The compiler tracks field initialization. Before all fields are set, `this` is `
 
 There's no `sleep` in Pony. Blocking a scheduler thread would prevent other actors from running.
 
-Instead, use `Timer` and `Timers` from the standard library's `time` package. You create a timer with a notifier, an initial delay, and an optional repeat interval. When the timer fires, it calls your notifier's `apply` method. The [`timers`](https://github.com/ponylang/ponyc/tree/main/examples/actors/timers) example in `ponylang/ponyc` shows the setup, and the [Waiting](https://patterns.ponylang.io/async/waiting.html) pattern in the Pony Patterns book walks through the approach in detail.
+Instead, use `Timer` and `Timers` from the standard library's `time` package. You create a timer with a notifier, an initial delay, and an optional repeat interval. When the timer fires, it calls your notifier's `apply` method. The [`timers`](https://github.com/ponylang/ponyc/tree/main/examples/actors/timers) example in `ponylang/ponyc` shows the setup, and the [Waiting](../../patterns/docs/async/waiting.md) pattern in the Pony Patterns book walks through the approach in detail.
 
 ## Why doesn't Pony have typed errors? {#typed-errors}
 
@@ -185,7 +185,7 @@ This question usually means "typed exceptions," and the first thing to understan
 
 If you need to communicate what went wrong, use a union return type. A function that returns `(MyResult | ParseError | ValidationError)` gives the caller exhaustive match coverage over every failure mode. That's the same affordance that typed exceptions provide in other languages, but it's handled through the type system rather than a separate exception mechanism.
 
-For more on how Pony's error model works, see the [Errors](https://tutorial.ponylang.io/expressions/errors.html) section of the tutorial.
+For more on how Pony's error model works, see the [Errors](../../tutorial/docs/expressions/errors.md) section of the tutorial.
 
 ## Why doesn't `Array` implement `Equatable`? {#array-equatable}
 

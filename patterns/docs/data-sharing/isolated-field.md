@@ -61,8 +61,8 @@ actor Receiver
 
 The isolated field pattern combines a couple of features:
 
-- The ability to [rebind a variable](https://tutorial.ponylang.io/expressions/variables.html#var-vs-let) by declaring it a `var`
-- [Destructive read](https://tutorial.ponylang.io/reference-capabilities/consume-and-destructive-read.html)
+- The ability to [rebind a variable](../../../tutorial/docs/expressions/variables.md#var-vs-let) by declaring it a `var`
+- [Destructive read](../../../tutorial/docs/reference-capabilities/consume-and-destructive-read.md)
 
 Let's zoom in on the one key line from our example:
 

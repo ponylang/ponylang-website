@@ -1,5 +1,6 @@
+import os.path
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit, urlunsplit
 
 import yaml
 
@@ -26,9 +27,16 @@ for line in Path('docs/_redirects').read_text().splitlines():
         redirects[source.replace('/#', '#').rstrip('/')] = destination
 
 
-def resolve(raw, base, routes):
+def resolve(raw, base, routes, *, source=None, source_routes=None):
     if not raw or raw.startswith(('#', 'mailto:', 'tel:')):
         return raw
+    if source and source_routes:
+        reference = urlsplit(raw)
+        if (not reference.scheme and not reference.netloc and reference.path
+                and not reference.path.startswith('/')):
+            filename = os.path.normpath(os.path.join(os.path.dirname(source), unquote(reference.path)))
+            if filename in source_routes:
+                return urlunsplit(('', '', source_routes[filename], reference.query, reference.fragment))
     url = urlsplit(urljoin(base, raw))
     host = url.hostname
     path = unquote(url.path)
@@ -40,13 +48,13 @@ def resolve(raw, base, routes):
                 path = new.replace(':splat', path[len(old)-1:])
                 break
         if path.startswith('/assets/'):
-            return '/learn/tutorial' + path + fragment
+            return '/learn/tutorial' + path + query + fragment
         page = stem(path) or ('/introduction' if fragment else '')
-        return local('/learn/tutorial' + page) + fragment
+        return local('/learn/tutorial' + page) + query + fragment
     if host == 'patterns.ponylang.io':
         if path.startswith('/assets/'):
-            return '/use/patterns' + path + fragment
-        return local('/use/patterns' + pattern_path(stem(path))) + fragment
+            return '/use/patterns' + path + query + fragment
+        return local('/use/patterns' + pattern_path(stem(path))) + query + fragment
     if host not in {'ponylang.io', 'www.ponylang.io', 'ponylang.org', 'www.ponylang.org'}:
         return raw
     if path in routes:

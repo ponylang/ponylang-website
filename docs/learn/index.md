@@ -1,11 +1,11 @@
 # Learn Pony
 
 New to Pony? Start with [installing Pony](installing-pony.md) and then work
-through the [tutorial](https://tutorial.ponylang.io). The tutorial covers
+through the [tutorial](tutorial.md). The tutorial covers
 the language from the ground up and is the best way to get a feel for how
 Pony works.
 
-Once you're comfortable with the basics, the [Pony Patterns](https://patterns.ponylang.io)
+Once you're comfortable with the basics, the [Pony Patterns](../../patterns/docs/index.md)
 cookbook and [standard library documentation](https://stdlib.ponylang.io) are
 good next steps. The [cheat sheet](../media/cheatsheet/pony-cheat-sheet.pdf)
 is handy to keep nearby as a quick reference.

@@ -7,7 +7,7 @@ hide:
 
 ## Problem
 
-You're wrapping a C library via [Pony's C-FFI](https://tutorial.ponylang.io/c-ffi/). The library gives you a pointer handle that you're responsible for freeing when you're done with it. A straightforward wrapper might look like this:
+You're wrapping a C library via [Pony's C-FFI](../../../tutorial/docs/c-ffi/index.md). The library gives you a pointer handle that you're responsible for freeing when you're done with it. A straightforward wrapper might look like this:
 
 ```pony
 use @img_load[Pointer[None]](path: Pointer[U8] tag)

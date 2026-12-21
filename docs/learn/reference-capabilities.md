@@ -1,6 +1,6 @@
 # Reference Capabilities
 
-If you are like most people learning Pony, your biggest stumbling block is going to be [reference capabilities](https://tutorial.ponylang.io/capabilities/reference-capabilities.html). Reference capabilities look like a very foreign concept to most folks. This isn't surprising as they are one of the ideas that make Pony unique. Lots of folks get frustrated while learning reference capabilities and end up thinking that Pony has "too much type system" or is "too hard". While we don't agree with such assessments, we will agree that they can be quite hard for some folks to get a handle on.
+If you are like most people learning Pony, your biggest stumbling block is going to be [reference capabilities](../../tutorial/docs/reference-capabilities/reference-capabilities.md). Reference capabilities look like a very foreign concept to most folks. This isn't surprising as they are one of the ideas that make Pony unique. Lots of folks get frustrated while learning reference capabilities and end up thinking that Pony has "too much type system" or is "too hard". While we don't agree with such assessments, we will agree that they can be quite hard for some folks to get a handle on.
 
 ## What are reference capabilities
 

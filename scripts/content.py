@@ -3,6 +3,7 @@ import os
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import markdown
 import yaml
@@ -119,8 +120,9 @@ def markdown_links(text, route, links):
             return match[0]
         if target.startswith('#'):
             target = route + target
-        if target.endswith('/') and target.split('/')[1] in SECTIONS:
-            target = target[:-1] + '.md'
+        path = urlsplit(target).path
+        if target == path and path.endswith('/') and path.split('/')[1] in SECTIONS:
+            target = path[:-1] + '.md'
         return match['prefix'] + ORIGIN + target
 
     return re.sub(
@@ -129,7 +131,7 @@ def markdown_links(text, route, links):
         rewrite, text, flags=re.DOTALL | re.MULTILINE)
 
 
-def prepare(page, routes):
+def prepare(page, routes, source_routes):
     soup = BeautifulSoup(page.pop('html'), 'html.parser')
     links = {}
     for tag in soup.select('[href], [src]'):
@@ -140,7 +142,8 @@ def prepare(page, routes):
         elif page['kind'] == 'Tutorial' and tag[key] == 'https://github.com/ponylang/ponyc/blob/main/INSTALL.md':
             tag[key] = '/learn/installing-pony/'
         else:
-            tag[key] = resolve(tag[key], page['base'], routes)
+            tag[key] = resolve(tag[key], page['base'], routes,
+                               source=page.get('source'), source_routes=source_routes)
         if tag[key].startswith(('/', '#')):
             links[original] = tag[key]
     if page['route'].split('/')[1] in SECTIONS:
@@ -215,8 +218,9 @@ def build():
                 pages[route] = dict(route=route, kind='Docs', html=file.read_text(),
                                     raw=file.read_text(), base=SITES['Docs'][1])
             pages[route].update(parent=parent, label=node['label'], section=section)
+    source_routes = {page['source']: route for route, page in pages.items() if 'source' in page}
     for route, page in pages.items():
-        prepare(page, routes)
+        prepare(page, routes, source_routes)
         if page.get('section') == 'learn/tutorial' and route.count('/') == 4:
             page['title'] = page['label']
     chapters = tree['learn/tutorial']
@@ -226,7 +230,7 @@ def build():
     if not os.getenv('POST_DATES'):
         raise SystemExit('Run python3 scripts/build.py OUTPUT_DIRECTORY for feed timestamps.')
     fragments = migration(OUTPUT, pages, posts, routes, SITES)
-    write_feeds(OUTPUT, posts, json.loads(os.environ['POST_DATES']), routes)
+    write_feeds(OUTPUT, posts, json.loads(os.environ['POST_DATES']), routes, source_routes)
     write_sitemap(OUTPUT, set(pages) | {'/blog/archive/', '/site-map/'})
     shutil.copy('docs/robots.txt', OUTPUT)
     write_markdown(pages)

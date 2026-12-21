@@ -40,7 +40,7 @@ returns the memory allocated by the given actor whether it is actively used or n
 
 ### Usage
 
-The above functions can be used like any other [c functions](https://tutorial.ponylang.io/c-ffi/calling-c.html).
+The above functions can be used like any other [c functions](../../../tutorial/docs/c-ffi/calling-c.md).
 For example, in order to keep track of memory of any actor, we need to add the following in the beginning of a file.
 
 ```pony
