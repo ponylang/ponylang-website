@@ -1,0 +1,68 @@
+<h1 id="exception-safe" tabindex="-1">Exception-safe</h1>
+<p class="propIntro">Some operations can fail for perfectly ordinary input. Pony marks these operations as partial. At each call, you handle the failure or let a caller that permits failure handle it.</p>
+<h2 id="try-it">Read a port number</h2><div class="propExperiment"><fieldset hidden><legend>Try a valid number, a word, or a conversion with its handler removed.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>Valid number</span></label><label><input name="property-choice" type="radio" value="1"/><span>Invalid number</span></label><label><input name="property-choice" type="radio" value="2"/><span>Remove the handler</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>let</b> input = <b>"8080"</b></span>
+<span><b>try</b></span>
+<span class="propActiveLine">  <b>let</b> port = input.u16()?</span>
+<span>  env.out.print(<b>"Port "</b> + port.string())</span>
+<span><b>else</b></span>
+<span>  env.out.print(<b>"Expected a number from 0 to 65535"</b>)</span>
+<span><b>end</b></span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Port 8080</pre>
+<p>The conversion succeeds. Execution continues inside <code>try</code> with a <code>U16</code>.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> input = <b>"8080"</b></span>
+<span>    <b>try</b></span>
+<span>      <b>let</b> port = input.u16()?</span>
+<span>      env.out.print(<b>"Port "</b> + port.string())</span>
+<span>    <b>else</b></span>
+<span>      env.out.print(<b>"Expected a number from 0 to 65535"</b>)</span>
+<span>    <b>end</b></span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>let</b> input = <b>"eight"</b></span>
+<span><b>try</b></span>
+<span>  <b>let</b> port = input.u16()?</span>
+<span>  env.out.print(<b>"Port "</b> + port.string())</span>
+<span class="propActiveLine"><b>else</b></span>
+<span>  env.out.print(<b>"Expected a number from 0 to 65535"</b>)</span>
+<span><b>end</b></span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Expected a number from 0 to 65535</pre>
+<p>The conversion raises a Pony error. Execution moves to <code>else</code>, which gives the user a useful message.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> input = <b>"eight"</b></span>
+<span>    <b>try</b></span>
+<span>      <b>let</b> port = input.u16()?</span>
+<span>      env.out.print(<b>"Port "</b> + port.string())</span>
+<span>    <b>else</b></span>
+<span>      env.out.print(<b>"Expected a number from 0 to 65535"</b>)</span>
+<span>    <b>end</b></span></code></pre>
+</details></div>
+<div data-variant="2" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span class="propActiveLine"><b>let</b> port = <b>"eight"</b>.u16()?</span>
+<span>env.out.print(port.string())</span></code></pre>
+</div>
+<div aria-label="Compiler diagnostic" class="propResult" role="region"><strong>Compiler diagnostic</strong><pre tabindex="0">Error:
+main.pony:2:22: an actor constructor must handle any potential error
+  new create(env: Env) =&gt;
+                     ^
+    Info:
+    main.pony:3:23: an error can be raised here
+        let port = "eight".u16()?
+                          ^</pre>
+<p><code>Main.create</code> cannot pass this error to its caller. The compiler flags the unhandled partial call.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> port = <b>"eight"</b>.u16()?</span>
+<span>    env.out.print(port.string())</span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">Which operations can fail?</h2><p>The question mark on <code>u16()?</code> tells the reader that this call can raise an error. The <code>try</code> expression gives that error a destination. A partial function can also propagate an error to its caller.</p>
+<p>Pony’s error carries no exception object. If the caller needs to distinguish several reasons for failure, you can represent them as different values in the result type.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/expressions/errors/">Explore errors and try expressions</a></li></ul>

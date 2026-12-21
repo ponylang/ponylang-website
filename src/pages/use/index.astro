@@ -1,0 +1,68 @@
+---
+import Site from '../../layouts/Site.astro'
+---
+<Site title="Use Pony" description="Find a pattern for a problem in your program, or a guide to building, debugging, and running it.">
+  <div class="hub">
+    <h1 id="use">Use Pony</h1>
+    <p class="lead">Find a pattern for a problem in your program, or a guide to building, debugging, and running it.</p>
+    <div class="useFeatures">
+      <section class="useInstall" id="install-pony">
+        <div>
+          <h2>Install Pony</h2>
+          <p>New to Pony? The guide walks you through setting up ponyup and installing the compiler on your platform.</p><a class="cta" href="/learn/installing-pony/">Open installation guide </a>
+        </div>
+        <div class="quickCommand"><label for="installCommand">Already have ponyup? Install the latest compiler.</label>
+          <div><input aria-label="Compiler installation command" id="installCommand" readonly="" spellcheck="false" value="ponyup update ponyc release"/>
+            <button type="button" hidden>Copy</button>
+          </div><span id="copyStatus" role="status"></span>
+        </div>
+      </section>
+      <section class="catalogFeature">
+        <div>
+          <h2 id="pattern-catalog"><a href="/use/patterns/">Pattern catalog</a></h2>
+          <p>Find a problem like yours and see how to solve it in Pony.</p>
+        </div>
+        <div aria-hidden="true" class="bookArt"><i></i><b></b><span>&#123; &#125;</span>
+        </div>
+      </section>
+    </div>
+    <div class="useGuides">
+      <section class="resource">
+        <h2 id="work-on-a-program">Work on a program</h2><a class="row" href="/use/development-environment/">
+        <div><strong>Development Environment</strong>
+          <p>Set up your editor with the Pony language server, manage dependencies with corral, and find tools for linting, documentation, and AI-assisted development.</p>
+        </div></a><a class="row" href="/use/development/">
+        <div><strong>Test, debug and profile a program</strong>
+          <p>Write unit and property-based tests, debug with LLDB, track memory use, and profile your program.</p>
+        </div></a><a class="row" href="/use/compiler/">
+        <div><strong>Configure the Pony compiler</strong>
+          <p>Tune scheduler threads and garbage collection, or build ponyc with instrumentation for debugging.</p>
+        </div></a><a class="row" href="/use/cross-compilation/">
+        <div><strong>Cross-Compilation</strong>
+          <p>Build a Pony program on one platform to run on another, including RISC-V and ARM Linux targets.</p>
+        </div></a><a class="row" href="/use/ecosystem/">
+        <div><strong>Ecosystem</strong>
+          <p>Find official packages maintained by the Pony developers.</p>
+        </div></a><a class="row" href="/use/build-and-release-tools/">
+        <div><strong>Build and Release Tools</strong>
+          <p>Use the project’s Docker images and GitHub Actions to build and release Pony projects.</p>
+        </div></a>
+      </section>
+    </div>
+  </div>
+</Site>
+<script>
+  const input = document.querySelector<HTMLInputElement>('#installCommand')!
+  const status = document.querySelector('#copyStatus')!
+  const copy = document.querySelector<HTMLButtonElement>('.quickCommand button')!
+  copy.hidden = false
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(input.value)
+      status.textContent = 'Copied'
+    } catch {
+      input.select()
+      status.textContent = 'Select Copy to copy the command.'
+    }
+  })
+</script>

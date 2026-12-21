@@ -75,7 +75,7 @@ Run before spawning personas; feed results to synthesis. LWIP and blog posts liv
 repo's buildable, cspell'd site, so all of these apply:
 
 - **cspell** over the file.
-- **`mkdocs build --strict`** (set up the venv per `CONTRIBUTING.md` if needed).
+- **Build the post.** Use the README build commands for this branch. Check the post at its published URL path.
 - **em-dash count** (flag heavy use).
 - **link-target sanity** — does each link's text match what it points at?
 

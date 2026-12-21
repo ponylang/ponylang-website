@@ -1,0 +1,36 @@
+---
+import Site from '../../layouts/Site.astro'
+import Hello from '../../components/Hello.astro'
+---
+<Site title="Pony tutorial" description="Learn to write Pony, from your first program to sharing data between actors. The tutorial assumes you’ve programmed in another language.">
+  <div class="hub">
+    <div class="courseHome">
+      <div class="courseLead">
+        <div>
+          <h1>Pony tutorial</h1>
+          <p class="lead">Learn to write Pony, from your first program to sharing data between actors. The tutorial assumes you’ve programmed in another language.</p>
+          <div class="actions"><a class="cta" href="/learn/tutorial/introduction/">Start the tutorial </a>
+          </div>
+        </div><Hello />
+      </div>
+      <section aria-labelledby="chapters">
+        <h2 id="chapters">Chapters</h2>
+        <ol class="courseDirectory">
+          <li><a href="/learn/tutorial/getting-started/"><strong>Getting Started</strong><span>Install the compiler and run your first program.</span></a></li>
+          <li><a href="/learn/tutorial/types/"><strong>Types</strong><span>Define classes, actors, traits, and interfaces.</span></a></li>
+          <li><a href="/learn/tutorial/expressions/"><strong>Expressions</strong><span>Write expressions, control flow, and methods.</span></a></li>
+          <li><a href="/learn/tutorial/reference-capabilities/"><strong>Reference Capabilities</strong><span>Control how references can be used and shared.</span></a></li>
+          <li><a href="/learn/tutorial/object-capabilities/"><strong>Object Capabilities</strong><span>Decide which objects can use a resource.</span></a></li>
+          <li><a href="/learn/tutorial/generics/"><strong>Generics</strong><span>Write code that works with more than one type.</span></a></li>
+          <li><a href="/learn/tutorial/modules/"><strong>Modules</strong><span>Organize source files and use packages.</span></a></li>
+          <li><a href="/learn/tutorial/testing/"><strong>Testing</strong><span>Write unit tests and property-based tests.</span></a></li>
+          <li><a href="/learn/tutorial/c-ffi/"><strong>C-FFI</strong><span>Call C code and expose Pony code to C.</span></a></li>
+          <li><a href="/learn/tutorial/runtime-basics/"><strong>Runtime Basics</strong><span>Explore scheduling, memory, and asynchronous I/O.</span></a></li>
+          <li><a href="/learn/tutorial/gotchas/"><strong>Gotchas</strong><span>Recognize behaviors that may surprise you.</span></a></li>
+          <li><a href="/learn/tutorial/where-next/"><strong>Where Next?</strong><span>Find more material and meet the Pony community.</span></a></li>
+          <li><a href="/learn/tutorial/appendices/"><strong>Appendices</strong><span>Look up syntax, terminology, and compiler options.</span></a></li>
+        </ol>
+      </section>
+    </div>
+  </div>
+</Site>

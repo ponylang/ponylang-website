@@ -1,0 +1,165 @@
+---
+import '@fontsource-variable/geist/index.css'
+import '@fontsource-variable/source-sans-3/index.css'
+import '@fontsource/ibm-plex-mono/latin-400.css'
+import '../styles/site.css'
+import logo from '../../docs/assets/logo.png'
+import { ancestors, pages, fragments } from '../catalog'
+import '../styles/sections.css'
+import { sections } from '../sections'
+
+interface Props {
+  title: string
+  description: string
+}
+const { title, description } = Astro.props
+const path = Astro.url.pathname.replace(/\/?$/, '/')
+const kind = path.startsWith('/blog/') ? 'Blog'
+  : path.startsWith('/use/patterns/') ? 'Patterns'
+  : path.startsWith('/learn/tutorial/') ? 'Tutorial' : 'Docs'
+const trail = ancestors(path)
+const section = sections.find(item => path.startsWith(item.path))
+const lesson = pages[path]?.kind === 'Tutorial' && pages[path].parent !== '/learn/tutorial/'
+const context = path === '/learn/reference-capabilities/' ? 'Resource guide'
+  : lesson ? 'Lesson · ' + trail.at(-1)?.name
+  : pages[path]?.kind === 'Tutorial' && path !== '/learn/tutorial/introduction/' ? 'Chapter overview · ' + title
+  : trail.at(-1)?.name || section?.name || 'Pony'
+const parent = section && section.path !== path ? section : undefined
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="canonical" href={'https://www.ponylang.io' + path} />
+    <link rel="alternate" type="application/rss+xml" title="Pony blog" href="/feed_rss_created.xml" />
+    <link rel="alternate" type="application/feed+json" title="Pony blog" href="/feed_json_created.json" />
+    <link rel="icon" href={logo.src} />
+    <title>{path === '/' ? title : title + ' · Pony'}</title>
+    {fragments[path] && (
+      <script is:inline define:vars={{aliases: fragments[path]}}>
+        function followBookmark() {
+          const url = new URL(location.href)
+          let id
+          try { id = decodeURIComponent(url.hash.slice(1)) } catch { return }
+          if (url.pathname === '/faq/about-pony/' && url.searchParams.get('from') === 'comparisons') {
+            url.searchParams.delete('from')
+            if (id === 'pony-actors-lightweight') url.pathname = '/faq/runtime/'
+            if (!id) url.hash = 'erlang-elixir-comparison'
+            location.replace(url)
+          } else if (!document.getElementById(id) && Object.hasOwn(aliases, id)) {
+            location.replace(aliases[id])
+          }
+        }
+        document.addEventListener('DOMContentLoaded', followBookmark)
+        window.addEventListener('hashchange', followBookmark)
+      </script>
+    )}
+    <script is:inline>
+      try {
+        const theme = localStorage.getItem('pony-theme')
+        if (theme === 'dark' || theme === 'light') {
+          document.documentElement.style.colorScheme = theme
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="width bar">
+        <a class="brand" href="/" aria-label="Pony home">
+          <img src={logo.src} width="40" height="40" alt="" />
+        </a>
+        <button id="menu" aria-expanded="false" aria-controls="sections" hidden>Menu</button>
+        <nav id="sections" aria-label="Main">
+          {sections.map(item => (
+            <a href={item.path} aria-current={item === section ?
+              (parent ? 'location' : 'page') : undefined}>{item.name}</a>
+          ))}
+        </nav>
+        <button id="search" aria-haspopup="dialog" hidden>Search</button>
+        <label class="theme" hidden>
+          <span aria-hidden="true">◐</span>
+          <select autocomplete="off" aria-label="Color theme">
+            <option value="">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </label>
+      </div>
+    </header>
+    {path !== '/' && (
+      <nav class="width trail" aria-label="Breadcrumb">
+        <a href="/">Pony</a>
+        {parent && <a href={parent.path}>{parent.name}</a>}
+        {trail.map(item => <a href={item.path}>{item.name}</a>)}
+        <span aria-current="page">{pages[path]?.label ?? (parent ? title : section?.name ?? title)}</span>
+      </nav>
+    )}
+    <main class="width" id="main" tabindex="-1" data-pagefind-body data-pagefind-filter={`kind:${kind}`}>
+      <meta data-pagefind-meta={`title:${title}`} />
+      <meta data-pagefind-meta={`context:${context}`} />
+      {lesson && <meta data-pagefind-meta="lesson:true" />}
+      <slot />
+    </main>
+    <footer>
+      <div class="width">
+        <a href="/site-map/">Site map</a>
+        <a href="/learn/getting-help/">Getting help</a>
+        <a href="/sponsors/">Sponsors</a>
+        <a href="https://stdlib.ponylang.io/">Standard library ↗</a>
+        <a href="https://playground.ponylang.io/">Playground ↗</a>
+      </div>
+    </footer>
+    <dialog aria-labelledby="search-title">
+      <form method="dialog"><button>Close</button></form>
+      <h2 id="search-title">Search Pony</h2>
+      <input type="search" aria-label="Search Pony" aria-describedby="search-keys" autofocus />
+      <div class="filters" role="toolbar" aria-label="Filter results" aria-describedby="search-keys">
+        {['All', 'Docs', 'Tutorial', 'Patterns', 'Blog'].map(filter =>
+          <button aria-pressed={filter === 'All' ? 'true' : 'false'}>{filter}</button>)}
+      </div>
+      <div class="search-info">
+        <span role="status"></span>
+        <span id="search-keys">Tab cycles filters · ↑&nbsp;Query · ↓&nbsp;Results</span>
+      </div>
+      <div class="matches">
+        <ul></ul>
+        <button id="more" hidden>Show more results</button>
+      </div>
+    </dialog>
+    <script is:inline type="module">
+      const theme = document.querySelector('.theme select')
+      theme.value = document.documentElement.style.colorScheme
+      theme.parentElement.hidden = false
+      theme.onchange = () => {
+        document.documentElement.style.colorScheme = theme.value
+        try { localStorage.setItem('pony-theme', theme.value) } catch {}
+      }
+
+      const menu = document.querySelector('#menu')
+      const nav = document.querySelector('#sections')
+      menu.hidden = false
+      function closeMenu() {
+        menu.setAttribute('aria-expanded', 'false')
+      }
+      menu.onclick = () => {
+        if (menu.getAttribute('aria-expanded') === 'true') closeMenu()
+        else menu.setAttribute('aria-expanded', 'true')
+      }
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true'
+            && !dialog.open) {
+          closeMenu()
+          menu.focus()
+        }
+      })
+      matchMedia('(max-width: 980px)').addEventListener('change', closeMenu)
+
+      const dialog = document.querySelector('dialog')
+    </script>
+    <script is:inline type="module" src="/search.js"></script>
+  </body>
+</html>

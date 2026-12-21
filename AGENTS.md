@@ -1,6 +1,6 @@
 # Ponylang Website
 
-MkDocs-based website for the Pony programming language.
+See the [README](README.md) for build and test commands.
 
 ## Writing non-blog pages
 
@@ -10,7 +10,7 @@ Then choose pages that serve an audience and purpose close to yours. For a newco
 
 ## llms.txt
 
-The `llmstxt` MkDocs plugin (configured in `mkdocs.yml`) auto-generates `llms.txt` and `llms-full.txt` during build. When making changes to docs content or nav structure, verify that the llms.txt output is updated accordingly.
+After a content or navigation change, run the content and link checks in the README.
 
 The Contribute, Community, and Blog sections are intentionally excluded from llmstxt. They're operational and community content that would drown out the language-focused material (Learn, Use, FAQ, Discover) that LLMs actually need.
 
@@ -27,8 +27,7 @@ When linking to other pages within this site, use paths relative to the
 linking file, with `.md` extensions (e.g.,
 `../use/debugging/pony-lldb-cheat-sheet.md`). Link to media files with relative
 paths too (e.g., `../media/papers/fast-cheap.pdf`). Never start a Markdown link
-in `docs/` with `/`: `mkdocs build` warns, and the usual Astro Markdown-link
-plugin does not rewrite such links.
+in `docs/` with `/`. Keep these links relative so the build can resolve them from the source page.
 
 ## Blog Posts
 

@@ -1,0 +1,75 @@
+<h1 id="type-safe" tabindex="-1">Type safe</h1>
+<p class="propIntro">A ticket number and a user number can both fit in the same integer. Giving them separate types lets the compiler catch a mix-up before a <code>lookup</code> reaches the wrong record.</p>
+<h2 id="try-it">Look up a ticket</h2><div class="propExperiment"><fieldset hidden><legend>Choose which identifier to pass to lookup.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>Ticket ID</span></label><label><input name="property-choice" type="radio" value="1"/><span>User ID</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span>  <b>let</b> ticket = TicketId(42)</span>
+<span>  <b>let</b> user = UserId(17)</span>
+<span class="propActiveLine">  env.out.print(lookup(ticket))</span>
+<span></span>
+<span><b>fun</b> lookup(id: TicketId): String =&gt;</span>
+<span>  <b>"Ticket "</b> + id.number.string()</span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Ticket 42</pre>
+<p>The parameter expects a <code>TicketId</code>. Its number is available inside <code>lookup</code>.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>class</b> <b>val</b> TicketId</span>
+<span>  <b>let</b> number: U32</span>
+<span>  <b>new</b> <b>val</b> create(n: U32) =&gt; number = n</span>
+<span></span>
+<span><b>class</b> <b>val</b> UserId</span>
+<span>  <b>let</b> number: U32</span>
+<span>  <b>new</b> <b>val</b> create(n: U32) =&gt; number = n</span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> ticket = TicketId(42)</span>
+<span>    <b>let</b> user = UserId(17)</span>
+<span>    env.out.print(lookup(ticket))</span>
+<span></span>
+<span>  <b>fun</b> lookup(id: TicketId): String =&gt;</span>
+<span>    <b>"Ticket "</b> + id.number.string()</span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span>  <b>let</b> ticket = TicketId(42)</span>
+<span>  <b>let</b> user = UserId(17)</span>
+<span class="propActiveLine">  env.out.print(lookup(user))</span>
+<span></span>
+<span><b>fun</b> lookup(id: TicketId): String =&gt;</span>
+<span>  <b>"Ticket "</b> + id.number.string()</span></code></pre>
+</div>
+<div aria-label="Compiler diagnostic" class="propResult" role="region"><strong>Compiler diagnostic</strong><pre tabindex="0">Error:
+main.pony:13:26: argument not assignable to parameter
+    env.out.print(lookup(user))
+                         ^
+    Info:
+    main.pony:13:26: argument type is UserId val
+        env.out.print(lookup(user))
+                             ^
+    main.pony:15:14: parameter type requires TicketId val^
+      fun lookup(id: TicketId): String =&gt;
+                 ^
+    main.pony:7:3: UserId val is not a subtype of TicketId val^
+      new val create(n: U32) =&gt; number = n
+      ^</pre>
+<p>Both classes have a number field. A <code>UserId</code> still cannot go where the function requires a <code>TicketId</code>.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>class</b> <b>val</b> TicketId</span>
+<span>  <b>let</b> number: U32</span>
+<span>  <b>new</b> <b>val</b> create(n: U32) =&gt; number = n</span>
+<span></span>
+<span><b>class</b> <b>val</b> UserId</span>
+<span>  <b>let</b> number: U32</span>
+<span>  <b>new</b> <b>val</b> create(n: U32) =&gt; number = n</span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> ticket = TicketId(42)</span>
+<span>    <b>let</b> user = UserId(17)</span>
+<span>    env.out.print(lookup(user))</span>
+<span></span>
+<span>  <b>fun</b> lookup(id: TicketId): String =&gt;</span>
+<span>    <b>"Ticket "</b> + id.number.string()</span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">Where the check happens</h2><p>The declared parameter type establishes the contract. The compiler checks it at each call site. A database <code>lookup</code> never has to run for the mistake in this example to surface.</p>
+<p>Types only capture distinctions you express. If <code>lookup</code> took a plain U32, it could accept either number.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/types/at-a-glance/">Types at a glance</a></li><li><a href="/media/papers/fast-cheap-with-proof.pdf">Read Deny Capabilities for Safe, Fast Actors</a></li></ul>

@@ -1,0 +1,243 @@
+learn:
+- path: learn/installing-pony
+  label: Installing Pony
+- path: learn/getting-help
+  label: Getting Help
+- path: learn/reference-capabilities
+  label: Reference Capabilities
+- path: learn/watch
+  label: Watch
+- path: learn/papers
+  label: Papers
+use:
+- path: use/development-environment
+  label: Development Environment
+  intro: '<strong>Development Environment</strong> covers tools for setting up and managing your project:
+    dependency management with corral, the Pony language server for editor integration, linting with pony-lint,
+    documentation generation with pony-doc, LLM skills for AI-assisted development, and a query server
+    for AI coding agents.'
+  children:
+  - path: use/dependency-management
+    label: Dependency Management
+  - path: use/pony-lsp
+    label: Pony Language Server
+  - path: use/linting
+    label: Linting
+    children:
+    - path: use/linting/rule-reference
+      label: Rule Reference
+  - path: use/documentation
+    label: Documentation Generation
+  - path: use/llm-skills
+    label: LLM Skills
+  - path: use/pony-agent-server
+    label: Pony Agent Server
+- path: use/development
+  label: Test, debug and profile a program
+  intro: <strong>Development</strong> covers writing, testing, debugging, and optimizing Pony code. You’ll
+    find guides on unit testing and property-based testing with the standard library, step debugging with
+    LLDB, memory tracking, tracing, and performance tuning.
+  children:
+  - path: use/testing
+    label: Testing
+    children:
+    - path: use/testing/coverage-reports
+      label: Coverage Reports
+  - path: use/debugging
+    label: Debugging
+    children:
+    - path: use/debugging/pony-lldb-cheat-sheet
+      label: Pony LLDB Cheat Sheet
+    - path: use/debugging/track-memory-usage
+      label: Track Memory Usage
+    - path: use/debugging/tracing
+      label: Trace Pony Programs
+  - path: use/performance
+    label: Performance
+    children:
+    - path: use/performance/profiling
+      label: Profiling
+    - path: use/performance/pony-performance-cheat-sheet
+      label: Performance Cheat Sheet
+- path: use/compiler
+  label: Configure the Pony compiler
+  children:
+  - path: use/compiler/runtime-options
+    label: Runtime Options
+  - path: use/compiler/custom-ponyc-builds
+    label: Custom ponyc Builds
+- path: use/cross-compilation
+  label: Cross-Compilation
+  children:
+  - path: use/cross-compilation/riscv64-linux
+    label: RISC-V 64-bit Linux
+  - path: use/cross-compilation/arm-linux
+    label: ARM Linux (Soft-Float)
+  - path: use/cross-compilation/armhf-linux
+    label: ARM Linux (Hard-Float)
+- path: use/ecosystem
+  label: Ecosystem
+  intro: <strong>Ecosystem</strong> lists official packages maintained by the Pony developers.
+  children:
+  - path: use/packages
+    label: Packages
+- path: use/build-and-release-tools
+  label: Build and Release Tools
+contribute:
+- path: contribute/getting-started
+  label: Getting Started
+  intro: <strong>Getting Started</strong> is the on-ramp for newcomers. <a href="https://www.ponylang.io/contribute/good-first-issues/">Good
+    First Issues</a> lists well-defined tasks that don’t require deep domain knowledge. <a href="https://www.ponylang.io/contribute/project-documentation/">Project
+    Documentation</a> is a great way to learn the codebase while helping. <a href="https://www.ponylang.io/contribute/triage/">Triaging
+    Issues</a> is a valuable way to help move things forward. The <a href="https://www.ponylang.io/contribute/contributor-path/">Contributor
+    Path</a> describes how involvement grows over time.
+  children:
+  - path: contribute/good-first-issues
+    label: Good First Issues
+  - path: contribute/project-documentation
+    label: Project Documentation
+  - path: contribute/triage
+    label: Triage Issues
+  - path: contribute/contributor-path
+    label: Contributor Path
+- path: contribute/workflow
+  label: Workflow
+  intro: <strong>Workflow</strong> covers how work gets done. <a href="https://www.ponylang.io/contribute/pull-requests/">Submitting
+    Pull Requests</a> explains the fork-and-branch workflow and PR conventions. <a href="https://www.ponylang.io/contribute/labels/">Issue
+    and PR Labels</a> describes how we classify work. The <a href="https://www.ponylang.io/contribute/rfcs/">RFC
+    Process</a> is how significant language and standard library changes are proposed. <a href="https://www.ponylang.io/contribute/releases/">Releases</a>
+    covers how releases happen.
+  children:
+  - path: contribute/pull-requests
+    label: Submitting Pull Requests
+  - path: contribute/labels
+    label: Issue and PR Labels
+  - path: contribute/rfcs
+    label: RFC Process
+  - path: contribute/releases
+    label: Releases
+- path: contribute/working-with-the-compiler
+  label: Build and contribute to ponyc
+  intro: Build ponyc from source to work on the compiler.
+  children:
+  - path: contribute/compiler/building-ponyc-from-source
+    label: Building ponyc from Source
+- path: contribute/project-operations
+  label: Project Operations
+  intro: <strong>Project Operations</strong> is for committers and core team members who keep the project
+    running. It covers <a href="https://www.ponylang.io/contribute/ci/">CI</a>, <a href="https://www.ponylang.io/contribute/infrastructure/">infrastructure</a>,
+    the <a href="https://www.ponylang.io/contribute/sync/">Development Sync</a>, and <a href="https://www.ponylang.io/contribute/lwip/">Last
+    Week in Pony</a>.
+  children:
+  - path: contribute/ci
+    label: CI
+    children:
+    - path: contribute/ci/ci-image-organization
+      label: CI Image Organization
+    - path: contribute/ci/gh-actions-security
+      label: GitHub Actions and Security
+    - path: contribute/ci/ponyc-ci-tiers
+      label: ponyc CI Tiers
+    - path: contribute/ci/scheduled-jobs
+      label: Scheduled Jobs
+    - path: contribute/ci/triggered-jobs
+      label: Triggered Jobs
+  - path: contribute/infrastructure
+    label: Infrastructure
+  - path: contribute/sync
+    label: Run the Pony Development Sync
+  - path: contribute/lwip
+    label: Last Week in Pony
+- path: contribute/resources
+  label: Resources
+  intro: <strong>Resources</strong> collects reference material. <a href="https://www.ponylang.io/contribute/zulip-channels/">Contributor
+    Zulip Channels</a> lists the channels where project work is coordinated. <a href="https://www.ponylang.io/contribute/developer-resources/arm-development-with-rpi-4/">Developer
+    Resources</a> has guides for specific development setups.
+  children:
+  - path: contribute/zulip-channels
+    label: Contributor Zulip Channels
+  - path: contribute/resources/developer-resources
+    label: Developer Resources
+    intro: ''
+    children:
+    - path: contribute/developer-resources/arm-development-with-rpi-4
+      label: Arm Development with RPI 4
+    - path: contribute/developer-resources/performance-testing-setup
+      label: Performance Testing Setup
+community:
+- path: community/connect
+  label: Connect
+  intro: <strong>Connect</strong> covers how to reach the community and how we operate. <a href="https://www.ponylang.io/community/zulip/">Zulip</a>
+    is where most conversation happens. Our <a href="https://www.ponylang.io/community/norms/">community
+    norms</a> describe the behavior we expect. <a href="https://www.ponylang.io/community/governance/">Governance</a>
+    explains how the project is organized.
+  children:
+  - path: community/zulip
+    label: Zulip
+  - path: community/norms
+    label: Norms
+  - path: community/governance
+    label: Governance
+  - path: community/artwork
+    label: Artwork
+- path: community/events
+  label: Events
+  intro: <strong>Events</strong> covers recurring community gatherings. <a href="https://www.ponylang.io/community/office-hours/">Office
+    Hours</a> is a weekly open Google Meet call for anyone to drop in with questions or conversation.
+    The <a href="https://www.ponylang.io/community/development-sync/">Development Sync</a> is a weekly
+    meeting where contributors review open issues and PRs. The <a href="https://www.ponylang.io/community/virtual-users-group/">Virtual
+    Users’ Group</a> hosts presentations on Pony topics.
+  children:
+  - path: community/office-hours
+    label: Office Hours
+  - path: community/development-sync
+    label: Attend the Pony Development Sync
+  - path: community/virtual-users-group
+    label: Virtual Users' Group
+- path: community/stay-informed
+  label: Stay Informed
+  intro: <strong>Stay Informed</strong> covers ways to follow what’s happening. <a href="https://www.ponylang.io/community/news/">News</a>
+    collects all the channels where we post updates. <a href="https://www.ponylang.io/community/planet-pony/">Planet
+    Pony</a> is a curated list of talks, articles, and interviews about Pony from across the web.
+  children:
+  - path: community/news
+    label: News
+  - path: community/planet-pony
+    label: Planet Pony
+faq:
+- path: faq/about-pony
+  label: About Pony
+- path: faq/code
+  label: Code
+- path: faq/compiling
+  label: Compiling
+- path: faq/ecosystem
+  label: Ecosystem
+- path: faq/runtime
+  label: Runtime
+discover:
+- path: discover/why-pony
+  label: Why Pony?
+- path: discover/why-not-pony
+  label: Why not Pony?
+- path: discover/what-makes-pony-different
+  label: What makes Pony different?
+  children:
+  - path: discover/what-makes-pony-different/type-safe
+    label: Type safe
+  - path: discover/what-makes-pony-different/memory-safe
+    label: Memory safe
+  - path: discover/what-makes-pony-different/data-race-free
+    label: Data-race free
+  - path: discover/what-makes-pony-different/deadlock-free
+    label: Deadlock-free
+  - path: discover/what-makes-pony-different/exception-safe
+    label: Exception-safe
+  - path: discover/what-makes-pony-different/native-code
+    label: Native code
+  - path: discover/what-makes-pony-different/compatible-with-c
+    label: Compatible with C
+- path: discover/pony-philosophy
+  label: The Pony Philosophy
+- path: discover/guiding-principles
+  label: Guiding Principles

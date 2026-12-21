@@ -18,10 +18,6 @@ We ask that you disclose AI assistance when you open a PR. Whatever tools you us
 
 Given what AI agents can do now, the quality bar for getting changes merged is much higher than it used to be. We use agents as part of our review process, and those reviews find a lot of issues. That can be a humbling experience, even for experienced contributors. Don't let the volume of findings scare you off. We are happy to invest the time to work with motivated people on the [Pony Zulip](https://ponylang.zulipchat.com/). What we aren't interested in doing is teaching an agent.
 
-## mkdocs
-
-The Pony website is generated using [mkdocs], a static website generator. If you are making larger changes to the site, you will need to install `mkdocs` and its plugins locally to verify your changes are working.
-
 ## Ponylang.io hosting
 
 Ponylang.io is hosted using [Netlify].
@@ -34,23 +30,9 @@ Netlify offers "deploy previews" that allow you to view the results of a PR befo
 
 To see the preview, on the PR page select `Show all checks` and then click `Details` next to `deploy/netlify - Deploy preview is ready!`
 
-## Developing locally with mkdocs
+## Developing locally
 
-To do larger changes, you'll want to build the site locally so you can test your changes. The site depends on several mkdocs plugins pinned in `requirements.txt`. Install them in a virtualenv:
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-```
-
-Then start the local dev server:
-
-```bash
-mkdocs serve
-```
-
-This starts a local webserver at `http://localhost:8000` that rebuilds pages as you edit them.
+We build the site with Astro. Follow the [local preview instructions](README.md#local-preview) to build the site and check your changes.
 
 Once you are happy with your changes, commit them and submit a PR. Before doing that, please read the following 'How to submit a pull request' section.
 
@@ -71,7 +53,6 @@ If your PR is for a single logical change (which it should be) but spans multipl
 
 Favor relative links for any content on ponylang.io. Absolute links that point to `https://www.ponylang.io` don't play well with Netlify deploy previews. Absolute links will redirect you off the preview website and onto the live website. For this reason, relative links are preferred.
 
-Write internal links as paths relative to the current file, such as `../contribute/lwip.md`. Don't start a link with `/`. `mkdocs build` warns about those links.
+Write internal links as paths relative to the current file, such as `../contribute/lwip.md`. Don't start a link with `/`.
 
-[mkdocs]: https://www.mkdocs.org/
 [Netlify]: https://www.netlify.com/

@@ -1,0 +1,66 @@
+nav:
+  - Home: 'index.md'
+  - Asynchronous Patterns:
+    - Overview: 'async/index.md'
+    - Accessing an Actor with Arbitrary Transactions: 'async/access.md'
+    - Batch and Yield: 'async/batch-and-yield.md'
+    - Interrogating Actors with Promises: 'async/actorpromise.md'
+    - Supervisor and Worker: 'async/supervisor-worker.md'
+    - Waiting: 'async/waiting.md'
+  - Behavioral Patterns:
+    - Overview: 'behavioral/index.md'
+    - State Machine: 'behavioral/state-machine.md'
+    - Visitor: 'behavioral/visitor.md'
+  - Code Sharing Patterns:
+    - Overview: 'code-sharing/index.md'
+    - Embed and Delegate: 'code-sharing/embed-and-delegate.md'
+    - Global Function: 'code-sharing/global-function.md'
+    - Inheritance: 'code-sharing/inheritance.md'
+    - Mixin: 'code-sharing/mixin.md'
+    - Notifier: 'code-sharing/notifier.md'
+    - Object Algebra: 'code-sharing/object-algebra.md'
+    - Parser Combinators: 'code-sharing/parser-combinators.md'
+  - Creation Patterns:
+    - Overview: 'creation/index.md'
+    - FFI Global Initializer: 'creation/ffi-global-initializer.md'
+    - Recover for Isolated Return: 'creation/recover-iso.md'
+    - Static Constructor: 'creation/static-constructor.md'
+    - Supply Chain: 'creation/supply-chain.md'
+    - Typed Step Builder: 'creation/typed-step-builder.md'
+  - Data Sharing Patterns:
+    - Overview: 'data-sharing/index.md'
+    - Copying: 'data-sharing/copying.md'
+    - Isolated Field: 'data-sharing/isolated-field.md'
+    - Mutable and Sendable: 'data-sharing/mutable-and-sendable.md'
+    - Persistent Data Structures: 'data-sharing/persistent-data-structures.md'
+  - Domain Modeling Patterns:
+    - Overview: 'domain-modeling/index.md'
+    - Constrained Types: 'domain-modeling/constrained-types.md'
+    - Value Classes: 'domain-modeling/value-classes.md'
+  - Error Handling Patterns:
+    - Overview: 'error-handling/index.md'
+    - Error as Union Type: 'error-handling/error-as-union-type.md'
+  - Generics Patterns:
+    - Overview: 'generics/index.md'
+    - Generic Numeric Code: 'generics/generic-numeric-code.md'
+  - Object Capabilities Patterns:
+    - Overview: 'object-capabilities/index.md'
+    - Authority Hierarchy: 'object-capabilities/authority-hierarchy.md'
+    - Single Use Object Capabilities: 'object-capabilities/single-use.md'
+  - Performance Patterns:
+    - Overview: 'performance/index.md'
+    - Avoid Boxing with Parameterization: 'performance/avoid-boxing.md'
+    - Boolean Short-Circuit: 'performance/boolean-short-circuit.md'
+    - Limiting String Allocations: 'performance/limiting-string-allocations.md'
+    - Preallocate Arrays: 'performance/preallocate-arrays.md'
+  - Resource Management Patterns:
+    - Overview: 'resource-management/index.md'
+    - Disposable Actor: 'resource-management/disposable-actor.md'
+    - FFI Resource Lifecycle: 'resource-management/ffi-resource-lifecycle.md'
+  - Streaming Patterns:
+    - Overview: 'streaming/index.md'
+    - Peek Before Consume: 'streaming/peek-before-consume.md'
+  - Testing Patterns:
+    - Overview: 'testing/index.md'
+    - Testing Notifier Interactions: 'testing/notifier-interactions.md'
+    - Testing Output Only Actors: 'testing/output-only-actors.md'

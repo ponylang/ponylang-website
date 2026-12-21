@@ -1,0 +1,122 @@
+---
+import Site from '../../layouts/Site.astro'
+import { posts, topic, weekly, isWeekly, displayDate } from '../../catalog'
+
+const topics = new Map()
+for (const post of posts) {
+  for (const name of post.categories) {
+    if (name !== weekly && !topics.has(topic(name))) topics.set(topic(name), name)
+  }
+}
+const years = [...new Set(posts.map(post => post.date.slice(0, 4)))]
+---
+<Site title="Blog archive" description="Browse Pony articles and past issues of Last Week in Pony.">
+  <h1 id="blog">Blog archive</h1>
+  <div id="archive" data-pagefind-ignore>
+    <div class="controls" hidden>
+      <label>Show
+        <select id="show" autocomplete="off">
+          <option value="all">All posts</option>
+          <option value="articles">Articles</option>
+          <option value="weekly">{weekly}</option>
+          <optgroup label="Article topics">
+            {[...topics].map(([key, name]) => <option value={key}>{name}</option>)}
+          </optgroup>
+        </select>
+      </label>
+      <label>Year
+        <select id="year" autocomplete="off">
+          <option value="">All years</option>
+          {years.map(year => <option>{year}</option>)}
+        </select>
+      </label>
+      <a href="/blog/archive/" id="clear">Clear filters</a>
+    </div>
+    <p id="count" role="status"></p>
+    <ol>
+      {posts.map(post => (
+        <li data-year={post.date.slice(0, 4)}
+            data-topics={[isWeekly(post) ? 'weekly' : 'articles', ...post.categories.map(topic)].join(' ')}>
+          <time datetime={post.date}>{displayDate(post)}</time>
+          <div>
+            <h2><a href={post.route} aria-label={post.title}>{isWeekly(post) ? weekly : post.title}</a></h2>
+            <p>{post.summary}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <nav aria-label="Archive pages" hidden>
+      <a id="newer">← Newer posts</a>
+      <span id="position"></span>
+      <a id="older">Older posts →</a>
+    </nav>
+  </div>
+</Site>
+<script>
+  const root = document.querySelector('#archive')!
+  const controls = root.querySelector<HTMLElement>('.controls')!
+  const show = root.querySelector<HTMLSelectElement>('#show')!
+  const year = root.querySelector<HTMLSelectElement>('#year')!
+  const rows = Array.from(root.querySelectorAll('li'))
+  const size = 10
+  const params = new URLSearchParams(location.search)
+  function restoreFilters() {
+    for (const select of [show, year]) {
+      const value = params.get(select.id)
+      select.selectedIndex = 0
+      if (value && Array.from(select.options).some(option => option.value === value)) {
+        select.value = value
+      }
+    }
+  }
+  restoreFilters()
+  window.addEventListener('pageshow', restoreFilters)
+  if (year.value || show.value !== 'all') {
+    const oldId = year.value || (show.value === 'weekly' ? 'last-week-in-pony' : show.value)
+    document.querySelector('h1')!.id = oldId
+  }
+  const matches = rows.filter(row =>
+    (!year.value || row.dataset.year === year.value) &&
+    (show.value === 'all' || row.dataset.topics!.split(' ').includes(show.value)))
+  const total = Math.max(1, Math.ceil(matches.length / size))
+  const page = Math.max(1, Math.min(total, parseInt(params.get('page') || '1', 10) || 1))
+  const start = (page - 1) * size
+  const shown = new Set(matches.slice(start, start + size))
+  for (const row of rows) row.hidden = !shown.has(row)
+  root.querySelector('#count')!.textContent = matches.length ?
+    `Posts ${start + 1}–${start + shown.size} of ${matches.length}` : 'No posts match these filters.'
+  function url(n: number) {
+    const target = new URL(location.pathname, location.origin)
+    if (show.value !== 'all') target.searchParams.set('show', show.value)
+    if (year.value) target.searchParams.set('year', year.value)
+    if (n > 1) target.searchParams.set('page', String(n))
+    return target.href
+  }
+  controls.onchange = () => { location.href = url(1) }
+  controls.hidden = false
+  const newer = root.querySelector<HTMLAnchorElement>('#newer')!
+  const older = root.querySelector<HTMLAnchorElement>('#older')!
+  newer.hidden = page === 1
+  older.hidden = page === total
+  newer.href = url(page - 1)
+  older.href = url(page + 1)
+  root.querySelector('#position')!.textContent = `Page ${page} of ${total}`
+  root.querySelector('nav')!.hidden = total === 1
+</script>
+<style>
+  #archive { max-width: 64rem; }
+  .controls:not([hidden]), nav:not([hidden]) {
+    display: flex; gap: 1.3rem; flex-wrap: wrap; align-items: center; margin: 1.6rem 0;
+  }
+  select { border: 1px solid var(--line); padding: .5rem; }
+  ol { list-style: none; padding: 0; }
+  li:not([hidden]) {
+    display: grid; grid-template-columns: 12rem 1fr; gap: 1rem;
+    border-top: 1px solid var(--line); padding: 1rem 0;
+  }
+  h2 { font-size: 1.45rem; }
+  time, p { color: var(--mid); }
+  @media (max-width: 700px) {
+    li:not([hidden]) { grid-template-columns: 1fr; gap: .4rem; overflow-wrap: anywhere; }
+  }
+</style>

@@ -1,0 +1,118 @@
+---
+import Site from '../layouts/Site.astro'
+import Tree from '../components/Tree.astro'
+import {
+  pages, posts, tree, flatten, ancestors, href, displayDate, archive, topic
+} from '../catalog'
+import '../styles/reader.css'
+
+export function getStaticPaths() {
+  return Object.keys(pages).map(route => ({
+    params: {path: route.slice(1, -1)}, props: {route}
+  }))
+}
+const { route } = Astro.props
+const page = pages[route]
+const { kind, section, title, anchor, body, outline, diagrams } = page
+const blog = kind === 'Blog'
+const tutorial = kind === 'Tutorial'
+const patterns = kind === 'Patterns'
+const nodes = tree[section] || []
+const sequence = flatten(nodes)
+const index = sequence.findIndex(node => href(node) === route)
+const children = sequence[index]?.children || []
+const trail = [...ancestors(route).map(item => item.path), route]
+const name = tutorial ? 'Tutorial' : patterns ? 'Pattern categories' :
+  section === 'faq' ? 'FAQ' : section?.[0].toUpperCase() + section?.slice(1)
+const position = blog ? posts.indexOf(page) : index
+const neighbors = blog ? posts : sequence.map(node => pages[href(node)])
+const before = neighbors[position - 1]
+const after = neighbors[position + 1]
+const batch = '/use/patterns/asynchronous/batch-and-yield/'
+const actors = '/learn/tutorial/types/actors/'
+const label = page.label || title
+const directory = route === '/use/patterns/' || (patterns && children.length > 0)
+---
+<Site title={title} description={page.summary}>
+  <div class:list={['reader', {blog, single: !nodes.length && !blog}]}>
+    {nodes.length > 0 && (
+      <nav class="side" aria-label="Section navigation" data-pagefind-ignore>
+        <details open>
+          <summary>{name}</summary>
+          <a href={'/' + section + '/'}>{name} overview</a>
+          {section === 'learn' && <a href="/learn/tutorial/">Pony tutorial</a>}
+          {section === 'use' && <a href="/use/patterns/">Pony patterns</a>}
+          <Tree nodes={nodes} trail={trail} />
+        </details>
+      </nav>
+    )}
+    <article>
+      <h1 id={anchor}>{title}</h1>
+      {blog && (
+        <p class="byline">
+          <time datetime={page.date}>{displayDate(page)}</time> · {page.authors.join(' and ')}
+          {page.categories.map(category => <> · <a href={archive(topic(category))}>{category}</a></>)}
+        </p>
+      )}
+      {route === '/learn/tutorial/getting-started/hello-world/' && (
+        <p class="start"><a href="https://playground.ponylang.io/">Open the Playground ↗</a>
+          {' or '}<a href="/learn/installing-pony/">install Pony locally</a>.</p>
+      )}
+      <div class:list={['prose', {directory}]}>
+        <Fragment set:html={body} />
+      </div>
+      {children.length > 0 && !patterns && (
+        <section class="related">
+          <h2>{tutorial ? 'In this chapter' : label}</h2>
+          <ul>{children.map(node => <li><a href={href(node)}>{node.label}</a></li>)}</ul>
+        </section>
+      )}
+      {route === batch && (
+        <section class="related">
+          <h2>Related reading</h2>
+          <a href={actors}>Actors</a> · <a href="/use/debugging/tracing/">Tracing Pony Programs</a>
+        </section>
+      )}
+      {route === actors && <a href={batch}>Use this idea in practice: Batch and Yield →</a>}
+      <nav class="paging" aria-label="Adjacent pages" data-pagefind-ignore>
+        {before && <a href={before.route} rel="prev">← {before.label || before.title}</a>}
+        {after && <a href={after.route} rel="next">{after.label || after.title} →</a>}
+      </nav>
+      {blog && <a href="/blog/archive/">Browse the archive</a>}
+      {tutorial && <p data-pagefind-ignore><a href="/learn/tutorial/">Tutorial contents</a> · <a href="/learn/tutorial/license.txt">Tutorial license</a></p>}
+      {patterns && <p data-pagefind-ignore>Adapted from <a href="https://github.com/ponylang/pony-patterns">Pony Patterns</a> · <a href="/use/patterns/license.txt">CC BY 4.0</a></p>}
+    </article>
+    {outline.length > 0 && (
+      <nav class="outline" aria-label="On this page" data-pagefind-ignore>
+        <details open>
+          <summary>On this page</summary>
+          {outline.map(item => <a class={item.level} href={'#' + item.id}>{item.title}</a>)}
+        </details>
+      </nav>
+    )}
+  </div>
+  {diagrams && <script is:inline defer src="/mermaid/dist/mermaid.min.js"></script>}
+  <script>
+    for (const [selector, width] of [['.side', 800], ['.outline', 1100]] as const) {
+      const panel = document.querySelector<HTMLDetailsElement>(selector + ' > details')
+      if (!panel) continue
+      const compact = matchMedia('(max-width: ' + width + 'px)')
+      const sync = () => { panel.open = !compact.matches }
+      compact.addEventListener('change', sync)
+      sync()
+    }
+    for (const group of document.querySelectorAll('.propExperiment')) {
+      group.querySelector('fieldset')!.hidden = false
+      group.addEventListener('change', event => {
+        const choice = event.target as HTMLInputElement
+        for (const panel of group.querySelectorAll<HTMLElement>('[data-variant]')) {
+          panel.hidden = panel.dataset.variant !== choice.value
+          if (!panel.hidden) {
+            group.querySelector('[role=status]')!.textContent =
+              panel.querySelector('.propResult')?.textContent ?? ''
+          }
+        }
+      })
+    }
+  </script>
+</Site>

@@ -1,0 +1,16 @@
+{
+  "name": "ponylang-website",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "build": "astro build && pagefind --site dist"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/source-sans-3": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "astro": "7.5.2",
+    "pagefind": "1.6.0"
+  }
+}

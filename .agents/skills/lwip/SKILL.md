@@ -232,7 +232,7 @@ Follow these steps:
    or technical claims), checks the draft against the AGENTS.md editorial
    guidelines and the craft rules with the week's source bundle (the rotated
    issue and its comments, linked posts, release notes, cited PRs/issues) in
-   hand, and runs the mechanical pre-check (cspell, `mkdocs build --strict`,
+   hand, and runs the mechanical pre-check (cspell, a post build,
    em-dash count, link sanity). Apply its Fix findings; for each Park finding,
    incorporate it if you agree, or present the dispute to the user for a
    ruling. The ensemble synthesizes in one pass — there's no per-round
