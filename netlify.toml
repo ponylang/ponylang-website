@@ -5,11 +5,10 @@
       git fetch --unshallow origin || exit 1
     fi
     pnpm build &&
-    python3 tests/links.py dist
+    node tests/links.js dist
   """
 
 [build.environment]
   NODE_VERSION = "22"
-  PYTHON_VERSION = "3.13"
   PNPM_FLAGS = "--frozen-lockfile --ignore-scripts"
   ASTRO_TELEMETRY_DISABLED = "1"

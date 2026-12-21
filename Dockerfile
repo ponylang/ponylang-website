@@ -14,11 +14,11 @@ COPY patterns/ patterns/
 COPY scripts/ scripts/
 COPY src/ src/
 COPY public/ public/
-COPY tests/exports.test.js tests/
-RUN --network=none node --test tests/exports.test.js
+COPY tests/ tests/
+RUN --network=none node --test tests/*.test.js
 COPY --from=history posts.log ./
 ENV POST_HISTORY=posts.log
-RUN --network=none corepack pnpm build
+RUN --network=none corepack pnpm build && node tests/links.js dist && node tests/content.js dist
 
 FROM scratch
 COPY --from=build /home/node/dist/ /
