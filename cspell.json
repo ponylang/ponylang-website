@@ -1,9 +1,10 @@
 {
   "version": "0.2",
   "language": "en",
-  "files": ["docs/**/*.md"],
-  "dictionaries": ["en-gb", "pony-terms"],
+  "files": ["docs/**/*.md", "tutorial/docs/**/*.md", "patterns/docs/**/*.md"],
+  "dictionaries": ["en-gb", "pony-terms", "patterns"],
   "dictionaryDefinitions": [
+    {"name": "patterns", "path": "./.cspell/patterns.txt"},
     {
       "name": "pony-terms",
       "path": "./.cspell/pony-terms.txt",

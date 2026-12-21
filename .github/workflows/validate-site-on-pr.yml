@@ -11,12 +11,14 @@ permissions:
 
 jobs:
   validate-site:
-    name: mkdocs build
+    name: Build the Astro preview
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source
         uses: actions/checkout@v6.0.2
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-      - name: Build site
-        run: mkdocs build
+        with:
+          fetch-depth: 0
+      - name: Build the preview and search index
+        run: python3 scripts/build.py dist
+      - name: Check internal links and page reachability
+        run: python3 tests/links.py dist

@@ -1,0 +1,10 @@
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!src/
+!docs/
+!tutorial/
+!patterns/
+!scripts/
+!public/

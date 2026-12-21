@@ -1,0 +1,114 @@
+<h1 id="data-race-free" tabindex="-1">Data-race free</h1>
+<p class="propIntro">When threads access the same memory location without synchronization and at least one writes to it, the program has a data race. Pony checks what an actor can do through each reference that crosses an actor boundary.</p>
+<h2 id="try-it">Hand off one strip of a Mandelbrot image</h2><div class="propExperiment"><figure class="propFractal"><div><img alt="Mandelbrot image with row ten marked" height="24" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAYCAIAAAAzn+mLAAAAj0lEQVR4nN3WwQnAIAwFULfpCJ3EuTtHF/DcgiAeSmLiT/0t5OBB4uMbwVTOI7Tyvpn2p2iQtQJBNRuWhG5HqwWgdmq/cGiQCfWRCEUHUk0A0DjlDZBVo7IMoMd2WM0oSOi7BjRzNeYZAp40r6FM6KszxPXKIq4yCuQwAWYIy+ICqX3++x8SAqMAFbY/tbsuftKB+iVCrP4AAAAASUVORK5CYII=" width="48"/><span aria-hidden="true"></span></div>
+<figcaption><strong>One image, 24 strips</strong><p>The highlighted row contains 48 pixels. Dark pixels reached the 32-iteration limit. The worker hands a finished strip to Main.</p>
+</figcaption></figure><fieldset hidden><legend>A worker calculates row 10 and fills a buffer. Main receives the finished strip and prints its row number and pixels. Choose what the worker does with its reference.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>Hand off the buffer</span></label><label><input name="property-choice" type="radio" value="1"/><span>Keep writable access</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>let</b> pixels: Array[U8] <b>iso</b> = <b>recover</b> <b>iso</b> Array[U8] <b>end</b></span>
+<span><b>for</b> col <b>in</b> Range[USize].till(0, 48) <b>do</b></span>
+<span>  pixels.push(Mandelbrot(col, row))</span>
+<span><b>end</b></span>
+<span class="propActiveLine">canvas.draw(row, <b>consume</b> pixels)</span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Row 10: ............########.##################.........</pre>
+<p>The worker gives up its isolated reference. Main receives the same buffer as immutable data and can read the finished row.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>use</b> <b>"collections"</b></span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>let</b> _out: OutStream</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    _out = env.out</span>
+<span>    Worker(this, 10)</span>
+<span></span>
+<span>  <b>be</b> draw(row: USize, pixels: Array[U8] <b>val</b>) =&gt;</span>
+<span>    _out.print(<b>"Row "</b> + row.string() + <b>": "</b> + String.from_array(pixels))</span>
+<span></span>
+<span><b>actor</b> Worker</span>
+<span>  <b>new</b> create(canvas: Main, row: USize) =&gt;</span>
+<span>    <b>let</b> pixels: Array[U8] <b>iso</b> = <b>recover</b> <b>iso</b> Array[U8] <b>end</b></span>
+<span>    <b>for</b> col <b>in</b> Range[USize].till(0, 48) <b>do</b></span>
+<span>      pixels.push(Mandelbrot(col, row))</span>
+<span>    <b>end</b></span>
+<span>    canvas.draw(row, <b>consume</b> pixels)</span>
+<span></span>
+<span><b>primitive</b> Mandelbrot</span>
+<span>  <b>fun</b> apply(col: USize, row: USize): U8 =&gt;</span>
+<span>    <b>let</b> cx = (col.f64() / 16) - 2</span>
+<span>    <b>let</b> cy = (row.f64() / 12) - 1</span>
+<span>    <b>var</b> x: F64 = 0</span>
+<span>    <b>var</b> y: F64 = 0</span>
+<span>    <b>var</b> i: USize = 0</span>
+<span>    while (i &lt; 32) and (((x * x) + (y * y)) &lt;= 4) <b>do</b></span>
+<span>      <b>let</b> next_x = ((x * x) - (y * y)) + cx</span>
+<span>      y = ((2 * x) * y) + cy</span>
+<span>      x = next_x</span>
+<span>      i = i + 1</span>
+<span>    <b>end</b></span>
+<span>    <b>if</b> i == 32 <b>then</b> '#' <b>else</b> '.' <b>end</b></span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>let</b> pixels: Array[U8] <b>iso</b> = <b>recover</b> <b>iso</b> Array[U8] <b>end</b></span>
+<span><b>for</b> col <b>in</b> Range[USize].till(0, 48) <b>do</b></span>
+<span>  pixels.push(Mandelbrot(col, row))</span>
+<span><b>end</b></span>
+<span class="propActiveLine">canvas.draw(row, pixels)</span>
+<span>pixels.push(0)</span></code></pre>
+</div>
+<div aria-label="Compiler diagnostic" class="propResult" role="region"><strong>Compiler diagnostic</strong><pre tabindex="0">Error:
+main.pony:18:22: argument not assignable to parameter
+    canvas.draw(row, pixels)
+                     ^
+    Info:
+    main.pony:18:22: argument type is Array[U8 val] iso
+        canvas.draw(row, pixels)
+                         ^
+    main.pony:9:23: parameter type requires Array[U8 val] val^
+      be draw(row: USize, pixels: Array[U8] val) =&gt;
+                          ^
+    main.pony:14:17: Array[U8 val] iso is not a subtype of Array[U8 val] val^: iso is not a subcap of val^
+        let pixels: Array[U8] iso = recover iso Array[U8] end
+                    ^
+    main.pony:14:27: this would be possible if the subcap were more ephemeral. Perhaps you meant to consume this variable
+        let pixels: Array[U8] iso = recover iso Array[U8] end
+                              ^</pre>
+<p>The worker tries to keep a writable reference while Main receives a read-only view of the same pixels. The compiler rejects the send, before either actor runs.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>use</b> <b>"collections"</b></span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>let</b> _out: OutStream</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    _out = env.out</span>
+<span>    Worker(this, 10)</span>
+<span></span>
+<span>  <b>be</b> draw(row: USize, pixels: Array[U8] <b>val</b>) =&gt;</span>
+<span>    _out.print(<b>"Row "</b> + row.string() + <b>": "</b> + String.from_array(pixels))</span>
+<span></span>
+<span><b>actor</b> Worker</span>
+<span>  <b>new</b> create(canvas: Main, row: USize) =&gt;</span>
+<span>    <b>let</b> pixels: Array[U8] <b>iso</b> = <b>recover</b> <b>iso</b> Array[U8] <b>end</b></span>
+<span>    <b>for</b> col <b>in</b> Range[USize].till(0, 48) <b>do</b></span>
+<span>      pixels.push(Mandelbrot(col, row))</span>
+<span>    <b>end</b></span>
+<span>    canvas.draw(row, pixels)</span>
+<span>    pixels.push(0)</span>
+<span></span>
+<span><b>primitive</b> Mandelbrot</span>
+<span>  <b>fun</b> apply(col: USize, row: USize): U8 =&gt;</span>
+<span>    <b>let</b> cx = (col.f64() / 16) - 2</span>
+<span>    <b>let</b> cy = (row.f64() / 12) - 1</span>
+<span>    <b>var</b> x: F64 = 0</span>
+<span>    <b>var</b> y: F64 = 0</span>
+<span>    <b>var</b> i: USize = 0</span>
+<span>    while (i &lt; 32) and (((x * x) + (y * y)) &lt;= 4) <b>do</b></span>
+<span>      <b>let</b> next_x = ((x * x) - (y * y)) + cx</span>
+<span>      y = ((2 * x) * y) + cy</span>
+<span>      x = next_x</span>
+<span>      i = i + 1</span>
+<span>    <b>end</b></span>
+<span>    <b>if</b> i == 32 <b>then</b> '#' <b>else</b> '.' <b>end</b></span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">Why the handoff needs no copy</h2><p>The worker builds the strip through an isolated reference, written <code>iso</code>. At the handoff, only the worker’s isolated reference can read or write this array. The expression <code>consume pixels</code> gives up the worker’s local reference. Main’s parameter is <code>val</code>, so the receiver sees a deeply immutable array.</p>
+<p>Either actor can keep working on other things. The receiver can share the immutable strip with other readers. The worker must allocate or obtain a different buffer to draw another strip. The same ownership rule applies whether the messages happen to run concurrently or one after the other.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/reference-capabilities/passing-and-sharing/">Passing and sharing references</a></li><li><a href="https://github.com/ponylang/ponyc/tree/main/examples/benchmarks/mandelbrot">See the original Mandelbrot benchmark</a></li></ul>

@@ -1,0 +1,49 @@
+---
+import Site from '../layouts/Site.astro'
+import Hello from '../components/Hello.astro'
+import Party from '../components/Party.astro'
+---
+<Site title="Pony" description="Pony is a language for building high-performance, highly concurrent systems.">
+  <section class="mastIntro">
+    <div>
+      <h1 class="homeTagline" id="pony">More safe concurrency than you can shake a stick at</h1>
+      <div class="actions"><a class="cta" href="/learn/">Start learning </a><a class="plain" href="/learn/installing-pony/">Install Pony</a>
+      </div>
+    </div><Hello />
+  </section>
+  <section class="band facts">
+    <h2 id="pony-is">Pony is…</h2>
+    <div class="factgrid">
+      <div class="fact">
+        <h3 id="type-safe">Type safe</h3>
+        <p><em>Really</em> type safe. There's a mathematical <a href="/media/papers/fast-cheap-with-proof.pdf">proof</a> and everything.</p><a aria-label="Learn more about Type safe" class="propMore" href="/discover/what-makes-pony-different/type-safe/">Learn more →</a>
+      </div>
+      <div class="fact">
+        <h3 id="memory-safe">Memory safe</h3>
+        <p>No dangling pointers. No buffer overruns. No null.</p><a aria-label="Learn more about Memory safe" class="propMore" href="/discover/what-makes-pony-different/memory-safe/">Learn more →</a>
+      </div>
+      <div class="fact">
+        <h3 id="data-race-free">Data-race free</h3>
+        <p>Actors can share immutable data or hand off isolated data. The compiler checks the references that cross between actors.</p><a aria-label="Learn more about Data-race free" class="propMore" href="/discover/what-makes-pony-different/data-race-free/">Learn more →</a>
+      </div>
+      <div class="fact">
+        <h3 id="deadlock-free">Deadlock-free</h3>
+        <p>Pony has no locks at all. They can't deadlock because they don't exist.</p><a aria-label="Learn more about Deadlock-free" class="propMore" href="/discover/what-makes-pony-different/deadlock-free/">Learn more →</a>
+      </div>
+      <div class="fact">
+        <h3 id="exception-safe">Exception-safe</h3>
+        <p>Calls that can raise a Pony error are marked. The compiler checks that each failure has somewhere to go.</p><a aria-label="Learn more about Exception-safe" class="propMore" href="/discover/what-makes-pony-different/exception-safe/">Learn more →</a>
+      </div>
+      <div class="fact">
+        <h3 id="native-code">Native code</h3>
+        <p>Pony is an ahead-of-time (AOT) compiled language. No interpreter. No virtual machine.</p><a aria-label="Learn more about Native code" class="propMore" href="/discover/what-makes-pony-different/native-code/">Learn more →</a>
+      </div>
+      <div class="fact">
+        <h3 id="compatible-with-c">Compatible with C</h3>
+        <p>Link to a C library and call its functions directly from Pony.</p><a aria-label="Learn more about Compatible with C" class="propMore" href="/discover/what-makes-pony-different/compatible-with-c/">Learn more →</a>
+      </div>
+    </div>
+    <p class="factWhy"><a class="plain" href="/discover/why-pony/">Why Pony? →</a></p>
+  </section>
+  <Party />
+</Site>

@@ -1,0 +1,55 @@
+---
+import Site from '../layouts/Site.astro'
+---
+<Site title="Discover Pony" description="Pony is a language for building high-performance, highly concurrent systems. Its compiler rules out entire classes of bugs, including data races, so you can push your hardware to its limits with confidence.">
+  <div class="hub">
+    <h1 id="what-is-pony">Discover Pony</h1>
+    <p class="lead">Pony is a language for building high-performance, highly concurrent systems. Its compiler rules out entire classes of bugs, including data races, so you can push your hardware to its limits with confidence.</p>
+    <div class="discoverMast" id="how-actors-work-together">
+      <div>
+        <h2 id="a-language-and-runtime-built-for-each-other">A language and runtime built for each other</h2>
+        <p>We built concurrency into Pony from the start. You decide which parts of your program can work independently, and the runtime spreads that work across your cores. Because Pony’s types say how data can be shared, the runtime can pass it safely between those parts without making a copy.</p>
+      </div>
+      <div aria-label="Two parts of a program run on different cores. A dashed arrow shows one passing a reference to the other. Both use the same data." class="corePlate" role="img">
+        <svg aria-hidden="true" focusable="false" viewbox="0 0 366 128"><g class="coreLabels"><text x="0" y="31">Core 1</text><text x="0" y="105">Core 2</text></g><g fill="none" stroke="#dfb976" stroke-width="3"><path d="M76 25H355m-7 -6 7 6-7 6M76 99H355m-7 -6 7 6-7 6"></path></g><g fill="#b68d55"><rect height="10" rx="3" width="26" x="89" y="20"></rect><rect height="10" rx="3" width="23" x="120" y="20"></rect><rect height="10" rx="3" width="46" x="92" y="94"></rect><rect height="10" rx="3" width="27" x="143" y="94"></rect><rect height="10" rx="3" width="37" x="280" y="20"></rect><rect height="10" rx="3" width="48" x="270" y="94"></rect></g><path d="M165 27C165 65 232 61 232 91" fill="none" stroke="#ffe2a9" stroke-dasharray="4 4" stroke-width="2.8"></path><path d="m226 84 6 9 5-9" fill="none" stroke="#ffe2a9" stroke-linejoin="round" stroke-width="2.5"></path><g fill="#493726" stroke="#ffe2a9" stroke-width="3"><circle cx="165" cy="25" r="6"></circle><circle cx="232" cy="99" r="6"></circle></g><text class="coreTransferLabel" x="224" y="59">Pass a reference</text></svg>
+      </div>
+    </div>
+    <div class="discoverRead">
+      <section id="sharing-data">
+        <h2><a class="whyLink" href="/discover/why-pony/"><span>Why Pony?</span></a></h2>
+        <p>Pony makes it easy to write fast, safe, highly concurrent programs. The type system introduces <em>reference capabilities</em> — labels you put on data that describe how it can be shared. The compiler verifies you’re handling data correctly based on those labels. Actors can read the same immutable data. To hand another actor data it can change, send an isolated reference. The compiler enforces both. No locks needed.</p>
+        <p>If you ask us, that’s pretty damn cool.</p>
+      </section>
+      <section id="weigh-the-tradeoffs">
+        <h2><a class="whyLink" href="/discover/why-not-pony/"><span>Why not Pony?</span></a></h2>
+        <p>We believe in being honest. Pony hasn’t reached version 1.0. Breaking changes still happen. The pool of ready-to-use libraries is small. There’s no dedicated Pony IDE. The <a href="/use/pony-lsp/">Pony language server</a> adds Pony support to existing editors. If your project needs a large ecosystem and stable APIs right now, Pony isn’t the right choice today.</p>
+        <p>But if you see the potential, we’d love for you to give it a try.</p>
+      </section>
+    </div>
+    <section class="band discoverNotes" id="design">
+      <h2>How Pony is designed</h2><a class="row" href="/discover/what-makes-pony-different/">
+      <div><strong>What makes Pony different?</strong>
+        <p>See what Pony checks at compile time, from memory safety to data races.</p>
+      </div></a><a class="row" href="/discover/pony-philosophy/">
+      <div><strong>The Pony Philosophy</strong>
+        <p>When two designs compete, Pony puts correctness first, then performance, then simplicity.</p>
+      </div></a><a class="row" href="/discover/guiding-principles/">
+      <div><strong>Guiding Principles</strong>
+        <p>See how those priorities shape the language, including its grammar and what the compiler must know.</p>
+      </div></a>
+    </section>
+    <div class="band">
+      <div class="pair"><a class="row" href="https://playground.ponylang.io/">
+        <div><strong>Try Pony in your browser</strong>
+          <p>Run a program in the Pony Playground.</p>
+        </div></a><a class="row" href="/blog/2017/05/an-early-history-of-pony/">
+        <div><strong>An Early History of Pony</strong>
+          <p>How the language got its start.</p>
+        </div></a>
+      </div><a class="row" href="/learn/">
+      <div><strong>Start learning Pony</strong>
+        <p>Install the compiler and begin the tutorial.</p>
+      </div></a>
+    </div>
+  </div>
+</Site>

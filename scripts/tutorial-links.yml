@@ -1,0 +1,11 @@
+/appendices/garbage-collection.html: /runtime-basics/garbage-collection.html
+/appendices/memory-allocation.html: /runtime-basics/garbage-collection.html
+/c-ffi/c-abi.html: /c-ffi/c-shims.html
+/capabilities.html: /reference-capabilities.html
+/capabilities/*: /reference-capabilities/:splat
+/capabilities/object-capabilities.html: /object-capabilities.html
+/capabilities/trust-boundary.html: /object-capabilities/trust-boundary.html
+/expressions/exceptions.html: /expressions/errors.html
+/pattern-matching/as.html: /expressions/as.html
+/pattern-matching/index.html: /expressions/match.html
+/pattern-matching/match.html: /expressions/match.html

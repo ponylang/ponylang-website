@@ -1,0 +1,31 @@
+<h1 id="native-code" tabindex="-1">Native code</h1>
+<p class="propIntro">The Pony compiler produces an executable for a target operating system and CPU. The program includes the Pony runtime, which supplies services such as actor scheduling and garbage collection.</p>
+<h2 id="try-it">Follow a program through the build</h2><div class="propExperiment"><fieldset hidden><legend>Inspect the executable, then see what happens when the operating system runs it.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>Inspect the executable</span></label><label><input name="property-choice" type="radio" value="1"/><span>Run the program</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span class="propActiveLine">    env.out.print(<b>"Hello from Pony"</b>)</span></code></pre>
+</div>
+<div aria-label="Executable header" class="propResult" role="region"><strong>Executable header</strong><pre tabindex="0">7f 45 4c 46  ·  ELF magic bytes
+64-bit ELF executable for x86-64 Linux</pre>
+<p>We built this program on Linux. The file header identifies a 64-bit ELF executable for x86-64.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    env.out.print(<b>"Hello from Pony"</b>)</span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span class="propActiveLine">    env.out.print(<b>"Hello from Pony"</b>)</span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Hello from Pony</pre>
+<p>The operating system starts the executable. The Pony runtime creates Main, and the program prints the greeting.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    env.out.print(<b>"Hello from Pony"</b>)</span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">What travels with the binary?</h2><p>An executable contains machine code for its target. The destination machine does not need <code>ponyc</code> to run it. It does need a compatible operating system, processor, and any system or third-party libraries the program expects.</p>
+<p>This sample was built for x86-64 Linux. Other targets use different executable formats or machine instructions. Native compilation by itself says nothing about how fast a particular program will run.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/getting-started/hello-world/">Build your first Pony program</a></li><li><a href="/use/cross-compilation/">See cross-compilation guides</a></li></ul>

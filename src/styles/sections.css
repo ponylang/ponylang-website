@@ -1,0 +1,116 @@
+.mastIntro, .facts, .factgrid, .courseLead, .courseDirectory, .resource, .discoverRead,
+.learnStart, .discoverMast, .useFeatures, .communityFeatures, .communityResources,
+.contribFeature, .contribGuides, .faqDirectory, .siteSections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(24px, 3.2vw, 48px);
+}
+.mastIntro, .courseLead {
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: center;
+  padding-block: 2rem 5rem;
+}
+.homeTagline { font-size: clamp(2.25rem, 4.3vw, 4rem); letter-spacing: -.025em; }
+.courseSample { background: #322a23; color: #fff3dc; border-radius: 5px; min-width: 0; }
+.sampleHead {
+  background: #4b392b;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 16px;
+  font-size: 13px;
+  border-radius: 5px 5px 0 0;
+}
+.sampleHead a, .courseSample b { color: #ffc369; }
+.courseSample pre { overflow-x: auto; margin: 0; padding: 20px 16px; }
+.courseSample code { font: clamp(12px, 1.12vw, 17px)/1.65 'IBM Plex Mono', monospace; }
+.band { margin-top: 2rem; padding: 1.6rem 0; border-top: 1px solid var(--line); }
+.facts {
+  grid-template-columns: 1fr 3fr;
+  padding-top: 3.5rem;
+  margin-top: 0;
+}
+.facts h2, .playerSection h2 { font-size: 2.5rem; }
+.fact { padding: 18px 0 23px; border-top: 1px solid var(--line); }
+.fact h3 { font-size: 22px; }
+.fact p, .row p, .mapgroup p { color: var(--mid); }
+.factWhy { grid-column: 2; }
+.propMore { color: var(--accent); font-weight: 600; }
+.hub .lead { margin-bottom: 1.5rem; max-width: 70ch; }
+.hub .pair { row-gap: 0; margin-block: .75rem; }
+.resource h2, .discoverNotes h2 { grid-column: 1/-1; margin-bottom: .8rem; }
+.row, .courseDirectory a { display: block; border-top: 1px solid var(--line); padding: .9rem 0; text-decoration: none; }
+.row strong, .courseDirectory strong { text-decoration: underline; }
+.row p { margin: .3rem 0; }
+.feature, .discoverMast, .useInstall, .catalogFeature, .contribFeature, .connectFeature, .eventFeature {
+  border: 1px solid var(--line);
+  background: var(--wash);
+}
+.learnStart, .contribFeature, .useInstall, .catalogFeature, .connectFeature, .eventFeature {
+  align-items: center;
+  padding: clamp(20px, 3.8vw, 52px);
+}
+.learnStart { margin: 1.5rem 0 2rem; grid-template-columns: 1.5fr 1fr; }
+.learnStart h2 { font-size: clamp(1.65rem, 3vw, 2.7rem); }
+.learnStart img { width: 100%; height: clamp(140px, 17vw, 235px); object-fit: contain; }
+.discoverMast { grid-template-columns: 1.15fr .85fr; gap: 0; }
+.discoverMast > div:first-child { padding: clamp(20px, 3vw, 44px); }
+.discoverMast p { margin-bottom: 0; }
+.corePlate {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: clamp(12px, 2vw, 30px);
+  background: #453627 radial-gradient(#6c5941 1px, transparent 1px) 0 0/14px 14px;
+}
+.corePlate svg { width: min(100%, 425px); overflow: visible; }
+.coreLabels { font-weight: 650; font-size: 17px; fill: #fff4e2; }
+.coreTransferLabel { font-weight: 600; font-size: 15px; fill: #ffe2a9; }
+.discoverRead section, .contribGuides section, .communityResources section,
+.faqDirectory section, .mapgroup {
+  border-top: 3px solid var(--brown);
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+}
+.discoverNotes, .siteSections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2rem; }
+.courseLead { padding-block: 0 1.5rem; }
+.courseDirectory, .eventList { list-style: none; padding: 0; }
+.courseDirectory span, .eventList small { display: block; color: var(--mid); margin-top: .25rem; }
+.eventList li, .faqDirectory li, .mapgroup li { margin-block: .6rem; }
+.eventFeature, .useInstall { background: var(--paper); }
+.useFeatures, .communityFeatures { gap: 1.5rem; margin-bottom: 2rem; }
+.useInstall .cta { display: inline-block; margin-block: .5rem 1rem; }
+.quickCommand label { font-size: .9rem; }
+.quickCommand div { display: flex; margin-top: .4rem; }
+.quickCommand input { width: 100%; min-width: 0; font: .86rem 'IBM Plex Mono', monospace; padding: .4rem; }
+.catalogFeature { display: flex; flex-direction: column; justify-content: space-between; }
+.contribFeature { grid-template-columns: 1.5fr 1fr; }
+.bookArt{position:relative;align-self:flex-end;margin:.8rem 12% .4rem 0;width:94px;height:112px;transform:rotate(9deg)}
+.bookArt>*{position:absolute;inset:0;border-radius:3px 9px 8px 3px;border:2px solid #34271d;box-shadow:inset 7px 0 #0002,inset 0 -6px #f8e8c9}
+.bookArt i{transform:translate(-28px,4px) rotate(-23deg);background:#ba8f61}
+.bookArt b{transform:translate(-13px,1px) rotate(-12deg);background:#e7c495}
+.bookArt span{display:grid;place-items:center;color:#623e19;background:#ffd073;font:700 26px 'IBM Plex Mono', monospace}
+.patchArt{position:relative;isolation:isolate;min-height:150px;display:grid;place-items:center}
+.patchPage{position:absolute;z-index:-1;width:113px;height:135px;transform:translateX(-26px) rotate(-12deg);background:#fff8e7;border:1px solid #aa9372;box-shadow:6px 5px #decaab}
+.patchPage i{display:block;background:#cba979;height:4px;margin:12px 16px 0}
+.patchPage i:first-child{margin-top:22px;width:38%;background:#9d774e}
+.patchArt .logo{display:block;width:116px;height:116px;object-fit:contain;transform:translate(26px,10px) rotate(7deg);filter:drop-shadow(2px 4px 1px #3b281a40)}
+@media (max-width: 900px) {
+  .mastIntro, .courseLead, .facts { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-block: 1rem 2rem; }
+  .courseSample { max-width: 35rem; }
+  .factWhy { grid-column: 1; }
+  .useFeatures { grid-template-columns: minmax(0, 1fr); }
+  .catalogFeature { flex-direction: row; gap: 4rem; }
+  .bookArt { flex-shrink: 0; }
+}
+@media (max-width: 700px) {
+  .factgrid, .courseDirectory, .resource, .discoverRead, .discoverMast, .learnStart, .discoverNotes,
+  .communityFeatures, .communityResources, .contribFeature, .contribGuides, .faqDirectory, .siteSections {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .courseSample pre { padding: 15px 9px; }
+  .bookArt { width: 50px; height: 68px; margin-right: 0; }
+  .bookArt span { font-size: 14px; }
+  .catalogFeature { gap: 2rem; }
+  .quickCommand input { font-size: .75rem; }
+  .learnStart img { height: 112px; margin-top: 1rem; }
+}

@@ -1,0 +1,66 @@
+---
+import Site from '../layouts/Site.astro'
+import { pages, posts, archive, weekly, isWeekly, displayDate } from '../catalog'
+
+const lead = posts[0]
+const issue = isWeekly(lead)
+const topics = lead.outline.filter(item =>
+  !issue || !['items-of-note', 'releases'].includes(item.id)).slice(0, 3)
+const picks = [
+  ['/blog/2026/08/ponys-arena-allocator/', 'A TCP stress test exposes a memory problem in the Pony runtime. Sean T. Allen follows it into the allocator.'],
+  ['/blog/2026/03/persistent-data-structures-for-concurrent-programs/', 'Why does Pony’s JSON library use persistent maps and vectors? Start with two actors that need the same data.'],
+  ['/blog/2017/05/an-early-history-of-pony/', 'Sylvan Clebsch tells the story of the actor library that grew into Pony.'],
+]
+---
+<Site title="Pony blog" description="Read project news, weekly updates, and articles about Pony.">
+  <div class="mast">
+    <h1 id="blog">Pony blog</h1>
+    <a href="/feed_rss_created.xml">RSS feed</a>
+    <a href="/blog/archive/">Browse archive →</a>
+  </div>
+  <div class="cover">
+    <section>
+      <time datetime={lead.date}>{displayDate(lead)}</time>
+      <h2><a href={lead.route}>{issue ? weekly : lead.title}</a></h2>
+      <p class="lead">{lead.summary}</p>
+      <p>{lead.authors.join(' and ')}</p>
+      <div class="actions">
+        <a href={lead.route}>{issue ? 'Read this issue →' : 'Read the article →'}</a>
+        {issue && <a href={archive('weekly')}>Past issues</a>}
+      </div>
+    </section>
+    {topics.length > 0 && (
+      <aside>
+        <div class="mast">
+          <h3>{issue ? 'In this issue' : 'In this article'}</h3>
+          <img src="/assets/artwork/main-galloping.svg" width="86" height="62" alt="" />
+        </div>
+        {topics.map(item => <a href={lead.route + '#' + item.id}>{item.title}</a>)}
+      </aside>
+    )}
+  </div>
+  <h2>From the archive</h2>
+  <div class="stories">
+    {picks.map(([path, description]) => (
+      <section>
+        <small>{pages[path].categories[0]} / {displayDate(pages[path])}</small>
+        <h3><a href={path}>{pages[path].title}</a></h3>
+        <p>{description}</p>
+      </section>
+    ))}
+  </div>
+</Site>
+<style>
+  .mast { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .cover, .stories { display: grid; grid-template-columns: 1.65fr 1fr; gap: 2rem; margin: 1rem 0 3rem; }
+  .stories { grid-template-columns: repeat(3, 1fr); }
+  section, aside { border-top: 2px solid var(--brown); padding: 1.2rem 0; }
+  .cover h2 { margin-top: .7rem; font-size: clamp(2.1rem, 4vw, 3.5rem); }
+  h3 { font-size: 1.5rem; margin: .6rem 0; }
+  time, small { color: var(--mid); }
+  aside { background: var(--wash); padding: 1rem 1.5rem; }
+  aside a { display: block; border-top: 1px solid var(--line); padding-block: .8rem; }
+  @media (max-width: 800px) {
+    .cover, .stories { grid-template-columns: 1fr; gap: 1rem; }
+  }
+</style>

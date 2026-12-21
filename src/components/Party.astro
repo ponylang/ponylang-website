@@ -1,0 +1,43 @@
+---
+import program from './party.pony?raw'
+import '../styles/party.css'
+---
+  <section class="band playerSection" id="demo">
+    <div class="exampleIntro">
+      <div>
+        <h2 id="see-it-in-action">See it in action</h2>
+        <p>Three friends can reply, but only the Party actor updates the guest list. Follow one reply to see how.</p>
+      </div>
+    </div>
+    <div id="examplePanel">
+      <div class="player" hidden>
+        <div class="playerhead"><strong>The party guest list</strong><label>Follow <select autocomplete="off" id="guest"><option>Alice</option><option>Bob</option><option>Carol</option></select></label>
+        </div>
+        <div class="actorSummary">
+          <div id="diagram">
+          </div>
+          <div aria-live="off" class="eventtext"><span class="ey" id="counter">Event 1 of 7 · Main.create</span>
+            <h3 id="eventTitle">Send add_friend</h3>
+            <p id="explain">Main asks Party to add Alice. The message goes to Party’s mailbox.</p>
+          </div>
+        </div><div class="actorExcerpts"></div>
+        <div aria-hidden="true" class="eventProgress">
+          <div id="eventFill" style="transform: scaleX(0);">
+          </div>
+        </div>
+        <div aria-label="Playback" class="transport">
+          <button id="play">Play</button>
+          <button disabled="" id="prev">Back</button>
+          <button id="step">Step</button>
+          <button id="restart">Replay</button><span id="position"></span><span class="srOnly" id="manualEvent" role="status"></span>
+        </div>
+      </div>
+      <div class="programlinks">
+        <details id="full"><summary>Full source code</summary><pre>{program}</pre>
+        </details><a class="plain" href="https://playground.ponylang.io/?gist=965abaa0cb468c36d241582768265e29">Run in the Playground ↗</a>
+      </div>
+    </div>
+  </section>
+<script>
+  import './party.js'
+</script>

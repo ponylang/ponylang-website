@@ -1,0 +1,56 @@
+<h1 id="compatible-with-c" tabindex="-1">Compatible with C</h1>
+<p class="propIntro">Pony’s foreign function interface lets a program link to a C library and call its functions directly. Here a Pony program asks a small C library to convert a temperature.</p>
+<h2 id="try-it">Call the thermometer library</h2><div class="propExperiment"><div class="propC"><strong>reading.c</strong><pre class="propSource" tabindex="0"><code><span>#include &lt;stdint.h&gt;</span>
+<span></span>
+<span>int32_t to_fahrenheit(int32_t celsius) {</span>
+<span>  return (int32_t)(((int64_t)celsius * 9) / 5 + 32);</span>
+<span>}</span></code></pre>
+</div>
+<fieldset hidden><legend>Choose a Celsius reading and follow the integer into C and back into Pony.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>20 °C</span></label><label><input name="property-choice" type="radio" value="1"/><span>0 °C</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>use</b> <b>"lib:reading"</b></span>
+<span><b>use</b> @to_fahrenheit[I32](celsius: I32)</span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> celsius: I32 = 20</span>
+<span class="propActiveLine">    <b>let</b> result = @to_fahrenheit(celsius)</span>
+<span>    env.out.print(result.string() + <b>" F"</b>)</span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">68 F</pre>
+<p>The Pony call passes 20 to C. The C function returns 68 as a signed 32-bit value.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>use</b> <b>"lib:reading"</b></span>
+<span><b>use</b> @to_fahrenheit[I32](celsius: I32)</span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> celsius: I32 = 20</span>
+<span>    <b>let</b> result = @to_fahrenheit(celsius)</span>
+<span>    env.out.print(result.string() + <b>" F"</b>)</span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>use</b> <b>"lib:reading"</b></span>
+<span><b>use</b> @to_fahrenheit[I32](celsius: I32)</span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> celsius: I32 = 0</span>
+<span class="propActiveLine">    <b>let</b> result = @to_fahrenheit(celsius)</span>
+<span>    env.out.print(result.string() + <b>" F"</b>)</span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">32 F</pre>
+<p>The C function returns 32. Pony formats the integer for display after the call returns.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>use</b> <b>"lib:reading"</b></span>
+<span><b>use</b> @to_fahrenheit[I32](celsius: I32)</span>
+<span></span>
+<span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> celsius: I32 = 0</span>
+<span>    <b>let</b> result = @to_fahrenheit(celsius)</span>
+<span>    env.out.print(result.string() + <b>" F"</b>)</span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">What you must agree on</h2><p>The Pony declaration and the C function must agree on the symbol, argument types, and return type. Here <code>I32</code> matches <code>int32_t</code> on the checked target. The use declaration for <code>lib:reading</code> tells the linker which library supplies the symbol.</p>
+<p>The compiler relies on the foreign declaration you provide. When a function uses pointers or retains a buffer, its C API also determines who owns the memory and how long it must stay valid.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/c-ffi/calling-c/">Calling C from Pony</a></li><li><a href="/learn/tutorial/c-ffi/linking-c/">Linking to a C library</a></li></ul>

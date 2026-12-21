@@ -7,3 +7,8 @@ AGENTS.md
 CLAUDE.md
 .claude/
 .agents/
+
+.venv/
+site/
+dist/
+node_modules/

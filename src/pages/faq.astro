@@ -1,0 +1,31 @@
+---
+import Site from '../layouts/Site.astro'
+import { href, pages, tree } from '../catalog'
+
+const groups = tree.faq.map(node => {
+  const path = href(node)
+  const questions = pages[path].outline.filter(item => item.level === 'h2')
+  const samples = questions.slice(0, 3)
+  if (path === '/faq/runtime/') {
+    samples[2] = questions.find(item => item.id === 'file-io-blocking') ?? samples[2]
+  }
+  return { path, label: node.label, samples, count: questions.length }
+})
+---
+<Site title="FAQ" description="Questions people ask when they start using Pony.">
+  <div class="hub">
+    <h1 id="faq">FAQ</h1>
+    <p class="lead">These are questions that come up in the <a href="https://ponylang.zulipchat.com/#narrow/stream/189985-beginner-help">beginner help channel</a>. If your question isn’t here, see <a href="/learn/getting-help/">Getting Help</a>.</p>
+    <div class="faqDirectory">
+      {groups.map(({ path, label, samples, count }) => (
+        <section>
+          <h2><a href={path}>{label}</a></h2>
+          <ul>
+            {samples.map(item => <li><a href={path + '#' + item.id}>{item.title}</a></li>)}
+          </ul>
+          {count > samples.length && <a href={path}>{label} — all {count} questions →</a>}
+        </section>
+      ))}
+    </div>
+  </div>
+</Site>

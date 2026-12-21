@@ -1,0 +1,65 @@
+<h1 id="deadlock-free" tabindex="-1">Deadlock-free</h1>
+<p class="propIntro">In Pony, an actor sends messages to another actor without taking a lock on its state. Each actor handles one behaviour at a time. A request and its eventual reply can be separate messages.</p>
+<h2 id="try-it">Ask a sensor for a reading</h2><div class="propExperiment"><fieldset hidden><legend>The caller sends its request and prints a receipt. Choose whether the sensor sends a reply.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>Sensor replies</span></label><label><input name="property-choice" type="radio" value="1"/><span>Sensor stays silent</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span>    sensor.read(this)</span>
+<span>    env.out.print(<b>"Request sent"</b>)</span>
+<span></span>
+<span>  <b>be</b> reading(value: U32) =&gt;</span>
+<span>    _env.out.print(<b>"Reply: "</b> + value.string())</span>
+<span></span>
+<span><b>actor</b> Sensor</span>
+<span>  <b>be</b> read(client: Main) =&gt;</span>
+<span class="propActiveLine">    client.reading(21)</span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Request sent
+Reply: 21</pre>
+<p>Main finishes its current behaviour. When it handles the reply, it prints the reading.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>let</b> _env: Env</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    _env = env</span>
+<span>    <b>let</b> sensor = Sensor</span>
+<span>    sensor.read(this)</span>
+<span>    env.out.print(<b>"Request sent"</b>)</span>
+<span></span>
+<span>  <b>be</b> reading(value: U32) =&gt;</span>
+<span>    _env.out.print(<b>"Reply: "</b> + value.string())</span>
+<span></span>
+<span><b>actor</b> Sensor</span>
+<span>  <b>be</b> read(client: Main) =&gt;</span>
+<span>    client.reading(21)</span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span>    sensor.read(this)</span>
+<span>    env.out.print(<b>"Request sent"</b>)</span>
+<span></span>
+<span>  <b>be</b> reading(value: U32) =&gt;</span>
+<span>    _env.out.print(<b>"Reply: "</b> + value.string())</span>
+<span></span>
+<span><b>actor</b> Sensor</span>
+<span>  <b>be</b> read(client: Main) =&gt;</span>
+<span class="propActiveLine">    <b>None</b></span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Request sent</pre>
+<p>Main still prints the receipt and finishes. A reply handler runs only if a reply arrives.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>let</b> _env: Env</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    _env = env</span>
+<span>    <b>let</b> sensor = Sensor</span>
+<span>    sensor.read(this)</span>
+<span>    env.out.print(<b>"Request sent"</b>)</span>
+<span></span>
+<span>  <b>be</b> reading(value: U32) =&gt;</span>
+<span>    _env.out.print(<b>"Reply: "</b> + value.string())</span>
+<span></span>
+<span><b>actor</b> Sensor</span>
+<span>  <b>be</b> read(client: Main) =&gt;</span>
+<span>    <b>None</b></span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">What the guarantee covers</h2><p>Two threads can deadlock if each holds a lock that the other needs. Pony’s actor messaging avoids shared-state locks for this coordination.</p>
+<p>You can still design a protocol where both participants expect the other to send the first message. You can also block a scheduler thread in a foreign call. Deadlock freedom in Pony code does not promise a reply to every request.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/types/actors/">Read about actor behaviours</a></li><li><a href="/faq/runtime/">Explore the runtime FAQ</a></li></ul>

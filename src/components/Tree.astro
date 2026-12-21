@@ -1,0 +1,23 @@
+---
+import { href } from '../catalog'
+const { nodes, trail } = Astro.props
+---
+<ul>
+  {nodes.map(node => (
+    <li>
+      {node.children?.length ? (
+        <details open={trail.includes(href(node))}>
+          <summary>{node.label}</summary>
+          <a href={href(node)} aria-current={Astro.url.pathname === href(node) ? 'page' : undefined}>
+            {node.path.startsWith('learn/tutorial/') ? 'Chapter overview' : node.label}
+          </a>
+          <Astro.self nodes={node.children} trail={trail} />
+        </details>
+      ) : (
+        <a href={href(node)} aria-current={Astro.url.pathname === href(node) ? 'page' : undefined}>
+          {node.label}
+        </a>
+      )}
+    </li>
+  ))}
+</ul>

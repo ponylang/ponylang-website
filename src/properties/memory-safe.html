@@ -1,0 +1,48 @@
+<h1 id="memory-safe" tabindex="-1">Memory safe</h1>
+<p class="propIntro">In safe Pony code, an object reference points to a live object. If a search can come up empty, you say so in the result type. The caller can handle that outcome explicitly.</p>
+<h2 id="try-it">Look up a guest</h2><div class="propExperiment"><fieldset hidden><legend>Choose whether the search finds Alice. Follow the matching branch.</legend><div class="propOptions"><label><input checked="" name="property-choice" type="radio" value="0"/><span>Guest found</span></label><label><input name="property-choice" type="radio" value="1"/><span>Guest missing</span></label></div>
+</fieldset><span class="propAnnounce" role="status"></span><div data-variant="0"><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>let</b> guest = find_guest(true)</span>
+<span><b>match</b> guest</span>
+<span class="propActiveLine">| <b>let</b> name: String =&gt; env.out.print(<b>"Welcome, "</b> + name)</span>
+<span>| <b>None</b> =&gt; env.out.print(<b>"No guest found"</b>)</span>
+<span><b>end</b></span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">Welcome, Alice</pre>
+<p>The <code>String</code> branch binds a live string to name. That branch can use it to build the greeting.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> guest = find_guest(true)</span>
+<span>    <b>match</b> guest</span>
+<span>    | <b>let</b> name: String =&gt; env.out.print(<b>"Welcome, "</b> + name)</span>
+<span>    | <b>None</b> =&gt; env.out.print(<b>"No guest found"</b>)</span>
+<span>    <b>end</b></span>
+<span></span>
+<span>  <b>fun</b> find_guest(found: Bool): (String | <b>None</b>) =&gt;</span>
+<span>    <b>if</b> found <b>then</b> <b>"Alice"</b> <b>else</b> <b>None</b> <b>end</b></span></code></pre>
+</details></div>
+<div data-variant="1" hidden=""><div class="propCode"><small>Pony</small><pre class="propSource" tabindex="0"><code><span><b>let</b> guest = find_guest(false)</span>
+<span><b>match</b> guest</span>
+<span>| <b>let</b> name: String =&gt; env.out.print(<b>"Welcome, "</b> + name)</span>
+<span class="propActiveLine">| <b>None</b> =&gt; env.out.print(<b>"No guest found"</b>)</span>
+<span><b>end</b></span></code></pre>
+</div>
+<div aria-label="Program output" class="propResult" role="region"><strong>Program output</strong><pre tabindex="0">No guest found</pre>
+<p>The result is <code>None</code>. The second branch handles a missing guest without dereferencing anything.</p>
+</div>
+<details class="propFull"><summary>Complete Pony program</summary><pre class="propSource" tabindex="0"><code><span><b>actor</b> Main</span>
+<span>  <b>new</b> create(env: Env) =&gt;</span>
+<span>    <b>let</b> guest = find_guest(false)</span>
+<span>    <b>match</b> guest</span>
+<span>    | <b>let</b> name: String =&gt; env.out.print(<b>"Welcome, "</b> + name)</span>
+<span>    | <b>None</b> =&gt; env.out.print(<b>"No guest found"</b>)</span>
+<span>    <b>end</b></span>
+<span></span>
+<span>  <b>fun</b> find_guest(found: Bool): (String | <b>None</b>) =&gt;</span>
+<span>    <b>if</b> found <b>then</b> <b>"Alice"</b> <b>else</b> <b>None</b> <b>end</b></span></code></pre>
+</details></div>
+<p class="propNote">Recorded with ponyc 0.78.2 on x86-64 Linux.</p>
+</div>
+<h2 id="how-it-works">How references stay valid</h2><p>The return type <code>(String | None)</code> gives the caller two possibilities. <code>None</code> is a value with its own type. You cannot use the union as a <code>String</code> until you establish which case you have.</p>
+<p>Pony’s garbage collector manages the lifetime of Pony objects. Keeping a usable reference keeps its object alive. Array access also checks bounds: reading a missing element raises an error before the read can reach memory outside the array. Calling foreign code adds a separate responsibility: the Pony compiler cannot check what a C function does with a pointer.</p>
+<h2 id="read-on">Read on</h2><ul><li><a href="/learn/tutorial/runtime-basics/garbage-collection/">Read about garbage collection</a></li><li><a href="/learn/tutorial/types/type-expressions/">Explore type expressions</a></li></ul>
