@@ -17,4 +17,4 @@ The examples that come with Pony are often not idiomatic. One of the ways people
 
 ## Improving the Tutorial
 
-There's plenty that people bring up as needing improvement/missing from the Tutorial. Check out [open issues](https://github.com/ponylang/pony-tutorial/issues) with a particular focus on those labelled with ["good first issue"](https://github.com/ponylang/pony-tutorial/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and ["help wanted"](https://github.com/ponylang/pony-tutorial/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22).
+To find ways to help, look through the [open Tutorial issues](https://github.com/ponylang/ponylang-website/issues?q=is%3Aissue+is%3Aopen+label%3Atutorial) in the Pony website repository.

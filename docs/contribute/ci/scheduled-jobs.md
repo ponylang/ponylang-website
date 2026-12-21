@@ -2,7 +2,7 @@
 
 Across a variety of repositories, we have a number of scheduled CI jobs. This document is an attempt to give a broad overview of what exists and when they run. Please note, this list is not guaranteed to be up-to-date and you should check various repos for final confirmation.
 
-The scheduled jobs list was last updated December 9, 2026.
+The scheduled jobs list was last updated December 20, 2026.
 
 The times are when each job is due to start. GitHub often starts scheduled jobs late, sometimes by many hours. For that reason, the nightly builds don't use GitHub's scheduler. An external scheduler starts them with a workflow dispatch.
 
@@ -16,9 +16,7 @@ For what ponyc's tiered workflows test, see [ponyc CI Tiers](ponyc-ci-tiers.md).
 | cloudsmith-uploader: nightly build | 01:15 | [ponylang/cloudsmith-uploader](https://github.com/ponylang/cloudsmith-uploader) |
 | corral: nightly build | 01:15 | [ponylang/corral](https://github.com/ponylang/corral) |
 | llm-skills: refresh website content | 06:15 | [ponylang/llm-skills](https://github.com/ponylang/llm-skills) |
-| pony-patterns: verify site builds (disabled by GitHub for inactivity) | 02:00 | [ponylang/pony-patterns](https://github.com/ponylang/pony-patterns) |
 | pony-playground: daily smoke test | 12:00 | [ponylang/pony-playground](https://github.com/ponylang/pony-playground) |
-| pony-tutorial: verify site builds | 02:00 | [ponylang/pony-tutorial](https://github.com/ponylang/pony-tutorial) |
 | ponyc: stress test (macOS UDP swarm) | 00:00 | [ponylang/ponyc](https://github.com/ponylang/ponyc) |
 | ponyc: Tier 2 CI | 01:00 | [ponylang/ponyc](https://github.com/ponylang/ponyc) |
 | ponyc: nightly build | 01:00 | [ponylang/ponyc](https://github.com/ponylang/ponyc) |

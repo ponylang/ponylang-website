@@ -44,4 +44,4 @@ We'd love more patterns. If you've solved a problem in Pony and think others wou
 
 The best place to start is by reading a few existing patterns to get a feel for the format and tone. Each pattern explains a problem, walks through the solution, and includes working code. Keep that structure and you're most of the way there.
 
-If you want to discuss an idea before writing it up, drop into the `#contribute to Pony` channel on [Zulip](https://ponylang.zulipchat.com/). Or if you'd rather just dive in, open a pull request on the [GitHub repo](https://github.com/ponylang/pony-patterns). Either way works.
+If you want to discuss an idea before writing it up, drop into the `#contribute to Pony` channel on [Zulip](https://ponylang.zulipchat.com/). Or if you'd rather just dive in, open a pull request for the [Patterns source in the Pony website repository](https://github.com/ponylang/ponylang-website/tree/main/patterns). Either way works.
