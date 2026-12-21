@@ -63,7 +63,7 @@ def check_discovery(root):
             assert node.find('source').get('url') == origin + name
             assert parsedate_to_datetime(node.findtext('pubDate')) == stamp
             assert post['title'] == node.findtext('title')
-            assert post['content_html'].replace('\n', ' ') == node.findtext('description')
+            assert post['content_html'] == node.findtext('description')
             assert post['tags'] == [tag.text for tag in node.findall('category')]
             assert [a['name'] for a in post['authors']] == [tag.text for tag in node.findall('{*}creator')]
     print('Checked canonical URLs, sitemap, robots and feed pairs')

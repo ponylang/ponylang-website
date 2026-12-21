@@ -1,4 +1,5 @@
 ---
+import { getEntry, render } from 'astro:content'
 import Site from '../layouts/Site.astro'
 import Tree from '../components/Tree.astro'
 import {
@@ -13,7 +14,8 @@ export function getStaticPaths() {
 }
 const { route } = Astro.props
 const page = pages[route]
-const { kind, section, title, anchor, body, outline, diagrams } = page
+const { Content } = await render(await getEntry('pages', route))
+const { kind, section, title, anchor, outline, diagrams } = page
 const blog = kind === 'Blog'
 const tutorial = kind === 'Tutorial'
 const patterns = kind === 'Patterns'
@@ -59,7 +61,7 @@ const directory = route === '/use/patterns/' || (patterns && children.length > 0
           {' or '}<a href="/learn/installing-pony/">install Pony locally</a>.</p>
       )}
       <div class:list={['prose', {directory}]}>
-        <Fragment set:html={body} />
+        <Content />
       </div>
       {children.length > 0 && !patterns && (
         <section class="related">

@@ -61,11 +61,13 @@ Compile your program with the instrumented ponyc, then run it under Valgrind:
 valgrind ./my-program
 ```
 
-!!! warning "Not available on OpenBSD"
-    Valgrind has no OpenBSD port, so its development headers aren't available and `valgrind` can't be built there. Configuring with `-DPONY_USES=valgrind` is rejected on OpenBSD with an error.
-
-!!! warning "Doesn't run on DragonFly BSD"
-    `valgrind` builds on DragonFly and the Pony programs it compiles link, but DragonFly ships Valgrind 3.15, which is too old to run a Pony program; it hangs on the runtime's memory arena. See [ponyc#5435](https://github.com/ponylang/ponyc/issues/5435).
+> **Not available on OpenBSD**
+>
+> Valgrind has no OpenBSD port, so its development headers aren't available and `valgrind` can't be built there. Configuring with `-DPONY_USES=valgrind` is rejected on OpenBSD with an error.
+>
+> **Doesn't run on DragonFly BSD**
+>
+> `valgrind` builds on DragonFly and the Pony programs it compiles link, but DragonFly ships Valgrind 3.15, which is too old to run a Pony program; it hangs on the runtime's memory arena. See [ponyc#5435](https://github.com/ponylang/ponyc/issues/5435).
 
 ## Address Sanitizer
 
@@ -100,8 +102,9 @@ ASAN_OPTIONS=detect_leaks=0 ./build/release-address_sanitizer-pool_memalign/pony
 
 Both options concern `ponyc` itself, not the programs it compiles. A correct Pony program is LeakSanitizer-clean at exit, so run a program you compiled with LeakSanitizer left on — it will report genuine leaks in your own code, such as memory you allocate through FFI and never free.
 
-!!! warning "Not available on OpenBSD or DragonFly BSD"
-    OpenBSD's base toolchain ships no AddressSanitizer runtime, and DragonFly BSD's `gcc13` toolchain doesn't build one either, so `address_sanitizer` can't be built on either. Configuring with `-DPONY_USES=address_sanitizer` is rejected on both OpenBSD and DragonFly with an error.
+> **Not available on OpenBSD or DragonFly BSD**
+>
+> OpenBSD's base toolchain ships no AddressSanitizer runtime, and DragonFly BSD's `gcc13` toolchain doesn't build one either, so `address_sanitizer` can't be built on either. Configuring with `-DPONY_USES=address_sanitizer` is rejected on both OpenBSD and DragonFly with an error.
 
 ## Thread Sanitizer
 
@@ -116,8 +119,9 @@ Compile your program with the instrumented ponyc and run it normally. TSan repor
 
 Cannot be combined with `address_sanitizer`.
 
-!!! warning "Not available on OpenBSD or DragonFly BSD"
-    OpenBSD's base toolchain ships no ThreadSanitizer runtime, and DragonFly BSD's `gcc13` toolchain doesn't build one either, so `thread_sanitizer` can't be built on either. Configuring with `-DPONY_USES=thread_sanitizer` is rejected on both OpenBSD and DragonFly with an error.
+> **Not available on OpenBSD or DragonFly BSD**
+>
+> OpenBSD's base toolchain ships no ThreadSanitizer runtime, and DragonFly BSD's `gcc13` toolchain doesn't build one either, so `thread_sanitizer` can't be built on either. Configuring with `-DPONY_USES=thread_sanitizer` is rejected on both OpenBSD and DragonFly with an error.
 
 ## Undefined Behavior Sanitizer
 
@@ -132,8 +136,9 @@ Compile your program with the instrumented ponyc and run it normally. UBSan repo
 
 Can be combined with `address_sanitizer` or `thread_sanitizer`.
 
-!!! warning "Not available on OpenBSD or DragonFly BSD"
-    OpenBSD ships only the minimal UndefinedBehaviorSanitizer runtime, not the standalone runtime ponyc links against; DragonFly BSD's `gcc13` toolchain doesn't build the UBSan runtime at all. Either way, `undefined_behavior_sanitizer` can't be built there. Configuring with `-DPONY_USES=undefined_behavior_sanitizer` is rejected on both OpenBSD and DragonFly with an error.
+> **Not available on OpenBSD or DragonFly BSD**
+>
+> OpenBSD ships only the minimal UndefinedBehaviorSanitizer runtime, not the standalone runtime ponyc links against; DragonFly BSD's `gcc13` toolchain doesn't build the UBSan runtime at all. Either way, `undefined_behavior_sanitizer` can't be built there. Configuring with `-DPONY_USES=undefined_behavior_sanitizer` is rejected on both OpenBSD and DragonFly with an error.
 
 ## Coverage
 
@@ -146,8 +151,9 @@ cmake --build --preset release
 
 The instrumentation comes from the host toolchain's coverage support — `-fprofile-instr-generate -fcoverage-mapping` under Clang, `-fprofile-arcs -ftest-coverage` under GCC. A Clang build writes an LLVM profile (`default.profraw`) that you turn into a report with `llvm-profdata` and `llvm-cov`; a GCC build writes `.gcda` files for `gcov` or `lcov`. These report tools aren't part of the ponyc build — install them separately. For the full workflow, see [Clang's source-based coverage guide](https://clang.llvm.org/docs/SourceBasedCodeCoverage.html) or the [gcov documentation](https://gcc.gnu.org/onlinedocs/gcc/Gcov.html).
 
-!!! warning "Not available on OpenBSD"
-    OpenBSD's base toolchain ships an incomplete profiling runtime, so a coverage-instrumented ponyc can't be linked there. Configuring with `-DPONY_USES=coverage` is rejected on OpenBSD with an error.
+> **Not available on OpenBSD**
+>
+> OpenBSD's base toolchain ships an incomplete profiling runtime, so a coverage-instrumented ponyc can't be linked there. Configuring with `-DPONY_USES=coverage` is rejected on OpenBSD with an error.
 
 ## Runtime Statistics
 

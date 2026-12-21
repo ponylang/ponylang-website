@@ -1,6 +1,19 @@
-import { readFileSync } from 'node:fs'
+import { getCollection } from 'astro:content'
+import { navigation } from './site/navigation.js'
+import { redirects } from './site/redirects.js'
+import { downloadable } from './site/pages.js'
 
-export const { pages, tree, fragments } = JSON.parse(readFileSync('content.json', 'utf8'))
+export const tree = navigation()
+export const entries = await getCollection('pages')
+const all = entries.map(entry => entry.data)
+const hubs = new Set(['/', '/learn/', '/use/', '/discover/', '/community/',
+  '/contribute/', '/blog/', '/faq/', '/learn/tutorial/'])
+export const pages = Object.fromEntries(all.filter(page => !hubs.has(page.route))
+  .map(page => [page.route, page]))
+export const downloads = entries.filter(entry => downloadable(entry.id))
+  .sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0)
+export const blogEntries = entries.filter(entry => entry.data.kind === 'Blog')
+export const {fragments, redirectsFile} = redirects(all, blogEntries.map(entry => entry.data))
 
 export const posts = Object.values(pages).filter(page => page.date)
   .sort((a, b) => Date.parse(b.published) - Date.parse(a.published))
