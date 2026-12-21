@@ -1,8 +1,9 @@
 [build]
   publish = "dist"
   command = """
-    python3 -m pip install --only-binary=:all: --require-hashes -r scripts/requirements.txt &&
-    python3 scripts/netlify.py &&
+    if [ "$(git rev-parse --is-shallow-repository)" = true ]; then
+      git fetch --unshallow origin || exit 1
+    fi
     pnpm build &&
     python3 tests/links.py dist
   """

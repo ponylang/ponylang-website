@@ -24,9 +24,9 @@ If you get hung up on something, don't worry. [We're here to help](getting-help.
 
 ## Reference capabilities resources
 
-!!! note "A note about code samples"
-
-    All recommended resources are incredibly helpful but represent Pony at a given point in time. While the core concepts will remain static, it's possible that individual code examples will no longer compile with the latest versions of Pony. Pony is pre-1.0 and breaking changes are still quite common. If you run into code that doesn't work, reach out and [get help](getting-help.md).
+> **A note about code samples**
+>
+> All recommended resources are incredibly helpful but represent Pony at a given point in time. While the core concepts will remain static, it's possible that individual code examples will no longer compile with the latest versions of Pony. Pony is pre-1.0 and breaking changes are still quite common. If you run into code that doesn't work, reach out and [get help](getting-help.md).
 
 There are 4 primary resources that we currently recommend for understanding reference capabilities:
 

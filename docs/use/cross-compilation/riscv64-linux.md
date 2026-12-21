@@ -12,8 +12,12 @@ sudo apt-get install gcc-10-riscv64-linux-gnu g++-10-riscv64-linux-gnu qemu-user
 
 This provides the cross-compiler for building the Pony runtime and a sysroot at `/usr/riscv64-linux-gnu/` containing the target's libc and system libraries.
 
-??? note "GCC version"
-    The package name includes the GCC major version (e.g., `gcc-10`). Your distribution may offer a different version. Adjust the `CC` and `CXX` values in the commands below to match what you install.
+<details>
+<summary>GCC version</summary>
+
+The package name includes the GCC major version (e.g., `gcc-10`). Your distribution may offer a different version. Adjust the `CC` and `CXX` values in the commands below to match what you install.
+
+</details>
 
 ## Build the Cross-Compiled Runtime
 

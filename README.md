@@ -6,11 +6,13 @@ Source for the [Pony website](https://www.ponylang.io).
 
 The guides and blog live in `docs/`. The Tutorial lives in `tutorial/docs/` and includes examples from `tutorial/code-samples/`. Patterns live in `patterns/docs/`. See the [Tutorial license](tutorial/LICENSE) and the [Patterns license](patterns/LICENSE.md).
 
-Python renders the Markdown to HTML, resolves links, and writes the page data that Astro reads. The Python scripts also generate the feeds, sitemap, redirects, and Markdown downloads. Astro builds the static pages and their layouts. Pagefind indexes the finished pages for search.
+Astro loads all three source trees into one [content collection](src/content.config.js). The loader maps source files to published URLs and expands Tutorial samples. Astro renders the Markdown and builds the pages, feeds, sitemap, redirects, and Markdown downloads. Pagefind indexes the finished pages for search.
+
+Shiki uses the [Pony grammar from the VS Code extension](https://github.com/ponylang/vscode-extension/blob/d30116ac7d974daa4b38ecdc8af0d962a2a8529f/pony.tmLanguage). To update the [local copy](src/grammar/pony.json), convert the plist to JSON, set `name` to `pony`, and update the link and [license](src/grammar/LICENSE).
 
 ## Local preview
 
-Use Git, Python 3.13 or later, and Docker with BuildKit. The Docker build supplies Node, pnpm, and the Python packages that render the content. Use a checkout with full Git history. The feeds for recently updated posts use the Git author date of each post’s last commit. New, uncommitted posts use their publication date.
+Use Git, Python 3.13 or later, and Docker with BuildKit. The Python launcher passes Git history to Docker. Docker supplies Node and pnpm and runs the export tests. The tests and the site build run without network access after pnpm installs the dependencies. Use a checkout with full Git history. The feeds for recently updated posts use the Git author date of each post’s last commit. New, uncommitted posts use their publication date.
 
 Run these commands from the repository root in a shell such as Bash.
 
@@ -29,18 +31,19 @@ The link checker validates internal destinations, heading anchors, the sitemap, 
 
 After changing content or navigation, run the link check from [Local preview](#local-preview) and the content check below. The content check verifies Tutorial samples, post URLs, Markdown downloads, and the `llms` files.
 
-Stop the preview and run these commands in the same shell, where `$preview` is set. The virtual environment supplies the packages for local tests. The Docker build uses its own locked dependencies.
+Stop the preview and run these commands in the same shell, where `$preview` is set. The virtual environment supplies the packages for the content check.
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install beautifulsoup4 markdown pymdown-extensions pygments pyyaml
+.venv/bin/python -m pip install beautifulsoup4 markdown pyyaml
 .venv/bin/python tests/content.py "$preview"
 ```
 
-Run the export tests after changing link resolution, downloads, or feeds.
+To run the export tests separately, use Node 22.23.4 or later with Corepack.
 
 ```sh
-.venv/bin/python -B tests/exports.py
+corepack pnpm install --frozen-lockfile --ignore-scripts
+node --test tests/exports.test.js
 ```
 
 ## Browser checks

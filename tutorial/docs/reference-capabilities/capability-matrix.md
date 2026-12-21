@@ -18,7 +18,7 @@ Each reference capability in Pony is actually a pair of local guarantees and glo
 
 You may recall from the [Reference Capability Guarantees](guarantees.md) section that mutable references cannot be safely shared between actors, while immutable references can be read by multiple actors. In general, global properties are always as restrictive or more restrictive than the local properties to that reference - what is denied globally must also be denied locally. For example, it's not possible to write to an immutable reference in either a global or local alias. It's also not possible to read from or write to an opaque reference, `tag`. Therefore, some combinations of local and global aliases are impossible, and have no designated capabilities.
 
-## Reference capability matrix
+## Reference capability matrix {#reference-capability-matrix_1}
 
 Without further ado, here's the reference capability matrix:
 

@@ -1,0 +1,341 @@
+{
+  "fileTypes": [
+    "pony"
+  ],
+  "name": "pony",
+  "patterns": [
+    {
+      "include": "#block-comments"
+    },
+    {
+      "include": "#line-comments"
+    },
+    {
+      "include": "#annotations"
+    },
+    {
+      "include": "#typedeclarations"
+    },
+    {
+      "include": "#methoddeclarations"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#constants"
+    },
+    {
+      "include": "#identifiers"
+    },
+    {
+      "include": "#strings"
+    }
+  ],
+  "repository": {
+    "block-comments": {
+      "begin": "/\\*",
+      "end": "\\*/",
+      "name": "comment.block.pony",
+      "patterns": [
+        {
+          "include": "#block-comments"
+        }
+      ]
+    },
+    "constants": {
+      "patterns": [
+        {
+          "match": "\\b(this)(?![\\w'])",
+          "name": "constant.other.pony"
+        },
+        {
+          "match": "\\b(true|false|__loc)(?![\\w'])",
+          "name": "constant.language.pony"
+        },
+        {
+          "include": "#numbers"
+        }
+      ]
+    },
+    "methoddeclarations": {
+      "begin": "\\b(new|be|fun)(?![\\w'])",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.declaration.pony"
+        }
+      },
+      "end": "([_a-z][\\w']*)(?=\\s*(?:[(\\[]|/[*/]|$))|(?=\\S)",
+      "endCaptures": {
+        "1": {
+          "name": "entity.name.function.pony"
+        }
+      },
+      "applyEndPatternLast": 1,
+      "patterns": [
+        {
+          "include": "#modifiers"
+        }
+      ]
+    },
+    "typedeclarations": {
+      "begin": "\\b(type|interface|trait|primitive|struct|class|actor)(?![\\w'])",
+      "beginCaptures": {
+        "1": {
+          "name": "keyword.declaration.pony"
+        }
+      },
+      "end": "([_A-Z][\\w']*)|(?=\\S)",
+      "endCaptures": {
+        "1": {
+          "name": "entity.name.type.pony"
+        }
+      },
+      "applyEndPatternLast": 1,
+      "patterns": [
+        {
+          "include": "#modifiers"
+        }
+      ]
+    },
+    "identifiers": {
+      "patterns": [
+        {
+          "captures": {
+            "1": {
+              "name": "support.function.pony"
+            }
+          },
+          "match": "\\b([_a-z][\\w']*)(?=[(\\[])"
+        },
+        {
+          "captures": {
+            "1": {
+              "name": "variable.parameter.pony"
+            }
+          },
+          "match": "\\.\\s*([_a-z][\\w']*)(?![\\w'(\\[])"
+        },
+        {
+          "captures": {
+            "1": {
+              "name": "support.function.pony"
+            }
+          },
+          "match": "@\\s*([_a-zA-Z][\\w']*)(?=\\s*[(\\[])"
+        },
+        {
+          "match": "\\b(_*[A-Z][\\w']*)",
+          "name": "entity.name.class.pony"
+        },
+        {
+          "match": "\\b[_a-z][\\w']*"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "match": "\\b(compile_intrinsic|compile_error)(?![\\w'])",
+          "name": "keyword.other.intrinsic.pony"
+        },
+        {
+          "match": "\\b(use)(?![\\w'])",
+          "name": "keyword.other.import.pony"
+        },
+        {
+          "match": "\\b(var|let|embed)(?![\\w'])",
+          "name": "keyword.other.declaration.pony"
+        },
+        {
+          "match": "\\b(None|Bool|ISize|ILong|I8|I16|I32|I64|I128|USize|ULong|U8|U16|U32|U64|U128|F32|F64|String)(?![\\w'])",
+          "name": "keyword.other.builtin-type.pony"
+        },
+        {
+          "match": "\\b(create|apply|update)(?![\\w'])",
+          "name": "keyword.other.sugar.pony"
+        },
+        {
+          "match": "\\b(iso|trn|ref|val|box|tag)(?![\\w'])",
+          "name": "entity.other.attribute-name.pony"
+        },
+        {
+          "match": "\\b(break|continue|return|error)(?![\\w'])",
+          "name": "keyword.control.jump.pony"
+        },
+        {
+          "match": "\\b(if|ifdef|iftype|then|elseif|else|end|match|where|try|with|as|recover|consume|object|digestof)(?![\\w'])",
+          "name": "keyword.control.pony"
+        },
+        {
+          "match": "\\b(while|do|repeat|until|for|in)(?![\\w'])",
+          "name": "keyword.control.loop.pony"
+        },
+        {
+          "match": "#(?:read|send|share|alias|any)(?![\\w'])",
+          "name": "keyword.other.capability.pony"
+        },
+        {
+          "match": "\\b(is|isnt|not|and|or|xor|addressof)(?![\\w'])",
+          "name": "keyword.operator.pony"
+        },
+        {
+          "match": "\\.\\.\\.|\\.>|->|=>|<:|@\\{|(?:<<|>>|==|!=|<=|>=|%%|[-+*/%<>])~?|[=?!~|&^#]",
+          "name": "keyword.operator.pony"
+        }
+      ]
+    },
+    "line-comments": {
+      "begin": "//",
+      "end": "\\n",
+      "name": "comment.line.double-slash.pony"
+    },
+    "character": {
+      "begin": "'",
+      "beginCaptures": {
+        "0": {
+          "name": "punctuation.definition.character.begin.pony"
+        }
+      },
+      "end": "'",
+      "endCaptures": {
+        "0": {
+          "name": "punctuation.definition.character.end.pony"
+        }
+      },
+      "name": "constant.character.pony",
+      "patterns": [
+        {
+          "match": "\\\\(?:[abefnrtv\\\\'0]|x[0-9A-Fa-f]{2})",
+          "name": "constant.character.escape.pony"
+        },
+        {
+          "match": "\\\\.",
+          "name": "invalid.illegal.pony"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "include": "#character"
+        },
+        {
+          "begin": "\"\"\"",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.begin.pony"
+            }
+          },
+          "end": "\"\"\"(?!\")",
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.end.pony"
+            }
+          },
+          "name": "string.quoted.triple.pony"
+        },
+        {
+          "begin": "\"",
+          "beginCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.begin.pony"
+            }
+          },
+          "end": "\"",
+          "endCaptures": {
+            "0": {
+              "name": "punctuation.definition.string.end.pony"
+            }
+          },
+          "name": "string.quoted.double.pony",
+          "patterns": [
+            {
+              "match": "\\\\(?:[abefnrtv\\\\\"0]|x[0-9A-Fa-f]{2}|u[0-9A-Fa-f]{4}|U[0-9A-Fa-f]{6})",
+              "name": "constant.string.escape.pony"
+            },
+            {
+              "match": "\\\\.",
+              "name": "invalid.illegal.pony"
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "match": "\\b(?:0[bB][01_]+|0[xX][0-9a-fA-F_]+|[0-9][0-9_]*(?:\\.[0-9][0-9_]*)?(?:[eE][+-]?[0-9_]+)?)\\b",
+      "name": "constant.numeric.pony"
+    },
+    "annotations": {
+      "begin": "\\\\",
+      "end": "\\\\|(?=\\S)",
+      "applyEndPatternLast": 1,
+      "name": "meta.annotation.pony",
+      "patterns": [
+        {
+          "include": "#block-comments"
+        },
+        {
+          "include": "#line-comments"
+        },
+        {
+          "match": "[a-zA-Z_][\\w']*(?=\\s*(?:[(,\\\\]|/[*/]|$))",
+          "name": "entity.name.annotation.pony"
+        },
+        {
+          "match": ",",
+          "name": "punctuation.separator.pony"
+        },
+        {
+          "begin": "\\(",
+          "end": "\\)|(?=\\S)",
+          "applyEndPatternLast": 1,
+          "patterns": [
+            {
+              "include": "#block-comments"
+            },
+            {
+              "include": "#line-comments"
+            },
+            {
+              "include": "#numbers"
+            },
+            {
+              "include": "#character"
+            },
+            {
+              "match": "[a-zA-Z_][\\w']*(?=\\s*(?:[,)]|/[*/]|$))",
+              "name": "variable.parameter.pony"
+            },
+            {
+              "match": ",",
+              "name": "punctuation.separator.pony"
+            }
+          ]
+        }
+      ]
+    },
+    "modifiers": {
+      "patterns": [
+        {
+          "include": "#block-comments"
+        },
+        {
+          "include": "#line-comments"
+        },
+        {
+          "include": "#annotations"
+        },
+        {
+          "match": "@",
+          "name": "keyword.operator.pony"
+        },
+        {
+          "match": "\\b(iso|trn|ref|val|box|tag)(?![\\w'])",
+          "name": "keyword.other.capability.pony"
+        }
+      ]
+    }
+  },
+  "scopeName": "source.pony"
+}

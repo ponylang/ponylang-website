@@ -2,7 +2,7 @@
 
 We don't have a Pony blog aggregator at the moment, so in the meantime, we have this manually edited stand in. It's like the [early curated days of Yahoo!](https://www.youtube.com/watch?v=TRAl48Ucgmw)
 
-## Talks & Presentations
+## Talks & Presentations {#talks-presentations}
 
 * [GC Made Fast](https://www.seantallen.com/talks/gc-made-fast/) (2026)
 * [Fast, Concurrent, Secure, Correct Actors… and a pony!](https://www.youtube.com/watch?v=Co2owHuadCM) (2025)

@@ -37,11 +37,10 @@
 .prose :is(ul,ol) { padding-inline-start: 1.6rem; }
 .prose img, .prose video, .prose iframe, .prose svg { max-width: 100%; }
 .prose img { height: auto; }
-.prose blockquote, .prose .admonition, .start, .related {
+.prose blockquote, .prose details, .start, .related {
   border-left: 4px solid var(--brown); padding: .6rem 1.25rem;
   background: var(--wash); margin: 1.5rem 0;
 }
-.prose .admonition-title { font-weight: 700; }
 .prose :is(table, pre) { max-width: 100%; display: block; overflow-x: auto; }
 .prose table { border-collapse: collapse; }
 .prose :is(td, th) { padding: .6rem; border: 1px solid var(--line); text-align: left; }
@@ -51,10 +50,6 @@
 .prose pre { background: #322a23; color: #fff3dc; border-radius: 5px; padding: 1rem; }
 .prose pre code { font-size: 1em; }
 .prose .mermaid { background: white; color: #30291f; text-align: center; }
-.highlight :is(.k,.kd,.kn,.kc,.kr,.nt,.ow) { color: #ffc369; }
-.highlight :is(.s,.s1,.s2,.se,.mi,.mf) { color: #bcdfa6; }
-.highlight :is(.c,.c1,.cm) { color: #d4c4af; font-style: italic; }
-.highlight :is(.nc,.nf,.nb,.kt) { color: #a4dced; }
 .paging { display: flex; gap: 1rem; border-top: 1px solid var(--line); margin-block: 2rem; padding-top: 1rem; }
 .paging a { max-width: 48%; }
 .paging [rel=next] { margin-left: auto; text-align: right; }

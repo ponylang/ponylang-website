@@ -57,6 +57,22 @@ def check_examples(root):
     print('Checked', count, 'Discover examples in HTML and Markdown')
 
 
+def check_markup(root):
+    def page(path):
+        return BeautifulSoup((root / path / 'index.html').read_text(), 'html.parser')
+
+    post = page('blog/2025/08/last-week-in-pony---august-17-2025')
+    photo = post.select_one('img[alt="Red onstage"]')
+    assert photo['src'] == '/assets/red-carolina-codes-august-2025.png'
+    note = page('learn/reference-capabilities').select_one('.prose blockquote')
+    assert note.select_one('a')['href'] == '/learn/getting-help/'
+    warning = page('use/compiler/custom-ponyc-builds').select_one('.prose blockquote')
+    assert 'Not available on OpenBSD' in warning.text
+    details = page('use/cross-compilation/riscv64-linux').select_one('.prose details')
+    assert details.summary.text == 'GCC version' and details.code.text == 'gcc-10'
+    print('Checked Markdown image, note, warning and collapsible details')
+
+
 def check_posts(root):
     archive = BeautifulSoup((root / 'blog/archive/index.html').read_text(), 'html.parser')
     actual = [(row.time['datetime'], row.a['href']) for row in archive.select('#archive li')]
@@ -116,5 +132,6 @@ if __name__ == '__main__':
     root = Path(sys.argv[1])
     check_posts(root)
     check_examples(root)
+    check_markup(root)
     check_markdown(root)
     check_samples(root)

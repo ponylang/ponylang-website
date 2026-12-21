@@ -298,7 +298,9 @@ def check_readers(page):
     expect(page).to_have_url(BASE + BATCH)
     expect(page.locator('#experiment, [name=batch-size]')).to_have_count(0)
     expect(page.locator('.prose #solution')).to_have_text('Solution')
-    expect(page.locator('.prose #solution ~ .highlight code').first).to_contain_text('_batch_size: USize')
+    solution = page.locator('.prose #solution ~ pre[data-language="pony"] code').first
+    expect(solution).to_contain_text('_batch_size: USize')
+    expect(solution.get_by_text('actor', exact=True).first).to_have_css('color', 'rgb(255, 195, 105)')
     page.goto(BASE + "/discover/what-makes-pony-different/memory-safe/")
     page.locator('[name=property-choice][value="1"]').check()
     expect(page.locator(".propResult:visible")).to_contain_text("No guest found")
