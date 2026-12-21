@@ -44,6 +44,10 @@ You can step through your program with a conventional debugger such as GDB or LL
 
 `--output` or `-o` takes a directory name where the final binary is created.
 
+### `--mutate`
+
+`--mutate` instruments the binary for mutation testing and produces a `.mutants.json` file listing every mutation site. Two companion flags narrow the scope: `--mutate-operators` restricts which mutation categories are applied and `--mutate-scope` restricts mutations to specific files or line ranges. See [Mutation Testing](../testing/mutation-testing.md) for the full workflow.
+
 ## Runtime options for Pony programs
 
 Compiled Pony programs also accept `--pony*` command-line options that tune the runtime. These are separate from `ponyc` compiler options. See the [Runtime Options](../runtime-basics/runtime-options.md) chapter for the full list and details.
