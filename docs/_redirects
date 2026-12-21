@@ -191,3 +191,12 @@ https://ponylang.org/* https://www.ponylang.io/:splat 301!
 
 # renamed zulip-streams to zulip-channels
 /contribute/zulip-streams/ /contribute/zulip-channels/ 301!
+
+# Pony 0.79.0 retires the tutorial's garbage collection gotcha
+/learn/tutorial/gotchas/garbage-collection/ /learn/tutorial/runtime-basics/garbage-collection/ 301!
+/learn/tutorial/gotchas/garbage-collection/index.html /learn/tutorial/runtime-basics/garbage-collection/ 301!
+/learn/tutorial/gotchas/garbage-collection.md /learn/tutorial/runtime-basics/garbage-collection.md 301!
+/learn/tutorial/gotchas/garbage-collection/index.md /learn/tutorial/runtime-basics/garbage-collection.md 301!
+https://tutorial.ponylang.io/gotchas/garbage-collection.html https://www.ponylang.io/learn/tutorial/runtime-basics/garbage-collection/ 301!
+https://tutorial.ponylang.io/gotchas/garbage-collection https://www.ponylang.io/learn/tutorial/runtime-basics/garbage-collection/ 301!
+https://tutorial.ponylang.io/gotchas/garbage-collection.md https://www.ponylang.io/learn/tutorial/runtime-basics/garbage-collection.md 301!
