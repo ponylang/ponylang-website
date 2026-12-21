@@ -67,7 +67,7 @@ Netlify builds a preview for each pull request. When you merge into `main`, Netl
 
 Both builds use the same command in [netlify.toml](netlify.toml). Netlify installs the locked Node dependencies with pnpm. The build command installs the Python dependencies, builds the site and checks internal links before Netlify publishes `dist`. If the checkout has limited Git history, the build fetches the missing history for the updated feeds.
 
-The preview lets you check redirects on the main site. The tutorial and patterns sites still serve their own pages. The local server simulates redirects from those sites. Test the rules on separate staging hosts before you switch those sites to redirects.
+The old Tutorial and Patterns domains redirect to the corresponding pages on the Pony website. Use the [local preview with `--legacy`](#reproduce-the-migration-checks) to check redirects from both domains.
 
 ## Interested in contributing?
 

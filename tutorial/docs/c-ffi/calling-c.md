@@ -166,7 +166,7 @@ C still returns the same address when you specify a return type at the call. Bec
 --8<-- "calling-c-generic-list.pony:25:31"
 ```
 
-The return type you write is a promise you make to the compiler. In this program each list has an entry when we pop it, and we know what that entry points to. If you ask for a `Point` from the list of strings, Pony has no way to check your promise. [Complete Pony program](https://github.com/ponylang/pony-tutorial/blob/main/code-samples/calling-c-generic-list.pony)
+The return type you write is a promise you make to the compiler. In this program each list has an entry when we pop it, and we know what that entry points to. If you ask for a `Point` from the list of strings, Pony has no way to check your promise. [Complete Pony program](https://github.com/ponylang/ponylang-website/blob/main/tutorial/code-samples/calling-c-generic-list.pony)
 
 ## Variadic C functions
 
@@ -195,7 +195,7 @@ A C function can report failure through its return value. To handle that failure
 
 The first call to `Positive` returns `1`, which `Main` prints. On the second call, `@is_positive(0)` returns zero and `Positive.apply` raises an error. Execution continues in the `else` branch, which prints `Expected a positive number`. The `?` belongs on the partial Pony function and its calls. FFI declarations and FFI calls cannot be partial.
 
-You can run this example by placing `is_positive.c` and `main.pony` in one directory and running `ponyc` there. The compiler builds the C file as a [C shim](c-shims.md). [Both source files](https://github.com/ponylang/pony-tutorial/tree/main/code-samples/calling-c-ffi-functions-raising-errors)
+You can run this example by placing `is_positive.c` and `main.pony` in one directory and running `ponyc` there. The compiler builds the C file as a [C shim](c-shims.md). [Both source files](https://github.com/ponylang/ponylang-website/tree/main/tutorial/code-samples/calling-c-ffi-functions-raising-errors)
 
 ## Type signature compatibility
 
@@ -213,7 +213,7 @@ The second comparison calls `Strings.equal` from the `compare` module. The decla
 --8<-- "calling-c-type-signature-compatibility/compare/compare.pony"
 ```
 
-Both declarations use `USize` for the byte count because C declares it as `size_t`. If you used `U64`, the widths would match on a 64-bit target but differ on a 32-bit target. When the two calls require incompatible parameter types, the compiler reports conflicting calls to the FFI function. To compile the example, keep `main.pony` in the top directory and `compare.pony` in its `compare/` subdirectory. Run `ponyc` in the top directory. [Complete two-module program](https://github.com/ponylang/pony-tutorial/tree/main/code-samples/calling-c-type-signature-compatibility)
+Both declarations use `USize` for the byte count because C declares it as `size_t`. If you used `U64`, the widths would match on a 64-bit target but differ on a 32-bit target. When the two calls require incompatible parameter types, the compiler reports conflicting calls to the FFI function. To compile the example, keep `main.pony` in the top directory and `compare.pony` in its `compare/` subdirectory. Run `ponyc` in the top directory. [Complete two-module program](https://github.com/ponylang/ponylang-website/tree/main/tutorial/code-samples/calling-c-type-signature-compatibility)
 
 ## Calling FFI functions from Interfaces or Traits
 

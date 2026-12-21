@@ -93,6 +93,4 @@ Think you've found a bug? Check your understanding first by writing to the ["beg
 
 ## Help us
 
-Found a typo in this tutorial? Perhaps something isn't clear? We welcome pull requests against the tutorial: [Pony Tutorial](https://github.com/ponylang/pony-tutorial).
-
-Be sure to check out the [contribution guidelines](https://github.com/ponylang/pony-tutorial/blob/main/CONTRIBUTING.md) before opening your PR.
+Found a typo in this tutorial? Perhaps something isn't clear? We welcome pull requests to the [Tutorial source in the Pony website repository](https://github.com/ponylang/ponylang-website/tree/main/tutorial). Read the [contribution guidelines](https://github.com/ponylang/ponylang-website/blob/main/CONTRIBUTING.md) before opening a pull request.
