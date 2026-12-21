@@ -31,7 +31,7 @@
 .programlinks details { flex: 1 1 10rem; min-width: 0; }
 .programlinks summary { cursor: pointer; width: fit-content; margin-inline-start: 1rem; }
 .programlinks a { margin-inline: 1rem; }
-.programlinks pre { width: 100cqi; overflow: auto; padding: 1rem; background: var(--wash); }
+.programlinks pre { width: 100cqi; overflow: auto; padding: 1rem; }
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media(max-width: 900px) {
   .actorExcerpts, .actorSummary { grid-template-columns: minmax(0,1fr); }

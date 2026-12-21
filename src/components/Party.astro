@@ -1,4 +1,7 @@
 ---
+import { Code } from 'astro:components'
+import pony from '../grammar/pony.json'
+import { theme } from '../grammar/theme.js'
 import program from './party.pony?raw'
 import '../styles/party.css'
 ---
@@ -33,8 +36,11 @@ import '../styles/party.css'
         </div>
       </div>
       <div class="programlinks">
-        <details id="full"><summary>Full source code</summary><pre>{program}</pre>
-        </details><a class="plain" href="https://playground.ponylang.io/?gist=965abaa0cb468c36d241582768265e29">Run in the Playground ↗</a>
+        <details id="full">
+          <summary>Full source code</summary>
+          <Code code={program} lang={pony} theme={theme} />
+        </details>{' '}
+        <a class="plain" href="https://playground.ponylang.io/?gist=965abaa0cb468c36d241582768265e29">Run in the Playground ↗</a>
       </div>
     </div>
   </section>

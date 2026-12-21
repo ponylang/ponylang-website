@@ -2,18 +2,7 @@ import { cpSync } from 'node:fs'
 import { defineConfig } from 'astro/config'
 import { satteri } from '@astrojs/markdown-satteri'
 import pony from './src/grammar/pony.json' with { type: 'json' }
-
-const theme = {
-  name: 'pony-site',
-  type: 'dark',
-  colors: { 'editor.foreground': '#fff3dc', 'editor.background': '#322a23' },
-  tokenColors: [
-    { scope: ['keyword', 'storage', 'entity.name.tag'], settings: {foreground: '#ffc369'} },
-    { scope: ['string', 'constant'], settings: {foreground: '#bcdfa6'} },
-    { scope: ['comment'], settings: {foreground: '#d4c4af', fontStyle: 'italic'} },
-    { scope: ['entity.name', 'support'], settings: {foreground: '#a4dced'} },
-  ],
-}
+import { theme } from './src/grammar/theme.js'
 
 const publicImages = {
   name: 'public-images',
