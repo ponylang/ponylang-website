@@ -1,5 +1,3 @@
-# Created by https://www.gitignore.io/api/windows,osx,linux,hugo
-
 ### Windows ###
 # Windows image file caches
 Thumbs.db
@@ -62,11 +60,14 @@ Temporary Items
 # Linux trash folder which might appear on any partition or disk
 .Trash-*
 
-### mkdocs ##
-/site/
+# Local Python environments
 /venv/
 /.venv/
 
+# Site dependencies and build output
 /node_modules/
 /.astro/
 /dist/
+
+# Output from older local builds
+/site/

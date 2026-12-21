@@ -18,23 +18,9 @@ We ask that you disclose AI assistance when you open a PR. Whatever tools you us
 
 Given what AI agents can do now, the quality bar for getting changes merged is much higher than it used to be. We use agents as part of our review process, and those reviews find a lot of issues. That can be a humbling experience, even for experienced contributors. Don't let the volume of findings scare you off. We are happy to invest the time to work with motivated people on the [Pony Zulip](https://ponylang.zulipchat.com/). What we aren't interested in doing is teaching an agent.
 
-## Ponylang.io hosting
+## Building and deploying the website
 
-Ponylang.io is hosted using [Netlify].
-
-## Deploying the website
-
-Any update to the `main` branch kicks off a build process on Netlify that will result in the website being updated. Previews of changes are available via our PR process.
-
-Netlify offers "deploy previews" that allow you to view the results of a PR before it goes live. Each PR will kick off the creation of a preview you can use to view changes before merging. The Netlify preview is available as part of the PR as a "check".
-
-To see the preview, on the PR page select `Show all checks` and then click `Details` next to `deploy/netlify - Deploy preview is ready!`
-
-## Developing locally
-
-We build the site with Astro. Follow the [local preview instructions](README.md#local-preview) to build the site and check your changes.
-
-Once you are happy with your changes, commit them and submit a PR. Before doing that, please read the following 'How to submit a pull request' section.
+Follow the [local preview instructions](README.md#local-preview) to build the site and check links. For content or navigation changes, also run the [content check](README.md#content-and-export-checks). The [deployment instructions](README.md#deployment) show where to find the Netlify preview.
 
 ## How to submit a pull request
 
@@ -49,10 +35,6 @@ Be sure to keep your PR to a single topic or logical change. If you are working 
 
 If your PR is for a single logical change (which it should be) but spans multiple commits, we'll squash them into a single commit when we merge. Please make sure your first comment is the message we should use as the final commit message.
 
-## Relative vs Absolute links
+## Internal links
 
-Favor relative links for any content on ponylang.io. Absolute links that point to `https://www.ponylang.io` don't play well with Netlify deploy previews. Absolute links will redirect you off the preview website and onto the live website. For this reason, relative links are preferred.
-
-Write internal links as paths relative to the current file, such as `../contribute/lwip.md`. Don't start a link with `/`.
-
-[Netlify]: https://www.netlify.com/
+Link to other site pages with a relative path to the Markdown source, such as `../contribute/lwip.md`. The build resolves these paths to the published page URLs. For media, use a relative path to the file.

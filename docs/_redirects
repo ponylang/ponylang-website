@@ -73,7 +73,6 @@ https://ponylang.org/* https://www.ponylang.io/:splat 301!
 /categories/release/ https://github.com/ponylang/ponyc/releases 301!
 /categories/release/index.xml https://github.com/ponylang/ponyc/releases.atom 301!
 
-# send the blog categories to the new mkdocs location
 /categories/* /blog/categories/:splat 301!
 
 # old rss feed location
