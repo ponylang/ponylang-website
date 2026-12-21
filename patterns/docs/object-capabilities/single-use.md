@@ -7,7 +7,7 @@ hide:
 
 ## Problem
 
-As shown in the [tutorial page about object capabilities](https://tutorial.ponylang.io/object-capabilities/object-capabilities.html), we can limit the actions of other objects or actors with object capabilities. This is used in the standard library of Pony for network connections and file access, for example. But it can also be used for other systems created in Pony.
+As shown in the [tutorial page about object capabilities](../../../tutorial/docs/object-capabilities/object-capabilities.md), we can limit the actions of other objects or actors with object capabilities. This is used in the standard library of Pony for network connections and file access, for example. But it can also be used for other systems created in Pony.
 
 For example, let's say we want to implement a capability-restricted service, that returns one unique number every time it is called. We will use a `CustomAuth` primitive as a token to restrict its access, created when provided another token, `AmbientAuth`:
 

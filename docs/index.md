@@ -130,7 +130,7 @@ But if you see the potential, we'd love for you to give it a try.
 ## Start Learning
 
 - [Install Pony](https://github.com/ponylang/ponyc/blob/main/INSTALL.md)
-- [Tutorial](https://tutorial.ponylang.io/)
+- [Tutorial](learn/tutorial.md)
 - [Reference Capabilities](learn/reference-capabilities.md)
 - [Example Applications](https://github.com/ponylang/ponyc/tree/main/examples)
 - [Standard Library Documentation](https://stdlib.ponylang.io/)

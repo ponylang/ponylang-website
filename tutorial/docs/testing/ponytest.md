@@ -78,4 +78,4 @@ The test's `TestHelper` is handed to `tear_down()` and it is permitted to log me
 
 ## Additional resources
 
-You can learn more about PonyTest specifics by checking out the [API documentation](https://stdlib.ponylang.io/pony_test--index/). There's also a [testing section](http://patterns.ponylang.io/testing.html) in the [Pony Patterns](http://patterns.ponylang.io/) book.
+You can learn more about PonyTest specifics by checking out the [API documentation](https://stdlib.ponylang.io/pony_test--index/). There's also a [testing section](../../../patterns/docs/testing/index.md) in the [Pony Patterns](../../../patterns/docs/index.md) book.

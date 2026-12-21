@@ -43,4 +43,4 @@ property-testing-usage.pony:13:18
 
 The [API documentation](https://stdlib.ponylang.io/pony_test--index/) covers property-based testing in detail. The [ponyc GitHub repository](https://github.com/ponylang/ponyc) has [example tests](https://github.com/ponylang/ponyc/tree/main/examples/testing/property_testing).
 
-The [Pony Patterns](http://patterns.ponylang.io/) book has a [testing section](http://patterns.ponylang.io/testing.html) covering testing more broadly.
+The [Pony Patterns](../../../patterns/docs/index.md) book has a [testing section](../../../patterns/docs/testing/index.md) covering testing more broadly.

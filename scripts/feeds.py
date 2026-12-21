@@ -18,7 +18,7 @@ ET.register_namespace('atom', ATOM)
 ET.register_namespace('dc', DC)
 
 
-def entry(post, dates, routes):
+def entry(post, dates, routes, source_routes):
     url = ORIGIN + post['route']
     published = datetime.fromisoformat(post['published'])
     timestamp = dates.get(post['source'], published.timestamp())
@@ -33,7 +33,8 @@ def entry(post, dates, routes):
         fragment = BeautifulSoup(text, 'html.parser')
         for tag in fragment.select('[href], [src]'):
             key = 'href' if tag.has_attr('href') else 'src'
-            target = urljoin(url, resolve(tag[key], post['base'], routes))
+            target = urljoin(url, resolve(tag[key], post['base'], routes,
+                                          source=post['source'], source_routes=source_routes))
             if target != tag[key]:
                 tag[key] = target
                 text = str(fragment)
@@ -42,8 +43,8 @@ def entry(post, dates, routes):
                 authors=[dict(name=a) for a in post['authors']], tags=post['categories'])
 
 
-def write_feeds(output, posts, dates, routes):
-    items = [entry(p, dates, routes) for p in posts]
+def write_feeds(output, posts, dates, routes, source_routes):
+    items = [entry(p, dates, routes, source_routes) for p in posts]
     built = format_datetime(datetime.now(timezone.utc))
     for variant, key in [('created', 'date_published'), ('updated', 'date_modified')]:
         def when(item):
