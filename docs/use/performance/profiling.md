@@ -21,13 +21,13 @@ The `--strip` flag removes DWARF debug sections from a `--debug` build but leave
 
 ### Pony name mangling
 
-Pony compiles each method to a C-level symbol named `TypeName_refcap_methodname_types`. Some examples from a real profile:
+Pony compiles each method to a C-level symbol named `TypeName$refcap_methodname_types`. Some examples from a real profile:
 
-- `Main_ref__compute_WW` — the `_compute` method on `Main ref`
-- `Main_tag_create_ioo` — the `create` constructor on `Main tag`
-- `collections_Range_U64_val_ref_has_next_b` — the `has_next` method on `Range[U64]`
+- `Main$ref__compute_WW` — the `_compute` method on `Main ref`
+- `Main$tag_create_aoo` — the `create` constructor on `Main tag`
+- `collections$Range_U64_val$ref_has_next_b` — the `has_next` method on `Range[U64]`
 
-The type name appears at the start and the method name appears after the reference capability — you can read both at a glance without decoding the rest.
+The type name appears at the start and the method name appears after the reference capability — you can read both at a glance without decoding the rest. Put single quotes around a name when you use it in a shell command. Otherwise the shell replaces the part after the `$` with the value of a variable.
 
 ### Scheduler threads, not actors
 
