@@ -1,6 +1,6 @@
 # ponyc CI Tiers
 
-ponyc organizes its CI into three tiers to balance fast feedback against comprehensive coverage. Tier 1 and Tier 2 test platforms we ship release binaries for. Tier 1 runs on pull requests for fast feedback. Tier 2 runs on a schedule and tests more of them. Tier 3 tests platforms we don't ship release binaries for. This page also covers two scheduled workflows outside the tier system: the weekly checks and the release-mode checks. For every scheduled ponyc workflow, see [Scheduled Jobs](scheduled-jobs.md).
+ponyc organizes its CI into three tiers to balance fast feedback against comprehensive coverage. Tier 1 and Tier 2 test platforms we ship release binaries for. Tier 1 runs on pull requests for fast feedback. Tier 2 runs on a schedule and tests more of them. Tier 3 tests platforms we don't ship release binaries for. This page also covers three scheduled workflows outside the tier system: the daily checks, the weekly checks, and the release-mode checks. For every scheduled ponyc workflow, see [Scheduled Jobs](scheduled-jobs.md).
 
 ## Tier 1
 
@@ -51,6 +51,14 @@ Tier 3 tests platforms we don't ship release binaries for. Its jobs run on a thr
 The BSD platforms and i386 Linux run in QEMU-based virtual machines. Fedora runs in a Docker container. The cross-compiled `riscv64` target runs in a Docker container under qemu-user emulation. The NixOS job installs Nix on the Ubuntu GitHub runner and builds ponyc with Nix. Like Tier 2, Tier 3 runs two jobs at a time.
 
 Tier 3 jobs are defined in the [ponyc-tier3](https://github.com/ponylang/ponyc/blob/main/.github/workflows/ponyc-tier3.yml) workflow. They can also be triggered manually via workflow dispatch with a `ref` input to test a specific branch, tag, or SHA on demand.
+
+## Daily Checks
+
+Daily checks are for tests that give the same result on every platform and take too long to run on every PR. They run on one platform, x86-64 Linux glibc, on a daily schedule (5 AM UTC), gated on whether there were commits in the last 24 hours.
+
+- `inherit-programs`, a suite of test programs for methods that a type inherits from a trait or an interface
+
+Daily checks are defined in the [ponyc-daily-checks](https://github.com/ponylang/ponyc/blob/main/.github/workflows/ponyc-daily-checks.yml) workflow. They can also be triggered manually via workflow dispatch with a `ref` input to test a specific branch, tag, or SHA on demand.
 
 ## Weekly Checks
 
