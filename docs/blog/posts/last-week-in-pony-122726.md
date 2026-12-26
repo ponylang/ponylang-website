@@ -24,8 +24,6 @@ This past week we hit a bit of a milestone. Almost all the foundational work to 
 
 So a final note before I kick this over to the few other things that happened with Pony this week. There's a lot of code that used to compile and no longer does based on all the fixes that have hit main. If some code of yours used to compile and doesn't anymore, let us know. We'll take a look and see if it only compiled because of functionality that was fundamentally unsafe or if it is because we were "overly strict" with how fixes were implemented. I'm not saying we will loosen things if we were "overly strict", but we'd like to hear about it. Some of that "overly strict" is "being more permissive than this greatly increases the chances that a bug could introduce unsoundness".
 
-<!-- cspell:ignore debuggifying -->
-
 Anyway, forward ho and all that and I'll see ya next week with another "great debuggifying update".
 
 ## Items of Note
