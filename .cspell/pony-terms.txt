@@ -76,6 +76,7 @@ csfml
 Cuda
 Darach
 Datalog
+debuggifying
 Découverte
 Deligiannis
 Delima
