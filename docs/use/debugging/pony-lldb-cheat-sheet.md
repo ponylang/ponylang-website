@@ -39,7 +39,7 @@
 (lldb) breakpoint set --file foo.c --line 12
 (lldb) breakpoint set --name foo
 (lldb) b foo.c:12
-(lldb) b Main_create
+(lldb) b Main$tag_create_aoo
 (lldb) b map.pony:73
 ```
 
@@ -189,16 +189,16 @@ You can adjust the type (`long`) to appropriately print the types that correspon
 
 > **Future breakage possible!**
 >
-> While currently necessary for some debugging, you should know that name mangling might change in the future. Do not depend on this remaining static. The information below is accurate as of May 30, 2026.
+> While currently necessary for some debugging, you should know that name mangling might change in the future. Do not depend on this remaining static. The information below is accurate as of Pony 0.79.0.
 
 Method names get mangled by the compiler. The general format for the mangling is:
 
-`<package_>type<_typearg1_typearg2>_rcap_methodname_mangling<_p>`
+`<package$>type<_typearg1_typearg2>$rcap_methodname_mangling<_p|_v>`
 
 In the above:
 
 `package`
-: the name of the module (for methods brought in through use expressions)
+: the name of the package (for methods brought in through use expressions). Each `_` in it is a `$` in the mangled name.
 
 `type`
 : the name of the type to which the method belongs
@@ -207,7 +207,7 @@ In the above:
 : the type parameters of the method (for methods that use type parameters)
 
 `rcap`
-: the reference capability of the method
+: the reference capability of the method. Bare functions (declared with `@`) don't have one, so their method name comes right after the `$`.
 
 `methodname`
 : the name of the method
@@ -217,6 +217,9 @@ In the above:
 
 `_p`
 : a literal `_p` appended when the method is partial (declared with a trailing `?`). This gives partial methods their own mangled name so they don't share one with an otherwise-identical non-partial method. Bare functions (declared with `@`) are the exception: a partial bare function aborts on an error instead of returning an error flag, so it is never marked.
+
+`_v`
+: a literal `_v` appended when a bare function returns a value. A bare function that returns `None` doesn't have it.
 
 **Type characters:**
 
@@ -246,20 +249,26 @@ Type | Mangling
 Trace Kind | Character | Applies to
 ---|---|---
 mutable | m | iso, trn, ref, box parameters
-immutable | i | val parameters
+immutable | a | val parameters
 opaque | t | tag parameters, actor parameters
 primitive | p | primitive parameters
 unknown | x | fallback for unrecognized type kinds
 
-Compound types (unions, intersections, tuples) don't produce a single trace-kind character. Each element is expanded recursively, so a tuple parameter `(B iso, B iso)` produces trace-kind `mm` (one `m` per element), while `(B val, B val)` produces `ii`.
+Compound types (unions, intersections, tuples) don't produce a single trace-kind character. Each element is expanded recursively, so a tuple parameter `(B iso, B iso)` produces trace-kind `mm` (one `m` per element), while `(B val, B val)` produces `aa`.
 
-For example, a behavior `be foo(s: String iso)` on type `Bar` would mangle to `Bar_tag_foo_moo` — the `m` is the trace-kind (mutable, for `iso`) and the `o` is the type (object). A function `fun ref bar(s: String iso): None` on the same type would mangle to `Bar_ref_bar_oo` — no trace-kind prefix, just the type characters for the parameter and return type. The partial version `fun ref bar(s: String iso): None ?` would mangle to `Bar_ref_bar_oo_p` — the same name plus the `_p` partial marker.
+For example, a behavior `be foo(s: String iso)` on type `Bar` would mangle to `Bar$tag_foo_moo` — the `m` is the trace-kind (mutable, for `iso`) and the `o` is the type (object). A function `fun ref bar(s: String iso): None` on the same type would mangle to `Bar$ref_bar_oo` — no trace-kind prefix, just the type characters for the parameter and return type. The partial version `fun ref bar(s: String iso): None ?` would mangle to `Bar$ref_bar_oo_p` — the same name plus the `_p` partial marker.
 
 These rules can be used to determine the name of function in order to specify that you would like to place a breakpoint on it. You can also type `b <characters><tab>` to see a tab-complete list of all the available functions that start with `<characters>`. To set a breakpoint on a function:
 
 ```bash
-(lldb) breakpoint set --name Bar_foo
-(lldb) b Bar_foo
+(lldb) breakpoint set --name Bar$tag_foo_moo
+(lldb) b Bar$tag_foo_moo
+```
+
+You can type the name as it is at the `(lldb)` prompt. In a shell, put single quotes around it. Otherwise the shell replaces `$tag_foo_moo` with the value of a variable:
+
+```bash
+% lldb -o 'b Bar$tag_foo_moo' EXECUTABLE
 ```
 
 ### Calling Methods
@@ -268,4 +277,4 @@ As of April 5, 2017, [issue #1813](https://github.com/ponylang/ponyc/issues/1813
 
 ### Behaviors and Messages
 
-Each behavior has an associated send method (<mangled_behavior_function_name>__send) that is used to send a message to the receiver to trigger that behavior. Each actor has a dispatch method (<actor>_Dispatch) that translates messages into calls to the appropriate functions in the receiver.
+Each behavior has an associated send method (`<mangled_behavior_function_name>__send`) that is used to send a message to the receiver to trigger that behavior. Each actor has a dispatch method (`<actor>$Dispatch`) that translates messages into calls to the appropriate functions in the receiver.

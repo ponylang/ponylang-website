@@ -8,7 +8,7 @@ See [supported platforms](../learn/installing-pony.md#supported-platforms).
 
 ```bash
 /usr/bin/ld.gold: error: ./fb.o: requires dynamic R_X86_64_32
-  reloc against 'Array_String_val_Trace' which may
+  reloc against 'Array_String_val$Trace' which may
   overflow at runtime; recompile with -fPIC
 ```
 
