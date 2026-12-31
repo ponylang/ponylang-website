@@ -2,7 +2,7 @@
 
 pony-doc generates API documentation for Pony modules. It is part of the [ponylang/ponyc](https://github.com/ponylang/ponyc) repository, built alongside the compiler, and distributed with it. Installing ponyc from source or via ponyup will include pony-doc.
 
-The default backend produces a complete [MkDocs](https://www.mkdocs.org/) site with the [Material](https://squidfunk.github.io/mkdocs-material/) theme, including type pages, method signatures, docstrings, and source code browsing. An Info backend produces a single `.info` file readable by any GNU Info viewer.
+The default backend produces a complete [MkDocs](https://www.mkdocs.org/) site with the [Material](https://squidfunk.github.io/mkdocs-material/) theme, including type pages, method signatures, docstrings, and source code browsing. You can also generate a [Starlight](https://starlight.astro.build/) site for Astro. The Info backend produces a single `.info` file readable by any GNU Info viewer.
 
 ## Usage
 
@@ -48,6 +48,25 @@ mkdocs serve
 ```
 
 Then open `http://127.0.0.1:8000` in a browser.
+
+### Starlight
+
+Run `pony-doc --backend starlight` to generate an Astro project in `<module>-starlight/`. You can browse types by module, search the documentation, and follow a source link to the line that declares a method.
+
+You need Node.js 22.23.4 or later and npm to build or preview the site. For example, if your module is in a directory named `my-module`, run these commands from its parent directory.
+
+```bash
+pony-doc --backend starlight my-module
+cd my-module-starlight
+npm install
+npm run dev
+```
+
+Open the local URL that Astro prints. The development server does not support search. To try search locally, run `npm run build` and then `npm run preview` from `my-module-starlight/`.
+
+To publish the site, run `npm run build` and upload the contents of `dist/`.
+
+The source pages show entire files. They can include private declarations even if you omit `--include-private`.
 
 ### Info
 
