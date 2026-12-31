@@ -6,6 +6,8 @@ The default backend produces a complete [MkDocs](https://www.mkdocs.org/) site w
 
 ## Usage
 
+pony-doc runs the compiler through the traits pass, extracts type information, and writes the output in the selected format. The default backend is `mkdocs`.
+
 ```bash
 # Generate docs for the current directory
 pony-doc
@@ -19,11 +21,26 @@ pony-doc -o docs path/to/my-module
 # Include private types and methods
 pony-doc --include-private
 
+# Check links in published docstrings
+pony-doc --strict-links path/to/my-module
+
 # Print version
 pony-doc --version
 ```
 
-pony-doc compiles the module through the type-checking pass, extracts type information from the AST, and writes the output in the selected format. The default backend is `mkdocs`.
+### Check links in docstrings
+
+Suppose you rename `Apple` to `RedApple` in the `fruit` module. A docstring still says `[an apple](fruit-Apple.md)`. By default, readers see the words “an apple” as plain text because the page no longer exists.
+
+To catch mistakes like this before you publish, run this command from the directory that contains `fruit`. Choose a fresh output directory. Use `--external omit` to skip the docstrings of external modules. Links to those modules in your own docstrings will have no destination.
+
+```bash
+pony-doc --strict-links --external omit -o checked fruit
+```
+
+If a link has no destination, pony-doc reports the module or declaration that contains the link and the missing destination. It stops before it writes any pages.
+
+The check covers simple inline Markdown links in the docstrings you publish, including those of imported modules if you include their pages. It checks module indexes like `fruit--index.md` even if the compiler didn't load `fruit`. It checks type pages like `fruit-Apple.md` only for modules the compiler loaded. It doesn't check heading IDs or fetch URLs. A type hidden with `\nodoc\` still appears as text in a signature. That doesn't cause an error.
 
 ## Output
 
